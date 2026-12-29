@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T19:27:41.061887+09:00",
+  "updated_at": "2026-12-29T19:54:07.232553+09:00",
   "issues": [
     {
       "id": "0e7e79286e65",
@@ -155,6 +155,15 @@
       "comments": []
     },
     {
+      "id": "23a0a9dc0154",
+      "title": "카리나, ’세계에서 가장 아름다운 얼굴’ 2위…또 누가 이름 올렸나",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1nVGtxdkxqNmttMXlkMTdBaXAxVzFvUEtqbDc2cndPQlk1cnh5d2Z3SVZ1WHRpWDBra3FWaGJna2V3VDhBbHgtYzFvZUw5LTR3cVZucHVnN1U5bnNJdTZodHJxUVhjdlU?oc=5",
+      "published": "2026-12-29T10:53:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "c092a4cb94e4",
       "title": "'해리포터' 드라마도 통했다…공개 3일만에 전 세계 시청자 4680만명 돌파",
       "source": "전자신문",
@@ -187,7 +196,7 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPX2VLQU5rbS0yY25SREFDaGxTX2hVNWZYRTF3SzFuRmw4ZUptU09fSzZ3OVVVQjl6azhHV214WmRHR3hZb3g4bDNpN3ZkTENiTTBJSF8yZXlmREk4OVRlUjRWSnF4Z3dhaWhhN1hyLXZzc1lScVNodE1wTDZzWmRkUXY1QTgxVDlwYWQzOEZpbw?oc=5",
       "published": "2026-12-29T10:11:00+09:00",
-      "thumb_type": "hot",
+      "thumb_type": "drama",
       "comments": []
     },
     {
@@ -206,6 +215,15 @@
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4zcnBpbXoxNUx6RVY3amVPSFREcy1SUUVqQ0NBUmg1SDFFVWZUc0s3djlQWlB0eGxoZU5UbDNNRVY3ZWVEVzhOeG94Ui1DQXI4T1ZrdFVuLVEwVmcyVlRSTWlWS3piRGs5NWc?oc=5",
       "published": "2026-12-29T09:55:00+09:00",
       "thumb_type": "music",
+      "comments": []
+    },
+    {
+      "id": "3f0f0d33c4cb",
+      "title": "반팔 입고 학교 가던 초5 딸…아동지킴이 할머니 \"내복이라도\" 손편지 감동",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE41TDk2SmZRdndXblZlR2RZQVMzRDdDd1pYNTlaWDVpV19tMDFNeld5WGJ4eXJXU2NsUnZJeEprM3NVelYtVm9HcV84cGhPNGNGR0Y1STJRU09UTG1fLV8wN1pR?oc=5",
+      "published": "2026-12-29T09:53:09+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -251,24 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFA3enZLZjZ4TktJcVdydHM2cy0ySmpUU2NKZFlQM2MxbDl5enEyb1lhdERtalY4XzIxUEVBSm42SXdJeVdyeFphQTJwTm1aMi1xYnJrTlBoUjhsSzNLMTQzd2tic1JXbUNqSm5mZDhR?oc=5",
       "published": "2026-12-29T08:49:38+09:00",
       "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "7fe70992bea1",
-      "title": "유재석·김원희, 데뷔 34년 넘었는데…\"직장인이면 퇴직 대상\"에 화들짝",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFBDS2dOTGM1UHBzVWxlNDJoRlhpcmVfTS1MNFRZOHE5dnJxOFJheXo4QzNhMng1bjdJTlMyTUNXc3F5cUtEVjhQVmNkbU5URVd5Z2F2WmgtVjVJSkZvRzdZSA?oc=5",
-      "published": "2026-12-29T08:27:35+09:00",
-      "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "25dff0c3873a",
-      "title": "핑클 컴백 앞둔 이효리...\"체력적으로 힘들어서 마음 흔들려\"",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TR1RYSlQtUlhVWXVtN2hERlpCdUlBTEtEMFlSc1pDamRDOXM2ZmZ2a1FZTTBqSkx0aTVtNkpZWkJWUThPZTU0SUFlMHVmSW1YTkxuSXZ0aHI3dk9GV1B4bkNtZFVtUnJJeTZaQjZURzVMZVXSAXhBVV95cUxPM1lzOS13YTZoUW5UV1paaTloRFlrekJMMWM4bC1zMFJrbDYxQkdCbHc3VW5QOVFzSmZ0N0tubWtyTHVVYlpobS1NTWZIMDJGTENTRGxOV2RyWEVmNEhoeGx2SGJjSHZrV3A0NDc0NU0wZklicUlaV1U?oc=5",
-      "published": "2026-12-29T08:20:12+09:00",
-      "thumb_type": "music",
       "comments": []
     }
   ]
