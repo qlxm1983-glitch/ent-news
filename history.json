@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T21:20:00+09:00",
+  "updated_at": "2026-12-29T21:49:00+09:00",
   "note": "대한민국 역사의 기록 — 검증된 공공 사료 기반 롱폼 다큐 아카이브",
   "seasons": [
     {
@@ -404,6 +404,172 @@
         {
           "label": "문화체육관광부 · 신안선 발굴 기록",
           "url": "https://www.mcst.go.kr/site/s_policy/comm/studentNews/studentNewsView.jsp?pSeq=4841"
+        }
+      ],
+      "comments": []
+    },
+    {
+      "id": "m-ep02-iri-station",
+      "season": "mystery",
+      "episode": 2,
+      "date": "1977-11-11",
+      "title": "촛불 하나가 무너뜨린 이리의 밤",
+      "lead": "※ 실제 기록에 기반하되 미확인 구간은 추론과 극적 재구성을 더한 이야기입니다. [[b:1977년 11월 11일]], 인천에서 [[b:광주]]로 향하던 화약열차 30톤이 왜 이리역 한복판에서 폭발했을까?",
+      "chapters": [
+        {
+          "no": 1,
+          "heading": "도시를 뒤흔든 밤",
+          "text": "[[b:1977년 11월 11일 밤]], 전북 [[b:이리역]]에서 대형 폭발이 일어났습니다. [[r:평범한 철도역과 주변 주거지는 순식간에 참사 현장으로 바뀌었습니다]].",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w01.jpg",
+          "image_caption": "이리의 밤은 한순간에 달라졌습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 2,
+          "heading": "광주로 향하던 열차",
+          "text": "사고 열차는 인천에서 화약류를 싣고 [[b:광주]]로 향하던 화물열차였습니다. 목적지로 가는 길에 이리역에서 다른 열차와 연결되기를 기다리게 됩니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w02.jpg",
+          "image_caption": "목적지는 광주였습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 3,
+          "heading": "역에 멈춰 선 화약",
+          "text": "열차는 [[b:11월 10일 밤 이리역]]에 도착해 출발을 기다렸습니다. [[r:위험물을 실은 열차가 역 구내에 오래 머무르는 상황]]이 벌어졌습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w03.jpg",
+          "image_caption": "위험물은 역을 떠나지 못했습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 4,
+          "heading": "화차에 실린 30톤",
+          "text": "폭발한 열차에는 [[b:다이너마이트]]와 초산암모늄, 초안 폭약, 뇌관 등이 함께 실려 있었습니다. 기록에 따르면 전체 화약류는 [[b:약 30톤, 1,250상자]]에 달했습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w04.jpg",
+          "image_caption": "화차 안에는 약 30톤의 화약류가 있었습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 5,
+          "heading": "호송원의 항의",
+          "text": "한국화약 소속 호송원은 위험물 열차의 출발이 늦어지는 데 항의했습니다. 하지만 [[r:열차는 곧바로 출발하지 못했고]], 대기 상황은 계속됐습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w05.jpg",
+          "image_caption": "출발 지연은 계속됐습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 6,
+          "heading": "화차 안의 밤",
+          "text": "당시 기록에는 호송원이 술을 마신 뒤 화차 안으로 들어간 것으로 나옵니다. [[r:화약류를 실은 화차 내부에 사람이 머문 것 자체가 위험한 상황]]이었습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w06.jpg",
+          "image_caption": "안전 수칙은 이미 무너지고 있었습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 7,
+          "heading": "작은 촛불",
+          "text": "화차 안이 어두워 호송원은 [[b:양초]]에 불을 붙였습니다. [[r:촛불을 켜 둔 채 잠들었다]]는 내용이 사고 원인에 관한 주요 기록에 남아 있습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w07.jpg",
+          "image_caption": "작은 불꽃이 위험을 키웠습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 8,
+          "heading": "불길이 번지다",
+          "text": "[[b:국가기록원과 한국민족문화대백과사전]]은 [[r:촛불이 화약류에 불을 옮긴 것]]을 사고 원인으로 설명합니다. 다만 화재가 번지는 세부 순간을 보여 주는 기록 영상은 확인되지 않습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w08.jpg",
+          "image_caption": "불길은 화약류로 번졌습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 9,
+          "heading": "폭발의 순간",
+          "text": "[[b:밤 9시 15분]], [[r:이리역 구내에서 화약열차가 폭발했습니다]]. 충격은 역 구내를 넘어 주변 시가지까지 큰 피해를 남겼습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w09.jpg",
+          "image_caption": "도시 한복판에서 폭발이 일어났습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 10,
+          "heading": "거대한 웅덩이",
+          "text": "폭발 지점에는 [[b:깊이 약 15미터, 지름 약 30미터]]의 웅덩이가 생겼습니다. 선로와 철도 차량도 심하게 파손됐습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w10.jpg",
+          "image_caption": "폭발은 땅의 모습까지 바꿨습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 11,
+          "heading": "무너진 이웃들",
+          "text": "역 주변 [[b:주택과 상가]]도 폭발 충격을 피하지 못했습니다. [[r:집과 일터를 잃은 주민들의 일상은 한순간에 무너졌습니다]].",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w11.jpg",
+          "image_caption": "피해는 역 담장 밖으로 번졌습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 12,
+          "heading": "숫자로 남은 피해",
+          "text": "전라북도 집계에는 [[b:사망 59명, 중상 185명, 경상 1,158명]]이 기록돼 있습니다. [[r:숫자 하나하나 뒤에는 가족과 삶을 잃거나 다친 사람들이 있었습니다]].",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w12.jpg",
+          "image_caption": "기록된 숫자 뒤에는 사람들의 삶이 있었습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 13,
+          "heading": "복구와 책임",
+          "text": "사고 뒤 [[b:중앙재해대책본부]] 등이 꾸려져 복구와 구호가 시작됐습니다. 위험물 운송 규정과 호송, 철도 현장의 안전관리 문제가 사회적 책임으로 떠올랐습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w13.jpg",
+          "image_caption": "참사는 안전관리의 허점을 드러냈습니다.",
+          "image_badge": "AI 재현 이미지"
+        },
+        {
+          "no": 14,
+          "heading": "진짜 미스터리",
+          "text": "왜 하필 그날 밤이었을까요? 기록이 가리키는 것은 운명이나 초자연적 현상이 아니라, [[r:위험물 운송 지연과 여러 안전관리 실패가 겹친 인재]]였습니다.",
+          "image_type": "ai",
+          "image_url": "./images/m-ep02-w14.jpg",
+          "image_caption": "미스터리는 막을 수 있었던 위험을 왜 방치했느냐는 것입니다.",
+          "image_badge": "AI 재현 이미지"
+        }
+      ],
+      "timeline": [
+        {
+          "time": "1977.11.09",
+          "event": "인천 출발 · 광주행 화약류 30톤(1,250상자) 적재"
+        },
+        {
+          "time": "1977.11.10 밤",
+          "event": "전북 이리역 도착 · 직송 원칙 어기고 22시간가량 대기"
+        },
+        {
+          "time": "1977.11.11 21:15",
+          "event": "이리역 구내 대형 폭발 (깊이 15m·지름 30m 웅덩이)"
+        },
+        {
+          "time": "전북 집계 피해",
+          "event": "사망 59명 · 중상 185명 · 경상 1,158명"
+        }
+      ],
+      "question": "화약열차를 도심 역에 22시간 넘게 멈춰 세운 그날 밤 — 진짜 원인은 촛불 하나였을까요, 아니면 무너진 안전 수칙이었을까요?",
+      "sources": [
+        {
+          "label": "한국민족문화대백과사전 · 이리역 폭발 사고",
+          "url": "https://encykorea.aks.ac.kr/Article/E0068356"
+        },
+        {
+          "label": "국가기록원 · 이리역 열차사고",
+          "url": "https://www.archives.go.kr/next/newsearch/listSubjectDescription.do?id=001040&pageFlag=&sitePage="
         }
       ],
       "comments": []
