@@ -16,7 +16,7 @@ header{position:sticky;top:0;z-index:30;background:var(--bg);height:52px;display
 h1{font-size:20px;margin:0;font-weight:800;letter-spacing:-.5px;white-space:nowrap}
 h1 .dot{color:var(--point)}
 select{border:0;background:var(--card);color:var(--text);border-radius:999px;padding:8px 10px;font-size:14px;font-weight:700;outline:none}
-.updated{color:var(--sub);font-size:12.5px;padding:10px 2px 2px}
+.tabs{display:flex;gap:8px;padding:12px 0 2px}.tab{border:1px solid var(--line);background:var(--bg);color:var(--sub);border-radius:999px;padding:7px 14px;font-size:14px;font-weight:700;white-space:nowrap}.tab.active{background:var(--point);color:#fff;border-color:var(--point)}.updated{color:var(--sub);font-size:12.5px;padding:8px 2px 2px}
 .row{display:flex;gap:12px;padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer;align-items:flex-start}
 .row:active{opacity:.75}
 .row-main{flex:1;min-width:0}
@@ -58,6 +58,7 @@ select{border:0;background:var(--card);color:var(--text);border-radius:999px;pad
 </select>
 </header>
 <!-- AD_SLOT_TOP -->
+<nav class="tabs" aria-label="뉴스 보기 선택"><button class="tab active" id="tabLegends" type="button">🏆 레전드</button><button class="tab" id="tabLive" type="button">⚡ 실시간</button></nav>
 <div class="updated" id="updated"></div>
 <main id="list" aria-live="polite"></main>
 <footer>
@@ -226,7 +227,7 @@ function detailHTML(it){
  var src=esc(it.source||"원문");
  var link=(it.url&&it.url!=="#")
   ?"<a class='source-link' href='"+esc(it.url)+"' target='_blank' rel='noopener'>"+src+" · <b>원문 기사 보기 ↗</b></a>"
-  :"<a class='source-link' href='#' data-act='sample-link'>"+src+" · <b>원문 기사 보기 ↗</b></a>";
+  :"<span class='source-link'>"+src+" · 자체 편집 드립</span>";
  var h="<div class='detail-top'><b>베스트 댓글</b>"+link+"</div>";
  if(!comments.length)h+="<div class='empty'>아직 댓글이 없습니다.<br>아래 입력창에 첫 한 줄을 남겨 보세요.</div>";
  comments.forEach(function(c,i){h+=commentHTML(it,c,i+1)});
@@ -381,7 +382,7 @@ function makeCard(it,c){
  $("cardModal").classList.add("open");
 }
 var MODALS={
- about:["서비스 소개","<p>연예·방송 이슈 제목을 한눈에 훑고, 베스트 댓글과 답글로 가볍게 웃는 무료 웹앱입니다. 기사 본문과 사진은 제공하지 않으며 원문 링크로 연결합니다.</p>"],
+ about:["서비스 소개","<p><b>레전드</b> 탭은 자체 편집한 오리지널 드립·티키타카를 리셋 없이 모아 보는 명예의 전당입니다. <b>실시간</b> 탭은 15분마다 안전한 연예·방송 기사 제목과 원문 링크만 모아 보여 드립니다. 현재 댓글·추천은 브라우저(기기)에 저장됩니다.</p>"],
  policy:["편집 원칙","<p>열애·논란·사생활·범죄 등 명예훼손 위험이 큰 키워드가 들어간 제목은 자동 수집 단계에서 제외합니다. 실존 인물을 향한 악플, 외모 비하, 허위 사실은 금지합니다.</p>"],
  copyright:["저작권·삭제 요청","<p>기사 제목, 언론사명, 원문 링크만 표시합니다. 권리 침해가 우려되는 항목은 운영자에게 제목과 주소를 알려 주시면 확인 후 삭제하겠습니다.</p>"]
 };
@@ -397,34 +398,62 @@ document.querySelectorAll("[data-close]").forEach(function(b){
 document.querySelectorAll(".modal").forEach(function(m){
  m.addEventListener("click",function(e){if(e.target===m)m.classList.remove("open")});
 });
+var activeTab="legends";
+var cacheData={legends:null,live:null};
+function normComment(c){
+ var reps=Array.isArray(c.replies)?c.replies.map(function(r){
+  return {id:r.id,nick:r.nick||r.author||"익명",text:String(r.text||"")};
+ }):[];
+ return {id:c.id,nick:c.nick||c.author||"익명",text:String(c.text||""),
+  likes:Number(c.likes||0),replies:reps};
+}
 function normalizeData(data){
  var arr=Array.isArray(data)?data:(data.issues||data.items||data.news||[]);
  return arr.filter(function(it){return it&&it.title}).map(function(it){
-  return {id:it.id,title:String(it.title),source:it.source||"원문",url:it.url||"#",
+  return {id:it.id,title:String(it.title),source:it.source||"원문",url:it.url||"",
    published:it.published||it.pubDate||"",thumb_type:it.thumb_type||"",
-   comments:Array.isArray(it.comments)?it.comments:[]};
+   comments:Array.isArray(it.comments)?it.comments.map(normComment):[]};
  });
 }
-function showUpdated(data,fallback){
+function showUpdated(data,fallback,tab){
  var el=$("updated");
+ if(tab==="legends"){
+  el.textContent=fallback?"레전드 샘플 표시 중 · 자체 편집 오리지널 드립"
+   :"명예의 전당 · 리셋 없는 자체 편집 오리지널 드립 모음 ("+issues.length+"편)";
+  return;
+ }
  if(fallback){el.textContent="샘플 뉴스를 표시 중입니다. 배포 후 15분마다 자동 갱신됩니다.";return}
  if(data&&data.updated_at){
   var d=new Date(data.updated_at);
-  el.textContent=isNaN(d)?"":"마지막 갱신 "+d.toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"});
+  el.textContent=isNaN(d)?"":"실시간 · 마지막 갱신 "+d.toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"});
  }
 }
-function loadData(){
- fetch("./data.json",{cache:"no-store"}).then(function(r){
-  if(!r.ok)throw new Error("data.json "+r.status);return r.json();
+function setTab(tab){
+ activeTab=tab;openId=null;clearReply();
+ $("tabLegends").classList.toggle("active",tab==="legends");
+ $("tabLive").classList.toggle("active",tab==="live");
+ loadData(tab);
+}
+function loadData(tab){
+ tab=tab||activeTab;
+ if(cacheData[tab]){
+  issues=cacheData[tab].issues;showUpdated(cacheData[tab].raw,false,tab);render();return;
+ }
+ var src=(tab==="legends")?"./legends.json":"./data.json";
+ fetch(src,{cache:"no-store"}).then(function(r){
+  if(!r.ok)throw new Error(src+" "+r.status);return r.json();
  }).then(function(data){
   var arr=normalizeData(data);
   if(!arr.length)throw new Error("empty");
-  issues=arr;showUpdated(data,false);render();
+  cacheData[tab]={issues:arr,raw:data};
+  if(activeTab===tab){issues=arr;showUpdated(data,false,tab);render();}
  }).catch(function(){
-  issues=SAMPLE.slice();showUpdated(null,true);render();
+  if(activeTab===tab){issues=SAMPLE.slice();showUpdated(null,true,tab);render();}
  });
 }
-loadData();
+$("tabLegends").addEventListener("click",function(){setTab("legends")});
+$("tabLive").addEventListener("click",function(){setTab("live")});
+loadData("legends");
 </script>
 </body>
 </html>
