@@ -138,7 +138,7 @@ function renderTabs(){
   var b=document.createElement("button");
   b.type="button";b.className="tab"+(s.id===activeSeason?" active":"");
   b.textContent=s.label;
-  b.addEventListener("click",function(){activeSeason=s.id;openId=null;renderTabs();renderList()});
+  b.addEventListener("click",function(){activeSeason=s.id;var first=data.entries.filter(function(en){return en.season===activeSeason})[0];openId=first?first.id:null;renderTabs();renderList()});
   nav.appendChild(b);
  });
  var cur=data.seasons.filter(function(s){return s.id===activeSeason})[0];
@@ -246,12 +246,15 @@ $("commentForm").addEventListener("submit",function(e){
  state.lastPost=now;state.lastText=txt;$("draft").value="";
  save();renderList();toast("등록했습니다. (이 기기에 저장됨)");
 });
-fetch("./history.json",{cache:"no-store"}).then(function(r){
+fetch("./history.json?t="+Date.now(),{cache:"no-store"}).then(function(r){
  if(!r.ok)throw new Error("load");return r.json();
 }).then(function(d){
  data=d;
- if(data.seasons&&data.seasons.length)activeSeason=data.seasons[0].id;
- if(data.entries&&data.entries.length)openId=data.entries[0].id;
+ var want=new URLSearchParams(location.search).get("tab");
+ if(want&&data.seasons.some(function(x){return x.id===want}))activeSeason=want;
+ else if(data.seasons&&data.seasons.length)activeSeason=data.seasons[0].id;
+ var first=data.entries.filter(function(en){return en.season===activeSeason})[0];
+ openId=first?first.id:null;
  renderTabs();renderList();
 }).catch(function(){
  $("list").innerHTML="<div class='empty'>기록을 불러오지 못했습니다. 잠시 후 다시 열어 주세요.</div>";
