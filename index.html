@@ -195,7 +195,7 @@ function thumbURI(type){
  +"<circle cx='22' cy='132' r='34' fill='rgba(0,0,0,.14)'/>"
  +"<text x='96' y='78' text-anchor='middle' font-size='52' fill='white' font-family='sans-serif' font-weight='700'>"+conf[2]+"</text>"
  +"<text x='96' y='112' text-anchor='middle' font-size='15' letter-spacing='3' fill='rgba(255,255,255,.92)' font-family='sans-serif' font-weight='700'>"+conf[3]+"</text></svg>";
- return "data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg);
+ return "data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg).replace(/'/g,"%27");
 }
 var toastTimer=null;
 function toast(msg){var el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){el.classList.remove("show")},2600)}
@@ -243,7 +243,7 @@ function render(){
   row.innerHTML="<div class='row-main'><div class='row-title'>"+esc(it.title)+"</div>"
    +"<div class='meta'>베스트 댓글 "+comments.length+" · 👍 "+totalLikes(it).toLocaleString()
    +(relTime(it.published)?" · "+relTime(it.published):"")+"</div></div>"
-   +"<img class='thumb' alt='' src='"+thumbURI(thumbType(it))+"'>";
+   +"<img class='thumb' alt='' src=\""+thumbURI(thumbType(it))+"\">";
   row.addEventListener("click",function(){toggleIssue(ik)});
   list.appendChild(row);
   var detail=document.createElement("section");
