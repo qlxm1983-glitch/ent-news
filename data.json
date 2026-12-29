@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T02:15:24.816245+09:00",
+  "updated_at": "2026-12-30T03:07:12.545061+09:00",
   "issues": [
     {
       "id": "a0d85d3aac7a",
@@ -25,6 +25,15 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWWGRwSXBleVpZaHFLaU5jY01FeXZybjVHa1g1UXJPdFBJbGlZczRhWXpWUlU0dkxPUkRXMTlpLVE1OHFTeEJIcklBemV0VDFUWGo4MExOMld1TEgtOHlLcXQ2TVd2dWhNcmhBcHhiNzgxNHfSAXhBVV95cUxNRXJLTm5XX3gtRURSazE5cEp5Y1NmdW10M3ZfM2JXVTR3YlhuSVdzUzM1TDRDTWpNTDRHX05NdmZXa2Z0UE5sTW1xeDZVSE85SEFvT2tFYk1vYjZpUHRXWDFBa0ZjeUJ1ZGlxMEJtS0dIY2pfVHdKcnY?oc=5",
       "published": "2026-12-30T01:48:38+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "1a11f9adf22a",
+      "title": "[속보] MBC 연예대상 대상 김연경",
+      "source": "bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5tU3JjZFJIclc1dUk0Z2ZpVktPTGRxWWZGMEhmX0hFaGtmN1RaR04wZThTTW5BcWJLVmVGLUdHQjFSVHZJNG5HcGxBd3RONW1mSWpleGFYSnZ2bEpHSFdnMUlUWXE?oc=5",
+      "published": "2026-12-30T01:17:28+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -62,6 +71,15 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5NTk9JMS1VbU1yRG1qaE92VzZtTnotdUIwb2Uzb3BNc2IyNlNWSFNPbXlYVG5PQXdQNkE5WS15X3d6Y1hwS3dMdVFnQUZicTd4blN4UnRFMzZ5WEVzQ2JoNFpqRjVaeTJGRm1WQm5COURZVmfSAXhBVV95cUxNYlFkMTZMSE9KM1ZzZVBlUWtUeHdGQUpTMXg4ejdqenFsNi1BX1ZhQ2lEc1JnQTY4S3hqWTZFQVgwV29La21XWThRT3g3ems0VjFuUTNNLURRNnQtekFmaWZWamFCanNYdWwyOXBpcmJhN3hlOU1qZEo?oc=5",
       "published": "2026-12-29T23:48:14+09:00",
       "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "8c029ae0ca1c",
+      "title": "'MBC 방송연예대상' 김민, 초유의 돌발 행동… 신인상 트로피 받자마자 '퇴장'",
+      "source": "한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ORVJoOXk2djNfMUFmdkVtaHpyekw1X1ZJMXJEejhvZkpzMTltWUZ2SXMxSmJ4akktQkR4WTN5eWFJcjdGOVduUDFrY3FVYWwwSDJmdGpIQ0Q3ODdpUDkxaGhydTV3alpEWk1nQ3BR0gFzQVVfeXFMT29BWkl6cHNpN1JhYm44MTlUa0NhWHRiY21nQndIYzhrZXNhbUc5bDExYWhMcVpYOGd0M3d5WWRIUTBHVlk1OTBWR1Zxd2NHc2Y2bTY1Q3psSHdaMHJ5alZPa25LWnhPbXVpbWR6SWdOWENuTQ?oc=5",
+      "published": "2026-12-29T21:32:00+09:00",
+      "thumb_type": "variety",
       "comments": []
     },
     {
@@ -251,24 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SMS0yek5YVjAwZklaYzVOWVRfZTY1SENVQTc5QTdkcVM1QjhQQWpQRW9uSEhEM3NaRFZqOUdxTzBlV3I3d0lhR3BQUXNuMmp1VS1QTGo2SDNnMFBzVnNHVjg3ODF1ek5OUDRDTnBB?oc=5",
       "published": "2026-12-29T13:44:14+09:00",
       "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "d013aee2cc89",
-      "title": "클라라 父 코리아나 이승규, 당뇨 합병증 초기…하루 10~20분 걷기부터[노화설계]",
-      "source": "동아일보",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yRElEeUxkNkx6UTg4U2tqU0ZOU2pQeVhVMVZzcTFSZjZWcDVZTDN2TTJ6Y1lQbEZlWnl3dHZ0aHBwclFCQlhSUGJ6NmhTam9oUHNMaG5KSzIxTlB3R1dNdzZZbEpsamRGQlVJcDdId014WVVrNVHSAWZBVV95cUxOSkdBb0lhN2NROGJwdUJyVko4WHQzZXlDalItdlZfYmU4N011NnZsRWphZjRWdzBRZ0Y2SlhxUkVVNWZVaFg4UFBpMUR4bEF3WkVhMlZHRjAzX2FNTUo5S3lFUEZBdmc?oc=5",
-      "published": "2026-12-29T13:04:00+09:00",
-      "thumb_type": "good",
-      "comments": []
-    },
-    {
-      "id": "73ef0a3e657a",
-      "title": "승헌쓰, 연말 맞아 1억 통 큰 기부…자필 편지로 감사 인사",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9UcGNsanh0WllZckk3bGx1aUhRQ0Y3VE9wVmM2QjU5NXpkR3BwOHJRVDlCMlFPZ1lTdmxBWmVBcFMzNS03OXdISzBoM0hWMkRFN2VnSU10Wkk?oc=5",
-      "published": "2026-12-29T12:46:54+09:00",
-      "thumb_type": "good",
       "comments": []
     }
   ]
