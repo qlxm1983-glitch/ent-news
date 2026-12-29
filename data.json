@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T03:07:12.545061+09:00",
+  "updated_at": "2026-12-30T04:01:52.689112+09:00",
   "issues": [
     {
       "id": "a0d85d3aac7a",
@@ -137,6 +137,15 @@
       "comments": []
     },
     {
+      "id": "d2712e43ce6b",
+      "title": "KBS 드라마 “엄마가 미쳤어요”에서 시한부와 비영리단체의 불편함",
+      "source": "에이블뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBHVDBXbEtuNUJndzZSWnNseUdwa3duLUlwX3lvekpEV2VjZHd1aDZzd0ZfQV9MV0w3MkxWOFFFUVNtNl8yM3ljLUVKVkNZVnlCZGhZc3oyX1A4VzBJSk9TSFpXczlrUjExTHlBVFJn0gFyQVVfeXFMTVo3SEVSc0lJUVNWTG1hNlhCRjNTaWItWUFEYm9lTnRKV1dGS2RFRkhrLUZzSTFLdVFSQnI5NlliNXN4NjFSWEx3UEFDZ0Q4bUo3MFROZHlqU2RlXzZoUDZxYzFqNVZMSk1ZZ1dGNlFqWGJ3?oc=5",
+      "published": "2026-12-29T17:54:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
       "id": "a313ab2ba9a5",
       "title": "'천천히 강렬하게' 김설현, 화제성 1위…'민희'로 음원 차트까지 점령",
       "source": "뉴스1",
@@ -260,15 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9IRHJnSGNmX09ISXdORThkQnZ4a3Z1Z0gxaXVwNnNUNHYtdnI1c1BfUGdoZmR4SDM1YjVWd2tFU1pKNVExMzVlOVl4Tkt1cTQ1NXZTOE9B?oc=5",
       "published": "2026-12-29T14:05:00+09:00",
       "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "a3244cde4d73",
-      "title": "[공식] 주종혁은 태권도장, 전소미는 연어집…부모 생업에 뛰어든다",
-      "source": "스포츠동아",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9SMS0yek5YVjAwZklaYzVOWVRfZTY1SENVQTc5QTdkcVM1QjhQQWpQRW9uSEhEM3NaRFZqOUdxTzBlV3I3d0lhR3BQUXNuMmp1VS1QTGo2SDNnMFBzVnNHVjg3ODF1ek5OUDRDTnBB?oc=5",
-      "published": "2026-12-29T13:44:14+09:00",
-      "thumb_type": "hot",
       "comments": []
     }
   ]
