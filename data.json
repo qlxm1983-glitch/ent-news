@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-30T00:20:23.082562+09:00",
+  "updated_at": "2026-12-30T01:16:05.848309+09:00",
   "issues": [
+    {
+      "id": "3765521e81af",
+      "title": "'문화·스포츠' 2026 올해의 10대 뉴스 [영상]",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB6SkdINHhoSXdBOEg1cXRrU2xiUTV4a1gzck5RakdNaURtOG9qOHo0S3pLUzhoMEFJZUhDc2lQYVJpOTlSWVJ2Zzk4b3ZScFpPNHA5djRZTjRkNzNUNWc?oc=5",
+      "published": "2026-12-30T00:18:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
     {
       "id": "e06d672cb3a9",
       "title": "[오늘의 운세] 2026년 12월 30일 별자리 운세",
@@ -62,6 +71,15 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9mYi0zMG8wenV4Q004bmxtSUdlNTdCWjVXY2w2TTk4RUw0SVFFSGlSX2p1WVJZQ0ZoVGctWTllNUR6MnZWY1JmUTF0em1NaDJvRmZFWjRzMDYzZjQ?oc=5",
       "published": "2026-12-29T18:57:38+09:00",
       "thumb_type": "good",
+      "comments": []
+    },
+    {
+      "id": "a313ab2ba9a5",
+      "title": "'천천히 강렬하게' 김설현, 화제성 1위…'민희'로 음원 차트까지 점령",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9tUTlibjVGcHFlTVMyOTBfTGxHempINEUta0tMc3RXRFRNOTZueG9KNXpqMjN2M2l2S3d1V0ZCbkZlY2QxNG5Pd09NSzRnYTlLOEVwcDZBMGtpazBpZVpQdA?oc=5",
+      "published": "2026-12-29T17:35:07+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -251,24 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE90dkgtVE9RMFNGbC1uUDRWemU5MXBERThVcnFRMHoxVU4xWDd5Zlc1aFNqUnROM2R2eHdwUU5MbzVKYnFLQzJKeExBLVBsTUtHT2FhMVpkaEhTSm_SAWBBVV95cUxOX2NJbEhlSTRlZE5hQlY4RXU5WjBrTEFvZ1JLY3Nqckx6bXhZd29wbUxYOGhsOW1SUldyQkRKOGM0aTdyV0tJZDIycDJKQjNFY01rTTFSdHo3b1NQSEp5VEU?oc=5",
       "published": "2026-12-29T12:00:01+09:00",
       "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "131f0b29a7f9",
-      "title": "美서, 伊서… ‘가능한 사랑’ 최우수 국제영화상 또 받았다",
-      "source": "문화일보",
-      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5FZ1pMMldPQ0FINnhtaFdBNzVSbG1meWlaaWdxY2xUbV9nanhuMktQNDhiTnJmYzNQRk9jWlR4emVwZVY5bGVlZEEyWjhnMVU5?oc=5",
-      "published": "2026-12-29T11:41:02+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "7b5ff0fd62a4",
-      "title": "'눈물의 대상' 김영희, 첫 행보는 '옥문아' 단독 출연..송은이와 9년만 재회",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3c2Wm82X1BiZFZNVVJnYWZQNjZuT2VOaFJwbTJFSmVwTGdheHk4bVFNQkN1WGRzd0k5bnFwclhpY2Z3RFFfYjRKQlpCNDE4RmRjTk16U0M3bUJDSU10RDNZTld0RWgzZjRhMUJTdU9vRTJiMk1mMW5zNUNiaVg0d3BXVzVnaWN0VWhrQlhTNA?oc=5",
-      "published": "2026-12-29T11:22:10+09:00",
-      "thumb_type": "variety",
       "comments": []
     }
   ]
