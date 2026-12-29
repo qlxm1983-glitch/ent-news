@@ -1,0 +1,430 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>연예·방송 뉴스.</title>
+<meta name="description" content="연예·방송 이슈를 한눈에 보고 베스트 댓글로 웃는 무료 웹앱">
+<style>
+:root{--bg:#FFFFFF;--card:#F0F4F9;--text:#1F1F1F;--sub:#5F6368;--point:#1A73E8;--line:#E8EAED;--bar:#F0F4F9}
+@media (prefers-color-scheme:dark){:root{--bg:#131314;--card:#1E1F20;--text:#E3E3E3;--sub:#9AA0A6;--line:#2E2F31;--bar:#1E1F20}}
+*{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+html,body{margin:0;padding:0;background:var(--bg);color:var(--text);font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","Malgun Gothic","Apple SD Gothic Neo",sans-serif}
+button{font-family:inherit;cursor:pointer}
+.wrap{max-width:720px;margin:0 auto;padding:0 16px 110px}
+header{position:sticky;top:0;z-index:30;background:var(--bg);height:52px;display:flex;align-items:center;justify-content:space-between;gap:10px;border-bottom:1px solid var(--line)}
+h1{font-size:20px;margin:0;font-weight:800;letter-spacing:-.5px;white-space:nowrap}
+h1 .dot{color:var(--point)}
+select{border:0;background:var(--card);color:var(--text);border-radius:999px;padding:8px 10px;font-size:14px;font-weight:700;outline:none}
+.updated{color:var(--sub);font-size:12.5px;padding:10px 2px 2px}
+.row{display:flex;gap:12px;padding:14px 2px;border-bottom:1px solid var(--line);cursor:pointer;align-items:flex-start}
+.row:active{opacity:.75}
+.row-main{flex:1;min-width:0}
+.row-title{font-size:16px;line-height:1.42;font-weight:700;letter-spacing:-.3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;word-break:keep-all}
+.meta{margin-top:7px;color:var(--sub);font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.thumb{width:96px;height:72px;flex:0 0 96px;border-radius:12px;object-fit:cover;background:var(--card)}
+.detail{display:none;padding:4px 2px 18px;border-bottom:1px solid var(--line)}
+.detail.open{display:block}
+.detail-top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 0 6px}
+.detail-top b{font-size:16px;white-space:nowrap}
+.source-link{color:var(--sub);font-size:13px;text-decoration:none;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.source-link b{color:var(--point);font-size:13px}
+.empty{background:var(--card);border-radius:14px;padding:18px 14px;color:var(--sub);font-size:15px;line-height:1.55;text-align:center;margin:8px 0}
+.comment{padding:12px 0 10px;border-top:1px solid var(--line)}
+.comment:first-of-type{border-top:0}
+.nick{font-size:13px;font-weight:800;color:var(--sub);margin-bottom:4px}
+.nick .rank{color:var(--point);margin-right:5px}
+.ctext{font-size:15.5px;line-height:1.55;word-break:keep-all;overflow-wrap:anywhere}
+.actions{display:flex;justify-content:space-between;align-items:center;margin-top:7px;gap:8px}
+.action-left{display:flex;gap:13px;flex-wrap:wrap}
+.text-btn{border:0;background:none;padding:2px 0;color:var(--sub);font-size:13px}
+.like-btn{border:0;background:none;color:var(--sub);font-size:14px;font-weight:700;padding:3px 2px;white-space:nowrap}
+.like-btn.liked{color:#1A73E8}
+.replies-toggle{border:0;background:none;color:var(--point);font-size:13.5px;font-weight:700;padding:7px 0 2px}
+.replies{display:none;margin:6px 0 2px 8px;padding-left:13px;border-left:2px solid var(--line)}
+.replies.open{display:block}
+.reply{padding:8px 0}
+.reply .ctext{font-size:14.5px}
+.reply .nick::before{content:"↳ "}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+<h1>연예·방송 뉴스<span class="dot">.</span></h1>
+<select id="sortSel" aria-label="정렬">
+<option value="latest">최신순 ▾</option>
+<option value="popular">인기순 ▾</option>
+</select>
+</header>
+<!-- AD_SLOT_TOP -->
+<div class="updated" id="updated"></div>
+<main id="list" aria-live="polite"></main>
+<footer>
+<div class="foot-btns">
+<button data-modal="about">서비스 소개</button>
+<button data-modal="policy">편집 원칙</button>
+<button data-modal="copyright">저작권·삭제 요청</button>
+</div>
+<div class="foot-note">기사 제목과 원문 링크만 제공하며, 본문·사진은 원문 언론사에서 확인해 주세요.</div>
+</footer>
+</div>
+<!-- AD_SLOT_MID -->
+<style>
+footer{padding:28px 0 10px;text-align:center}
+.foot-btns{display:flex;justify-content:center;gap:8px;flex-wrap:wrap}
+.foot-btns button{border:0;background:var(--card);color:var(--sub);border-radius:999px;padding:8px 12px;font-size:13px}
+.foot-note{color:var(--sub);font-size:12px;line-height:1.6;margin-top:14px}
+.inputbar{position:fixed;left:50%;transform:translateX(-50%);bottom:0;width:100%;max-width:720px;z-index:40;background:var(--bg);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:none;border-top:1px solid var(--line)}
+.inputbar.show{display:block}
+.reply-mode{display:none;align-items:center;justify-content:space-between;color:var(--point);font-size:13px;font-weight:700;padding:0 4px 7px}
+.reply-mode.show{display:flex}
+.reply-mode button{border:0;background:none;color:var(--sub);font-size:20px;line-height:1;padding:0 2px}
+.input-row{display:flex;gap:8px;align-items:center;background:var(--bar);border-radius:28px;padding:5px 5px 5px 16px}
+.input-row input{flex:1;min-width:0;border:0;outline:none;background:transparent;color:var(--text);font-size:16px}
+.input-row input::placeholder{color:var(--sub)}
+.send-btn{border:0;background:var(--point);color:#fff;border-radius:999px;padding:10px 16px;font-size:14px;font-weight:800;white-space:nowrap}
+.toast{position:fixed;left:50%;bottom:96px;transform:translateX(-50%) translateY(16px);z-index:80;background:#1F1F1F;color:#fff;border-radius:999px;padding:11px 17px;font-size:14px;opacity:0;pointer-events:none;transition:.22s;max-width:calc(100vw - 32px);text-align:center}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.modal{position:fixed;inset:0;z-index:70;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:20px}
+.modal.open{display:flex}
+.modal-box{background:var(--bg);color:var(--text);width:100%;max-width:520px;border-radius:20px;padding:24px 22px;max-height:86vh;overflow:auto}
+.modal-box h2{margin:0 0 12px;font-size:20px}
+.modal-box p{font-size:15px;line-height:1.7;color:var(--sub);word-break:keep-all}
+.modal-close{width:100%;border:0;background:var(--point);color:#fff;border-radius:12px;padding:13px;font-size:15px;font-weight:800;margin-top:10px}
+#cardImg{width:100%;border-radius:16px;display:block}
+.card-help{text-align:center;color:var(--sub);font-size:13px;margin:12px 0 2px}
+@media(max-width:380px){.wrap{padding-left:13px;padding-right:13px}h1{font-size:19px}.thumb{width:88px;height:66px;flex-basis:88px}}
+</style>
+<div class="inputbar" id="inputBar">
+<div class="reply-mode" id="replyMode"><span id="replyModeText"></span><button id="cancelReply" aria-label="답글 취소">×</button></div>
+<div class="input-row">
+<input id="draft" maxlength="120" placeholder="한 줄 드립 남기기" autocomplete="off">
+<button class="send-btn" id="sendBtn">등록</button>
+</div>
+</div>
+<div class="toast" id="toast"></div>
+<div class="modal" id="infoModal"><div class="modal-box">
+<h2 id="modalTitle"></h2><div id="modalBody"></div>
+<button class="modal-close" data-close="infoModal">닫기</button>
+</div></div>
+<div class="modal" id="cardModal"><div class="modal-box">
+<img id="cardImg" alt="짤 카드 이미지">
+<div class="card-help">이미지를 길게 눌러 저장하세요.</div>
+<button class="modal-close" data-close="cardModal">닫기</button>
+</div></div>
+<script>
+"use strict";
+var $=function(id){return document.getElementById(id)};
+function esc(s){return String(s==null?"":s).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function nowISO(offsetH){return new Date(Date.now()-offsetH*3600000).toISOString()}
+var SAMPLE=[
+{id:"sample-drama",title:"주말 드라마, 마지막 5분 반전에 시청자 단체로 리모컨 내려놨다",source:"샘플뉴스",url:"#",published:nowISO(1),thumb_type:"drama",comments:[
+{nick:"엔딩요정",text:"범인인 줄 알았는데 알고 보니 제일 불쌍한 사람이라 화도 못 냄",likes:1284,replies:[{nick:"복선수집가",text:"3화에서 이미 힌트 줬는데 우리만 못 본 거임"},{nick:"현타전문",text:"작가님은 다 계획이 있었구나"}]},
+{nick:"정주행러",text:"다음 주까지 어떻게 기다리냐고요, 제 주말 책임지세요",likes:942,replies:[{nick:"스포금지",text:"예고편만 열 번 돌려보는 중"}]},
+{nick:"팝콘각",text:"이 정도면 엔딩이 아니라 다음 시즌 예약 버튼임",likes:731,replies:[]}]},
+{id:"sample-variety",title:"예능 출연진, 게임 시작 3분 만에 제작진 예상 전부 빗나가게 했다",source:"샘플뉴스",url:"#",published:nowISO(3),thumb_type:"variety",comments:[
+{nick:"웃음참기실패",text:"제작진 표정이 출연진보다 더 웃겼음",likes:1106,replies:[{nick:"편집장인",text:"자막까지 완벽해서 두 번 웃음"}]},
+{nick:"주말예능러",text:"이 조합은 고정 가야 합니다, 케미가 이미 완성형",likes:864,replies:[]},
+{nick:"짤줍는중",text:"오늘 장면은 단톡방에 최소 일주일 돌아다닐 듯",likes:655,replies:[]}]},
+{id:"sample-music",title:"신곡 무대 공개되자 팬들 \"후렴 한 번 듣고 하루 종일 흥얼거리는 중\"",source:"샘플뉴스",url:"#",published:nowISO(5),thumb_type:"music",comments:[
+{nick:"후렴중독",text:"알람으로 해두면 노래가 미워질까 봐 차마 못 함",likes:998,replies:[{nick:"플레이리스트",text:"이미 출근길 1번 트랙 됐음"}]},
+{nick:"무대장인",text:"라이브인데 음원보다 안정적인 거 실화냐",likes:823,replies:[]},
+{nick:"귀에맴돎",text:"후렴이 머릿속에서 퇴근을 안 해요",likes:612,replies:[]}]},
+{id:"sample-good",title:"조용히 기부 이어온 방송인, 뒤늦게 알려진 선행에 응원 물결",source:"샘플뉴스",url:"#",published:nowISO(8),thumb_type:"good",comments:[
+{nick:"마음따뜻",text:"알려지려고 한 게 아니라서 더 크게 느껴짐",likes:1042,replies:[{nick:"응원합니다",text:"이런 뉴스는 많이 봐도 안 질림"}]},
+{nick:"선한영향력",text:"말보다 행동이 먼저인 사람, 오래 응원하게 됨",likes:775,replies:[]},
+{nick:"오늘의훈훈",text:"댓글창까지 평화로운 기사 오랜만이다",likes:590,replies:[]}]},
+{id:"sample-movie",title:"개봉 첫 주말 극장가 북적, 관객들 \"엔딩 크레딧까지 자리 못 떴다\"",source:"샘플뉴스",url:"#",published:nowISO(12),thumb_type:"drama",comments:[
+{nick:"팝콘완판",text:"팝콘 다 먹기 전에 몰입해서 손이 멈춤",likes:887,replies:[{nick:"쿠키영상",text:"엔딩 후 장면까지 봐야 완성임"}]},
+{nick:"주말영화",text:"큰 화면으로 보길 잘했다는 말만 반복 중",likes:701,replies:[]},
+{nick:"스포주의",text:"친구한테 말하고 싶은데 입이 근질거림",likes:534,replies:[]}]},
+{id:"sample-hot",title:"방송인 근황 사진 한 장에 팬들 \"시간만 거꾸로 가는 중이냐\" 화제",source:"샘플뉴스",url:"#",published:nowISO(18),thumb_type:"hot",comments:[
+{nick:"근황수집가",text:"저만 나이 먹고 있는 것 같은 기분은 뭘까요",likes:932,replies:[{nick:"팩폭주의",text:"사진 속 분은 관리, 우리는 방치"}]},
+{nick:"팬심가득",text:"오랜만에 봐도 반가운 얼굴은 여전하네요",likes:688,replies:[]},
+{nick:"시간여행",text:"옛날 방송 다시 보러 가는 중입니다",likes:471,replies:[]}]}
+];
+var LS_KEY="entNewsV3State";
+var state={liked:{},myComments:{},myReplies:{},lastWrite:{}};
+try{var saved=JSON.parse(localStorage.getItem(LS_KEY)||"{}");if(saved&&typeof saved==="object")state=Object.assign(state,saved)}catch(e){}
+function saveState(){try{localStorage.setItem(LS_KEY,JSON.stringify(state))}catch(e){}}
+var issues=[],openId=null,replyTarget=null;
+function hash(s){var h=0;for(var i=0;i<s.length;i++){h=((h<<5)-h+s.charCodeAt(i))|0}return "k"+Math.abs(h)}
+function issueKey(it){return String(it.id||hash((it.title||"")+"|"+(it.url||"")))}
+function commentKey(ik,c,i){return ik+"::"+(c.id||hash((c.nick||"")+"|"+(c.text||"")))}
+function mergedComments(it){
+ var ik=issueKey(it),base=Array.isArray(it.comments)?it.comments.slice():[];
+ var mine=(state.myComments[ik]||[]).slice();
+ return mine.concat(base).map(function(c,i){
+  var ck=commentKey(ik,c,i),extra=(state.myReplies[ck]||[]).slice();
+  return {nick:c.nick||"익명",text:c.text||"",likes:Number(c.likes||0),
+   replies:extra.concat(Array.isArray(c.replies)?c.replies:[]),_key:ck,_idx:i};
+ });
+}
+function likeCount(c){return c.likes+(state.liked[c._key]?1:0)}
+function totalLikes(it){return mergedComments(it).reduce(function(a,c){return a+likeCount(c)},0)}
+function relTime(iso){
+ var t=Date.parse(iso);if(isNaN(t))return "";
+ var m=Math.max(0,Math.floor((Date.now()-t)/60000));
+ if(m<1)return "방금 전";if(m<60)return m+"분 전";
+ var h=Math.floor(m/60);if(h<24)return h+"시간 전";
+ return Math.floor(h/24)+"일 전";
+}
+function thumbType(it){
+ if(it.thumb_type)return it.thumb_type;
+ var t=it.title||"";
+ if(/음악|콘서트|시상식|신곡|앨범|무대|가수/.test(t))return "music";
+ if(/기부|미담|선행|봉사/.test(t))return "good";
+ if(/예능|방송|출연|mc|MC/.test(t))return "variety";
+ if(/드라마|넷플릭스|영화|시리즈|극장/.test(t))return "drama";
+ return "hot";
+}
+function thumbURI(type){
+ var conf={
+  drama:["#1A73E8","#0B3D91","▶","DRAMA"],
+  variety:["#F9AB00","#E37400","★","VARIETY"],
+  music:["#A142F4","#5E35B1","♪","MUSIC"],
+  good:["#188038","#0D652D","♥","GOOD"],
+  hot:["#D93025","#A50E0E","!","HOT"]
+ }[type]||["#5F6368","#3C4043","•","NEWS"];
+ var svg="<svg xmlns='http://www.w3.org/2000/svg' width='192' height='144' viewBox='0 0 192 144'>"
+ +"<defs><linearGradient id='g' x1='0' y1='0' x2='1' y2='1'>"
+ +"<stop offset='0' stop-color='"+conf[0]+"'/><stop offset='1' stop-color='"+conf[1]+"'/></linearGradient></defs>"
+ +"<rect width='192' height='144' fill='url(#g)'/>"
+ +"<circle cx='158' cy='18' r='42' fill='rgba(255,255,255,.16)'/>"
+ +"<circle cx='22' cy='132' r='34' fill='rgba(0,0,0,.14)'/>"
+ +"<text x='96' y='78' text-anchor='middle' font-size='52' fill='white' font-family='sans-serif' font-weight='700'>"+conf[2]+"</text>"
+ +"<text x='96' y='112' text-anchor='middle' font-size='15' letter-spacing='3' fill='rgba(255,255,255,.92)' font-family='sans-serif' font-weight='700'>"+conf[3]+"</text></svg>";
+ return "data:image/svg+xml;charset=UTF-8,"+encodeURIComponent(svg);
+}
+var toastTimer=null;
+function toast(msg){var el=$("toast");el.textContent=msg;el.classList.add("show");clearTimeout(toastTimer);toastTimer=setTimeout(function(){el.classList.remove("show")},2600)}
+function sortedIssues(){
+ var arr=issues.slice(),mode=$("sortSel").value;
+ if(mode==="popular")arr.sort(function(a,b){return totalLikes(b)-totalLikes(a)});
+ else arr.sort(function(a,b){return Date.parse(b.published||0)-Date.parse(a.published||0)});
+ return arr;
+}
+function commentHTML(it,c,rank){
+ var liked=!!state.liked[c._key],reps=c.replies||[];
+ var h="<div class='comment'><div class='nick'><span class='rank'>"+rank+"</span>"+esc(c.nick)+"</div>";
+ h+="<div class='ctext'>"+esc(c.text)+"</div>";
+ h+="<div class='actions'><div class='action-left'>"
+  +"<button class='text-btn' data-act='card' data-key='"+esc(c._key)+"'>짤 저장</button>"
+  +"<button class='text-btn' data-act='copy' data-key='"+esc(c._key)+"'>복사</button>"
+  +"<button class='text-btn' data-act='reply' data-key='"+esc(c._key)+"' data-nick='"+esc(c.nick)+"'>답글 쓰기</button></div>"
+  +"<button class='like-btn"+(liked?" liked":"")+"' data-act='like' data-key='"+esc(c._key)+"'>👍 "+likeCount(c).toLocaleString()+"</button></div>";
+ if(reps.length){
+  h+="<button class='replies-toggle' data-act='toggle-replies'>답글 "+reps.length+"개 보기 ▾</button><div class='replies'>";
+  reps.forEach(function(r){h+="<div class='reply'><div class='nick'>"+esc(r.nick||"익명")+"</div><div class='ctext'>"+esc(r.text)+"</div></div>"});
+  h+="</div>";
+ }
+ return h+"</div>";
+}
+function detailHTML(it){
+ var comments=mergedComments(it);
+ var src=esc(it.source||"원문");
+ var link=(it.url&&it.url!=="#")
+  ?"<a class='source-link' href='"+esc(it.url)+"' target='_blank' rel='noopener'>"+src+" · <b>원문 기사 보기 ↗</b></a>"
+  :"<a class='source-link' href='#' data-act='sample-link'>"+src+" · <b>원문 기사 보기 ↗</b></a>";
+ var h="<div class='detail-top'><b>베스트 댓글</b>"+link+"</div>";
+ if(!comments.length)h+="<div class='empty'>아직 댓글이 없습니다.<br>아래 입력창에 첫 한 줄을 남겨 보세요.</div>";
+ comments.forEach(function(c,i){h+=commentHTML(it,c,i+1)});
+ return h;
+}
+function render(){
+ var list=$("list");list.innerHTML="";
+ var arr=sortedIssues();
+ if(!arr.length){list.innerHTML="<div class='empty'>표시할 뉴스가 없습니다.</div>";return}
+ arr.forEach(function(it,idx){
+  var ik=issueKey(it),comments=mergedComments(it);
+  var row=document.createElement("article");
+  row.className="row";row.dataset.id=ik;
+  row.innerHTML="<div class='row-main'><div class='row-title'>"+esc(it.title)+"</div>"
+   +"<div class='meta'>베스트 댓글 "+comments.length+" · 👍 "+totalLikes(it).toLocaleString()
+   +(relTime(it.published)?" · "+relTime(it.published):"")+"</div></div>"
+   +"<img class='thumb' alt='' src='"+thumbURI(thumbType(it))+"'>";
+  row.addEventListener("click",function(){toggleIssue(ik)});
+  list.appendChild(row);
+  var detail=document.createElement("section");
+  detail.className="detail"+(openId===ik?" open":"");
+  detail.dataset.id=ik;
+  if(openId===ik)detail.innerHTML=detailHTML(it);
+  detail.addEventListener("click",function(e){onDetailClick(e,it)});
+  list.appendChild(detail);
+  if(idx===2)list.appendChild(document.createComment(" AD_SLOT_MID "));
+ });
+ $("inputBar").classList.toggle("show",!!openId);
+}
+function findIssue(ik){return issues.filter(function(it){return issueKey(it)===ik})[0]}
+function toggleIssue(ik){
+ openId=(openId===ik)?null:ik;
+ if(!openId)clearReply();
+ render();
+ if(openId){
+  var row=document.querySelector(".row[data-id='"+CSS.escape(openId)+"']");
+  if(row)row.scrollIntoView({block:"start",behavior:"smooth"});
+ }
+}
+function findComment(it,key){
+ return mergedComments(it).filter(function(c){return c._key===key})[0];
+}
+function onDetailClick(e,it){
+ var btn=e.target.closest("[data-act]");if(!btn)return;
+ var act=btn.dataset.act,key=btn.dataset.key;
+ if(act==="sample-link"){e.preventDefault();toast("샘플 기사입니다. 실제 뉴스가 갱신되면 원문으로 연결됩니다.");return}
+ if(act==="toggle-replies"){
+  var box=btn.nextElementSibling,open=box.classList.toggle("open");
+  btn.textContent=open?"답글 접기 ▴":"답글 "+box.children.length+"개 보기 ▾";return;
+ }
+ var c=findComment(it,key);if(!c)return;
+ if(act==="like"){
+  if(state.liked[key])delete state.liked[key];else state.liked[key]=1;
+  saveState();render();
+ }else if(act==="copy"){copyText(c.text)}
+ else if(act==="card"){makeCard(it,c)}
+ else if(act==="reply"){
+  replyTarget={issueId:issueKey(it),commentKey:key,nick:c.nick};
+  $("replyModeText").textContent="@"+c.nick+"님께 답글 남기기...";
+  $("replyMode").classList.add("show");
+  $("draft").placeholder="@"+c.nick+"님께 답글 남기기...";
+  $("draft").focus();
+ }
+}
+function copyText(text){
+ function done(){toast("복사했습니다.")}
+ if(navigator.clipboard&&navigator.clipboard.writeText){
+  navigator.clipboard.writeText(text).then(done).catch(function(){fallbackCopy(text);done()});
+ }else{fallbackCopy(text);done()}
+}
+function fallbackCopy(text){
+ var ta=document.createElement("textarea");ta.value=text;ta.style.position="fixed";ta.style.opacity="0";
+ document.body.appendChild(ta);ta.select();try{document.execCommand("copy")}catch(e){}ta.remove();
+}
+function clearReply(){
+ replyTarget=null;$("replyMode").classList.remove("show");
+ $("draft").placeholder="한 줄 드립 남기기";
+}
+$("cancelReply").addEventListener("click",clearReply);
+$("sortSel").addEventListener("change",render);
+function submitDraft(){
+ if(!openId)return;
+ var text=$("draft").value.trim();
+ var compact=text.replace(/\s+/g,"");
+ if(compact.length<2||/^[ㄱ-ㅎㅏ-ㅣ]+$/.test(compact)){
+  toast("두 글자 이상, 자음·모음만으로는 등록할 수 없습니다.");return;
+ }
+ var place=replyTarget?("reply:"+replyTarget.commentKey):("issue:"+openId);
+ var last=state.lastWrite[place];
+ if(last&&last.nick==="나"){
+  var remain=Math.ceil((30000-(Date.now()-last.at))/1000);
+  if(remain>0){toast("연속 작성은 "+remain+"초 후 가능합니다.");return}
+  if(last.text===text){toast("직전과 같은 내용은 중복 등록할 수 없습니다.");return}
+ }
+ if(replyTarget){
+  if(!state.myReplies[replyTarget.commentKey])state.myReplies[replyTarget.commentKey]=[];
+  state.myReplies[replyTarget.commentKey].unshift({nick:"나",text:text});
+ }else{
+  if(!state.myComments[openId])state.myComments[openId]=[];
+  state.myComments[openId].unshift({id:"me"+Date.now(),nick:"나",text:text,likes:0,replies:[]});
+ }
+ state.lastWrite[place]={nick:"나",text:text,at:Date.now()};
+ saveState();$("draft").value="";clearReply();render();
+ toast("등록했습니다.");
+}
+$("sendBtn").addEventListener("click",submitDraft);
+$("draft").addEventListener("keydown",function(e){if(e.key==="Enter")submitDraft()});
+/* Supabase 연동 위치: submitDraft()와 mergedComments()를 서버 조회/등록으로 교체하면
+   여러 사용자의 댓글이 실시간으로 공유됩니다. 지금은 localStorage만 사용합니다. */
+function wrapLines(ctx,text,maxW){
+ var words=String(text).split(/\s+/),lines=[],line="";
+ words.forEach(function(w){
+  var test=line?line+" "+w:w;
+  if(ctx.measureText(test).width>maxW&&line){lines.push(line);line=w}else line=test;
+  while(ctx.measureText(line).width>maxW&&line.length>1){
+   var cut=line.length-1;
+   while(cut>1&&ctx.measureText(line.slice(0,cut)).width>maxW)cut--;
+   lines.push(line.slice(0,cut));line=line.slice(cut);
+  }
+ });
+ if(line)lines.push(line);return lines;
+}
+function makeCard(it,c){
+ var cv=document.createElement("canvas");cv.width=1080;cv.height=1080;
+ var x=cv.getContext("2d"),dark=window.matchMedia("(prefers-color-scheme: dark)").matches;
+ x.fillStyle=dark?"#131314":"#FFFFFF";x.fillRect(0,0,1080,1080);
+ x.fillStyle="#1A73E8";x.fillRect(0,0,1080,14);
+ x.textAlign="left";x.fillStyle=dark?"#E3E3E3":"#1F1F1F";
+ x.font="800 40px sans-serif";x.fillText("연예·방송 뉴스.",80,110);
+ var sizes=[60,50,42,34],chosen=null;
+ for(var i=0;i<sizes.length;i++){
+  x.font="800 "+sizes[i]+"px sans-serif";
+  var tl=wrapLines(x,it.title,920);
+  x.font="500 "+Math.round(sizes[i]*0.82)+"px sans-serif";
+  var cl=wrapLines(x,"“"+c.text+"”",920);
+  var height=tl.length*sizes[i]*1.35+70+cl.length*sizes[i]*0.82*1.45;
+  chosen={size:sizes[i],tl:tl,cl:cl};
+  if(210+height<900)break;
+ }
+ var y=215;x.fillStyle=dark?"#E3E3E3":"#1F1F1F";
+ x.font="800 "+chosen.size+"px sans-serif";
+ chosen.tl.forEach(function(line){x.fillText(line,80,y);y+=chosen.size*1.35});
+ y+=38;x.fillStyle="#1A73E8";x.fillRect(80,y-28,64,7);y+=42;
+ x.fillStyle=dark?"#E3E3E3":"#1F1F1F";
+ x.font="500 "+Math.round(chosen.size*0.82)+"px sans-serif";
+ chosen.cl.forEach(function(line){x.fillText(line,80,y);y+=chosen.size*0.82*1.45});
+ x.fillStyle=dark?"#9AA0A6":"#5F6368";x.font="500 32px sans-serif";
+ x.fillText("- "+c.nick,80,Math.min(y+18,940));
+ var d=new Date(),date=d.getFullYear()+". "+(d.getMonth()+1)+". "+d.getDate()+".";
+ x.textAlign="right";x.fillText(date,1000,1005);
+ $("cardImg").src=cv.toDataURL("image/png");
+ $("cardModal").classList.add("open");
+}
+var MODALS={
+ about:["서비스 소개","<p>연예·방송 이슈 제목을 한눈에 훑고, 베스트 댓글과 답글로 가볍게 웃는 무료 웹앱입니다. 기사 본문과 사진은 제공하지 않으며 원문 링크로 연결합니다.</p>"],
+ policy:["편집 원칙","<p>열애·논란·사생활·범죄 등 명예훼손 위험이 큰 키워드가 들어간 제목은 자동 수집 단계에서 제외합니다. 실존 인물을 향한 악플, 외모 비하, 허위 사실은 금지합니다.</p>"],
+ copyright:["저작권·삭제 요청","<p>기사 제목, 언론사명, 원문 링크만 표시합니다. 권리 침해가 우려되는 항목은 운영자에게 제목과 주소를 알려 주시면 확인 후 삭제하겠습니다.</p>"]
+};
+document.querySelectorAll("[data-modal]").forEach(function(b){
+ b.addEventListener("click",function(){
+  var m=MODALS[b.dataset.modal];$("modalTitle").textContent=m[0];$("modalBody").innerHTML=m[1];
+  $("infoModal").classList.add("open");
+ });
+});
+document.querySelectorAll("[data-close]").forEach(function(b){
+ b.addEventListener("click",function(){$(b.dataset.close).classList.remove("open")});
+});
+document.querySelectorAll(".modal").forEach(function(m){
+ m.addEventListener("click",function(e){if(e.target===m)m.classList.remove("open")});
+});
+function normalizeData(data){
+ var arr=Array.isArray(data)?data:(data.issues||data.items||data.news||[]);
+ return arr.filter(function(it){return it&&it.title}).map(function(it){
+  return {id:it.id,title:String(it.title),source:it.source||"원문",url:it.url||"#",
+   published:it.published||it.pubDate||"",thumb_type:it.thumb_type||"",
+   comments:Array.isArray(it.comments)?it.comments:[]};
+ });
+}
+function showUpdated(data,fallback){
+ var el=$("updated");
+ if(fallback){el.textContent="샘플 뉴스를 표시 중입니다. 배포 후 15분마다 자동 갱신됩니다.";return}
+ if(data&&data.updated_at){
+  var d=new Date(data.updated_at);
+  el.textContent=isNaN(d)?"":"마지막 갱신 "+d.toLocaleString("ko-KR",{month:"numeric",day:"numeric",hour:"numeric",minute:"2-digit"});
+ }
+}
+function loadData(){
+ fetch("./data.json",{cache:"no-store"}).then(function(r){
+  if(!r.ok)throw new Error("data.json "+r.status);return r.json();
+ }).then(function(data){
+  var arr=normalizeData(data);
+  if(!arr.length)throw new Error("empty");
+  issues=arr;showUpdated(data,false);render();
+ }).catch(function(){
+  issues=SAMPLE.slice();showUpdated(null,true);render();
+ });
+}
+loadData();
+</script>
+</body>
+</html>
