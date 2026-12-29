@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T22:33:21.655827+09:00",
+  "updated_at": "2026-12-29T23:27:33.613614+09:00",
   "issues": [
     {
       "id": "9cabb1f58bad",
@@ -17,6 +17,15 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1GTjZ6ZDIwMEF5YTdTdFRVejJlXzc1VS03OHlTZm5lNHI5eFlmcTRvMEREellYVnBQdE1GaWphTTJJbzhFb2tMeWhiMDBUYkxWT0hYVUlJam5EbzRjbTQzZ1YzUElOdw?oc=5",
       "published": "2026-12-29T19:42:00+09:00",
       "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "43000d9a35ac",
+      "title": "‘현대家 며느리’ 노현정, 방송 떠난 지 20년 만에 유튜버로 복귀",
+      "source": "주간조선",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5QZzFuZ0N2dHAyTGNwcTJ2ejkwOFQ3TW9HN2EwQXQ5YVRWZmppU29qMlFSWmlOZG5xNVhjdTBvVE9obHY0NVhFSVRPOXo5T0NjQmg0WXBYX21oYlhUcTdwdk9mTkVIQVJKRDg4?oc=5",
+      "published": "2026-12-29T19:28:17+09:00",
+      "thumb_type": "variety",
       "comments": []
     },
     {
@@ -65,6 +74,15 @@
       "comments": []
     },
     {
+      "id": "b8f5ec3884d5",
+      "title": "아내 이어 딸도… KCM, 15년 숨긴 가족 ‘줄데뷔’ 눈총",
+      "source": "스포츠경향",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PUlhuSGp2MXhhRlBtS0NtTjJOZzFHWDhlS1BpMmZKVTBrNmVJT3V2LWJfWmVwOFVsZmNqVEhaUDJ0UmxHUHNmaHp3RWFIVmxJV2FFeGlmb3FPeVc3d2fSAWNBVV95cUxNY0N1N0RSYThGS1dpcGhHMXlUQlM1Rm9BTzJZUzJyOHBRMlZPNmdrNG1rYkY4QkFXek1wX0t3S283TmhNa2hCNEl1WWlUREFMR2dzNll5Y0VEV29lTHlpWjVTNUU?oc=5",
+      "published": "2026-12-29T15:29:00+09:00",
+      "thumb_type": "music",
+      "comments": []
+    },
+    {
       "id": "b93f93c908dc",
       "title": "[가요소식] 라잇썸, 데뷔 첫 일본 쇼케이스…\"팬 없었다면 불가능\"",
       "source": "연합뉴스",
@@ -98,6 +116,15 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9JZTdOaS1vTHFna19IbnB6MEZoemg4MGdIUlpiMXZWMnNfa3FjR2o0Q1d2bk8zdDRVTVRxZ0V6bHJyUlYwczBEdFhKVFVLVno0UVpNNGlEOU51QXM0TVEzNGV3LUcxU1pKamotdGZOMGtoWjjSAWZBVV95cUxOSGNXQlYwSkNuMU1CUlNma2VfQXVqV1ZqdURiSmtjckhvWDI2OFBUODlqTC05QzNtV2EtcUprOW1WVnhDVWIzQnlMNXJwQ3VENEVuckRIU3d4RFhsMVNESkhnZFBLc1E?oc=5",
       "published": "2026-12-29T14:40:00+09:00",
       "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "ee6727b0da72",
+      "title": "‘산불 막은 배우’ 김민, 예능 출연료 1000만원 전액 기부",
+      "source": "동아일보",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA0eDBpcGo4dnZWdUQ1RE5oTERVSF9WNU5XUTM4Mm53LUFqdmdTaThKX3VSUnQ3MjZyaVVjRFZ6Mzd1aTZick5CV004eUNfZmpuRUlSWlRiLXJldzlrY1h0YWlKeC1idHQwdV9UUUZITzZJeFdVd1HSAWZBVV95cUxOR2pTWDlDYjZHcVVJbWtFMi1WN2YtdDJTcTg4bUF4ckNDWURZT0YwaEFNcEdmT2lDUmRVQjBqRmdQZ0ZfeFRyMzhNSjRvdnZZOEEwZzUxbnpNVGpaZ1VHUENDOGdhdUE?oc=5",
+      "published": "2026-12-29T14:22:00+09:00",
+      "thumb_type": "good",
       "comments": []
     },
     {
@@ -227,48 +254,21 @@
       "comments": []
     },
     {
+      "id": "91c07d022510",
+      "title": "설현, 오늘 'MBC 연예대상' 뜬다",
+      "source": "bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1icmpfcklUN0xpeVNMV2lObW5sWWNRRktyQ2puRDhYcno4X3FGRklFZjZwa18tY2R5aXc3NnZYWUU1a01TX2xadEFfakRFSF9tRmhLOFdlYWNBQlR1ZFlsM1hqQVM?oc=5",
+      "published": "2026-12-29T10:51:04+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "c092a4cb94e4",
       "title": "'해리포터' 드라마도 통했다…공개 3일만에 전 세계 시청자 4680만명 돌파",
       "source": "전자신문",
       "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE44N1ROaEZ1RkVORGlaSXQwNWFKOUVaRHFjVTJrYzdlbElJN0t2b0psc2VCVFdKUGp0M0hNeXRRd1R0MDI1NTZTVFRYR25yUQ?oc=5",
       "published": "2026-12-29T10:47:48+09:00",
       "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "5cd69a423ffc",
-      "title": "\"연예인 가족 세습 좀 없애라\" '15년 숨긴' KCM♥방예원 첫째 딸, '연예인급 미모'라더니 데뷔 소식에 뭇매…얼굴 공개 8개월만 [뮤즈이슈]",
-      "source": "네이트",
-      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE94ZXd4X2pnSnZxMG5NbjZoMk5yM2pXNnZ6eC1WUFNYTl9fVEFDSHBMN3V5anlNNXl2Nk5ZSm4tSTNhMHJ6LTFXX2dESE8yTmQ2ak44?oc=5",
-      "published": "2026-12-29T10:44:00+09:00",
-      "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "2fc3605d6469",
-      "title": "두상에 필러 50개 맞은 中 성형 인플루언서, 장원영 만나더니…",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wVzJQenBMTUFrTVpPd1hhcmM4eWRTbVpUMmhwYUp3NkdGVXNNY2NFWDhEYTBfT1RDcUVBRVFDODB1Y3QzMDZtWmRkTVVzdjFpbFk2Yk1qaXF6QQ?oc=5",
-      "published": "2026-12-29T10:42:13+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "5d0224ff371e",
-      "title": "대만 배우 임옥서, 27일 자택서 숨진 채 발견…향년 33세",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4zQmVSRDc3STIwZDVSMHEtZkJrcjl2X0F6c1hMVzRodjB0ZXNVczV1UUUzSlR1djBkTTdKdVNkZnJjNnBPX0stMzhpOExnOVM3TEJoYXE2MEQ?oc=5",
-      "published": "2026-12-29T10:20:15+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "e756417ff760",
-      "title": "가수 이소라, 17년 만에 라디오 DJ로 돌아온다…‘정오의 희망곡’ 진행",
-      "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1kWDI2bEJTa0d3NVlGZVBDcHM3VWJtZHVzeUpRc0cza0VNSFRrb2hHUDJkZGx6dFozVlRYMkpMUjhkeW5hTWRLem03dUxXd3k5TFJFRnRhZTl0QdIBX0FVX3lxTE42cXltWlFwLW5iZXR4cVY2SE01U1EyR3F1c1Y4aXJsenBoWEFPRGNSVUVuUW5Da3JSZnQyRXFpX0p6Q1hja2FFSF9CQ3VzNldTck13Zi1aeDJVdlFxYU1B?oc=5",
-      "published": "2026-12-29T10:15:00+09:00",
-      "thumb_type": "music",
       "comments": []
     }
   ]
