@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T07:04:28.396538+09:00",
+  "updated_at": "2026-12-30T07:44:11.406680+09:00",
   "issues": [
     {
       "id": "27837ddf5391",
@@ -53,6 +53,15 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9FOV82TnBURVhIQmtfU18xclhnUWRXUHpSeXg3Nmo3RFB2WWNGSHpXQ2ptbWdtOG84d0hTR0N6d1Q0WHAtLTk3S1Nrdy10RmJ4UzRmUUNsSnoyR3hDcUhRS0kzclBwVlU5Z0ZnWHZHSllrOEZJdGfSAWZBVV95cUxPcjExdUtDNFBOa2RjMDNpVkNaREZVaEl0UXFKdl9xdWROQUlUOF9ZR3QtdnpJWHd3UmRBcmgzWkxEa1NOR3R0NU1RSll1d01TMVpVWDYtOHJMOXUxWElFN3NhaW9Fd0E?oc=5",
       "published": "2026-12-30T02:29:49+09:00",
       "thumb_type": "good",
+      "comments": []
+    },
+    {
+      "id": "9cc1622c074f",
+      "title": "김연경, 여성 운동선수 최초 MBC 연예대상…\"함께해서 행복\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1vTkVHREdIWENtVW9QakdTbTF2bThIdkJqakxzOUJfektXZEM2a1dlWFg4N0pQMkd6ODRTdm1ZR0FEY3MybWtEOW9ISUEzcGs5ZUtGSHV4U2NrcUnSAWBBVV95cUxObWlfVVYyYVNmdmtWeU9DLTdVUmlzV3V2ZUUtUS05LXV4MFJnNDZvZHctOExXUDBjQ2s3b2JNTmhNZnNCVDV3UkNVck1SSDJ1dFpTUmhuQlo4VXpJSVJROVY?oc=5",
+      "published": "2026-12-30T02:18:29+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -260,15 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE82Um1iVWVUVnFlR3ZYWHVYVkhySzhGNzJYRVc0UVBHZUl4TnJQRnNneWpaSThuaW9ycXMwZFUwQUVQZkhiTUgyaTg4WDFkODZpMjVQeWdMb1Znb3RXTXJ4Y1JCZkltdw?oc=5",
       "published": "2026-12-29T15:18:44+09:00",
       "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "40716f9acf00",
-      "title": "배우 안보현, 소아암·희귀질환 환아에 1억원 기부",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1QZG9QckNuSTFzcDNoSGx0ZlNCSFg4dnQ4NmZRRlZkYW1HNVdWXzRrSklLdGkydE9hVkRwNkNvaFhsSFZtT1hlQ1NwYzNOZUo2SkdaWFdtb1JTejZGNmZLY050ZEJQdw?oc=5",
-      "published": "2026-12-29T15:09:00+09:00",
-      "thumb_type": "good",
       "comments": []
     }
   ]
