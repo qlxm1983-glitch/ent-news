@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-30T20:55:32.626620+09:00",
+  "updated_at": "2026-12-30T21:42:33.134918+09:00",
   "issues": [
     {
       "id": "25dff0c3873a",
@@ -8,6 +8,15 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TR1RYSlQtUlhVWXVtN2hERlpCdUlBTEtEMFlSc1pDamRDOXM2ZmZ2a1FZTTBqSkx0aTVtNkpZWkJWUThPZTU0SUFlMHVmSW1YTkxuSXZ0aHI3dk9GV1B4bkNtZFVtUnJJeTZaQjZURzVMZVXSAXhBVV95cUxPM1lzOS13YTZoUW5UV1paaTloRFlrekJMMWM4bC1zMFJrbDYxQkdCbHc3VW5QOVFzSmZ0N0tubWtyTHVVYlpobS1NTWZIMDJGTENTRGxOV2RyWEVmNEhoeGx2SGJjSHZrV3A0NDc0NU0wZklicUlaV1U?oc=5",
       "published": "2026-12-30T19:56:29+09:00",
       "thumb_type": "music",
+      "comments": []
+    },
+    {
+      "id": "ee6a60d45983",
+      "title": "[2026 연말 결산②] 극장가 외화 흥행 일색…'왕사남', '군체' 겨우 체면 차렸다",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBhazBQYUY2NXZEUXExeWJELVZYWEo2VUQtai1fVi1paEo4elEyX1FaN2RxWVl0c1h2QXVGcTljVkhMczZudV9fQklaQU5XWndfWW1Uc0xLWU5VUmpM?oc=5",
+      "published": "2026-12-30T18:20:00+09:00",
+      "thumb_type": "drama",
       "comments": []
     },
     {
@@ -61,6 +70,15 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOXzEyUm9jY0R4cmhvXy1GOGozRkFDRFlwWUtnNHc1Y2djVmdXYklTUlVZNC1nZzFIaGVrZ24tWF9pcnhDNjMzaXFWclVSeHJSMmZkODFvLVQtSmhRSzNYLWROYk9tVWdkZ0ZvaGlBY2NtOG5mSVdqSzhPSTc3UWJ3enhfNzhNVDZWNHRrd29Tbw?oc=5",
       "published": "2026-12-30T16:54:57+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "a3046962a498",
+      "title": "‘고딩형사’ 윤경호 \"조정석과 흥행 공약 예약…전국 노안 고딩들도 만나고파\"",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBGX00wMXVRRGhzdndSZnIwSmNmMGJPREttdFdVdmh2S0RGS2hRY19XQzBFZDlQbExfMmRhcWJfTkx3S0ZHb0hHMlZhLVhrY2I3dk1xeg?oc=5",
+      "published": "2026-12-30T16:54:30+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -251,24 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eS1VMS1lT2NsdGQzamlNUlNLZUx2QTRZUGV1TWNIdWNHQWxfX1IxQ3JpbHlZWWNRV1lsRGJySktiemw3dFlrclh4REpLZ2Y2c2VKSC1INHR6N1k?oc=5",
       "published": "2026-12-30T11:31:00+09:00",
       "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "39f9c594baa3",
-      "title": "백현·첸·시우민, 내년 1월 엑소 떠난다…팀명 사용 불가",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1BNUVnVTZDMWdOdzNqMF9aakRCWDdqZlU4LS0wNVR2ZEhkbVFmSzQ5X3ZLdmZmNU1wYUZmTEdVSHlHTm5raHIyQjdCZ3NEdGJraW44WUVFTGlPZXBvOVptM080dzhlX2s?oc=5",
-      "published": "2026-12-30T11:22:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "912eec857687",
-      "title": "베스티 측 \"‘연애의 조건’ 등 음원 해외 무단 등록 법적대응\"",
-      "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFA2ZUMza0pqQVhMQmhYd1Y2RnhMc3R1R0k4blVGME1CTnZXN2tTTmdHclNPMzJFTU5vQm9IZWxuZ3pQcGY1OUtXck5VbWpaSVBUb1AzZQ?oc=5",
-      "published": "2026-12-30T11:21:00+09:00",
-      "thumb_type": "hot",
       "comments": []
     }
   ]
