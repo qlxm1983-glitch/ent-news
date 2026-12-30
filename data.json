@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T06:52:42.343769+09:00",
+  "updated_at": "2026-12-31T07:30:55.773605+09:00",
   "issues": [
     {
       "id": "59117a545365",
@@ -43,6 +43,15 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HYVRwbm1DMkRnemtOMm5HMjV2NUUwREpraGpveGhhWlprVTgzcmd2VTg2aExsOVpsVnVyRzBSbFZBUmRjMndaQWNncTNvanV1NWY3Vk5QeEVsNDTSAWBBVV95cUxNcVFEM1pPOHJYMHFLMHo4aWZKWmFsQVlaN01QNXRNcnFLVWpsNEpmUl9waEV6NEhoOV9meXdpQ2dPdkFYTUNOcm5Zb29zZ2RacDBxZHBvenJGaHBjRnZwOHo?oc=5",
       "published": "2026-12-31T01:16:03+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "8413e5adf42c",
+      "title": "\"언젠가 조용히 사라지겠다\" 유재석, 의미심장 대상 소감 [2026 SBS 연예대상]",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOG02VlNOOEd4NU5MZERKemF5MHJHMmJ1cGN6OW9YVGd5LTBod09hdEpfMkt6bzh4TFBncHl1Wl9uZnhaWmdRalpjN1d5NHRUNHB5V1hQTjVSb2hXVXJzemRPSTRsOTFqc0pHOFlHaVVEVC1wSVR0V001bWFSWHMxb0xiekFJdmVzWGwzRzV1UQ?oc=5",
+      "published": "2026-12-31T01:12:00+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -259,15 +268,6 @@
       "source": "씨네21",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE03NVEtdVF0RExwd0pYYmIwZnZ1TnlMOWVnWHc0eDh4QWdzd19BaVZBWS1IQ3Vwb3ZTelpvTkFrWUFKY2dYS1hQd19wQlhCSUJoS052QXV3?oc=5",
       "published": "2026-12-30T16:05:00+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "a4b62463de5a",
-      "title": "수지, 연기에 기획까지 참여…“새 별명 ‘이별의 아이콘’ 어때요?”",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HZkJ0c0dHNXZkYWlyS1Jldk1Hd0pUZXAzOU1sMi1yemtTeE81XzMxTmNDblBfSVRnZVlraFhaQVNraUExUDQySFQ2YW1Dc2FSUVhMb3VjTTM3NG9kX0tpUzA3WjNhR1N0RGU5eHozWGJudw?oc=5",
-      "published": "2026-12-30T15:34:00+09:00",
       "thumb_type": "drama",
       "comments": []
     }
