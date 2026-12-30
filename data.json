@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-30T21:42:33.134918+09:00",
+  "updated_at": "2026-12-30T22:42:41.058957+09:00",
   "issues": [
+    {
+      "id": "dcea7686daa1",
+      "title": "사미자, 수입도 없는데 건보료 '매달 120만원'...왜?",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ya1ViRjUtMDhsMjR0VHlpZk1ibkpGbVBBdWhVYldGNGxPTXRVSkhFTlVoZ2pnSXFpQ0ZGdWVlTWY5N1plem53Z1dfbWVFd0xUWWNUdVE2Y0FLY29RZHZHLVRZQ3ZKUWpTSzQtbnhUSkpMMUHSAXhBVV95cUxOVVpockkxZ0NmeW0zWGVhdC1KdWM3MWc4UHl3bEFhTVRCZmJFSGZpZUdrN2hCdm1MUEJDejV6MURwd1o4NGk4azZMV3lsWjF1ck1DX1BzbllqTTZPN1BrUjFZQUxqemdSa0t4QVdxZ2xoVndleXg5MlI?oc=5",
+      "published": "2026-12-30T21:38:38+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
     {
       "id": "25dff0c3873a",
       "title": "핑클 컴백 앞둔 이효리...\"체력적으로 힘들어서 마음 흔들려\"",
@@ -8,6 +17,15 @@
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TR1RYSlQtUlhVWXVtN2hERlpCdUlBTEtEMFlSc1pDamRDOXM2ZmZ2a1FZTTBqSkx0aTVtNkpZWkJWUThPZTU0SUFlMHVmSW1YTkxuSXZ0aHI3dk9GV1B4bkNtZFVtUnJJeTZaQjZURzVMZVXSAXhBVV95cUxPM1lzOS13YTZoUW5UV1paaTloRFlrekJMMWM4bC1zMFJrbDYxQkdCbHc3VW5QOVFzSmZ0N0tubWtyTHVVYlpobS1NTWZIMDJGTENTRGxOV2RyWEVmNEhoeGx2SGJjSHZrV3A0NDc0NU0wZklicUlaV1U?oc=5",
       "published": "2026-12-30T19:56:29+09:00",
       "thumb_type": "music",
+      "comments": []
+    },
+    {
+      "id": "d98e464b597e",
+      "title": "5000원 햄버거 팔아 10년 만에 '건물 5채→24채'…비결 뭐길래",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWWGRwSXBleVpZaHFLaU5jY01FeXZybjVHa1g1UXJPdFBJbGlZczRhWXpWUlU0dkxPUkRXMTlpLVE1OHFTeEJIcklBemV0VDFUWGo4MExOMld1TEgtOHlLcXQ2TVd2dWhNcmhBcHhiNzgxNHfSAXhBVV95cUxNRXJLTm5XX3gtRURSazE5cEp5Y1NmdW10M3ZfM2JXVTR3YlhuSVdzUzM1TDRDTWpNTDRHX05NdmZXa2Z0UE5sTW1xeDZVSE85SEFvT2tFYk1vYjZpUHRXWDFBa0ZjeUJ1ZGlxMEJtS0dIY2pfVHdKcnY?oc=5",
+      "published": "2026-12-30T19:52:24+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -26,6 +44,15 @@
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFQmNYSWdxWTF2c2FxSWZKY3pWWkxlek93Nkw4NV9KNUprMXJ3RmdjZVVMdmcwMmxYVk5NaUdVMlRsNk9LOG9ZYUdSSWxBTE0wNTZrel9R?oc=5",
       "published": "2026-12-30T18:05:00+09:00",
       "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "e0bab88c09a3",
+      "title": "[영상] “학생으로 위장한 형사 VS 형사같이 보이는 학생”…누가 진짜 학생일까, 영화 ‘고딩형사’",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9od1d5aV9rVl9NWjJZc0s2ZFNMNkxmRlpJcS14M191OFFodmxvU0ZqeDdtNGM2SS1PaFpmSWFlbkNvQnpNVElJSkRmbFhORC1KWGZ0Qmh3RTNtdV9EYi1Oam0xQ3BwQQ?oc=5",
+      "published": "2026-12-30T17:56:00+09:00",
+      "thumb_type": "drama",
       "comments": []
     },
     {
@@ -241,33 +268,6 @@
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOWC1GNkduWldxM2lRLXVuSnUyQ21nX2cybzB6dWFVYnpZTTcweXFXRlJMR1FtdGJSX25vbmVmLXZ2Z2ZFeXBpaVZxQUJ6dm1hcjZNdGRUWm81YjIzcy16dTRxSTZyamlJZndRT2cwS0hkRm0yZFpNaVN4dVRkN1NxeUdnZDZ4SDFmMXZfa2pkZmJEZzTSAacBQVVfeXFMT0liZVJiU005ZjYyVEFQZlRGNVRjYzdsanREcDVfRE95MTduS3h2MDFxWEx4TXhoSjdoZDdKUWk5UnpUS1dUZTMwSnhjU2FmRC1NYWlMWXRqU0hSRFFRMGh2elMyWDdNMFBsTmVSdjUtY05NOS1nVjJFdVJ1amV3VVNwWjNycm1Xb3B0QmRTSmNVaGhNOGlyYnFKbUdCdmoxNHI3ZkV1cUk?oc=5",
       "published": "2026-12-30T12:46:00+09:00",
-      "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "a7e4a842dc46",
-      "title": "YG, 내년 신인 보이·걸그룹 선보인다…\"양현석 총괄 제작\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9PcDBFcFVFSURtS0ltLVdDa2c4X2JZVG4zcWJ3RlVqSWljOG9RX0R4YkIxOEcyRVdOOVN4TVA5LTNraGlUZUhHUUl4YmNueEMyT1haYTFSdG00aEnSAWBBVV95cUxNYVhfRHFXZjZpdWcyaXdZOGF3dU9jb2VIVmhmaktxR0pfREFmbGVCZm1PWDlNekp4aU55UllFV25neHU5dF9DNkd2Z0o2SDVDZld5QmJ3NmJQdGxod1B5Y1Y?oc=5",
-      "published": "2026-12-30T11:36:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "22b5c6e2b191",
-      "title": "YG 양현석의 승부수..2027년 신인 男·女그룹 동시 데뷔 통할까",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBfX1hLSEdwS3NiLUc3MURrWjZpem9FQTI0aGpjN1VxeDE0bzVqbDhjaU4yTU5pazhHTmR4SWZtMlVYOTE3cmtoR25EaFZlN3lkREExelFxQTNkb0xZZ3RFQ3lrd001Rm5mVnNlZEUxNjhNLWvSAXhBVV95cUxPNzdBUzQ4eDdpVUN2Y2N1aHNjVG5rMi1LTTNYQ2tzcGowMjRhRGZKT1B4S3FFTHdxMVFHNklfdWdXVVZOcFlDck9BSmp6Q2FteTRrbzVKRTNGWE1Oa3dsdTRWOElkRi13My1DVlA5cVZjckstemdqb3k?oc=5",
-      "published": "2026-12-30T11:34:32+09:00",
-      "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "a4ff9a191c15",
-      "title": "‘모차르트!’·‘프랑켄슈타인’·‘몬테크리스토’ 다시 무대에…EMK 내년 라인업 공개",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eS1VMS1lT2NsdGQzamlNUlNLZUx2QTRZUGV1TWNIdWNHQWxfX1IxQ3JpbHlZWWNRV1lsRGJySktiemw3dFlrclh4REpLZ2Y2c2VKSC1INHR6N1k?oc=5",
-      "published": "2026-12-30T11:31:00+09:00",
       "thumb_type": "music",
       "comments": []
     }
