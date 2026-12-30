@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T00:30:04.785104+09:00",
+  "updated_at": "2026-12-31T01:21:52.165235+09:00",
   "issues": [
     {
       "id": "ed14dddcfff0",
@@ -11,11 +11,29 @@
       "comments": []
     },
     {
+      "id": "157a55ab4f17",
+      "title": "[오늘의 운세] 2026년 12월 31일 띠별 운세",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9xS09iSks0SE4yajJQTHM4eWpYZnlOTkI1dUFEUGI1eG16VkUxMkVOSjB1R3hJZWFvSmZpaXNjd0xsNjVQQlk4bnZrVXkzOE1CQXkySHJfYklBUlhHdXc?oc=5",
+      "published": "2026-12-31T00:01:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "536ed64d7122",
       "title": "‘가능한 사랑’ 전도연, 카프리영화제 최우수 여배우상 수상",
       "source": "KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9mMlJRVkJMeXVPX052N082ZS13a2QwUUJJWTlleHViMUlRdDdiUmQ2ckJHNllIaURvSUJyMy0wZlk5ZmhfYXNva3N6RWEwMU1EVDdwTnkwN0lLQ0ZWeFVfSFlhd2FOeGlLeTA4U0RB?oc=5",
       "published": "2026-12-30T23:37:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "45955447f74f",
+      "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE54UzVpeXdrSVBReV9xd2RLOVZvRzhsYjFkZ25GVWxXd3hSRnhBeEJJV0RCVjZFaHdSMGJOejVhbHNoU2hrdUQyTWdHNXFJWDc4SmhoZEI1Y2RPdEE?oc=5",
+      "published": "2026-12-30T23:25:22+09:00",
       "thumb_type": "drama",
       "comments": []
     },
@@ -35,15 +53,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9ERlNwaTItTS1raFpWRmZJZi0yU1Z1TFN6WENnODZ1RVlEakJoZEFaV2xsOEpoQnZRVjVYN2NvcDlSU0ZUenMxT3NfVEw2Tzh5eXF0NTVRMVNRNXM?oc=5",
       "published": "2026-12-30T21:44:35+09:00",
       "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "dcea7686daa1",
-      "title": "사미자, 수입도 없는데 건보료 '매달 120만원'...왜?",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1ya1ViRjUtMDhsMjR0VHlpZk1ibkpGbVBBdWhVYldGNGxPTXRVSkhFTlVoZ2pnSXFpQ0ZGdWVlTWY5N1plem53Z1dfbWVFd0xUWWNUdVE2Y0FLY29RZHZHLVRZQ3ZKUWpTSzQtbnhUSkpMMUHSAXhBVV95cUxOVVpockkxZ0NmeW0zWGVhdC1KdWM3MWc4UHl3bEFhTVRCZmJFSGZpZUdrN2hCdm1MUEJDejV6MURwd1o4NGk4azZMV3lsWjF1ck1DX1BzbllqTTZPN1BrUjFZQUxqemdSa0t4QVdxZ2xoVndleXg5MlI?oc=5",
-      "published": "2026-12-30T21:38:38+09:00",
-      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -116,6 +125,15 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CR3N0anByZ1d6a3NqQWk5aEFuZEdqZWRuRVJhby1VcFI3ZjZwZ1hkak5EN2g4ODJFRkppelhOT0lwR013UzJQOGxSc3FOWnREX2ZtSXdfNDhlNkXSAWBBVV95cUxOdXd6cmVkaEV0SDgySEY2V0owaUJxOENGRDktRUhkR0RQX0Y3enhPWURQSmRCTFFERGhyUlkzN19vMVVOZ3VQNU5SR05sZDY1bExUVzJoVXlRMWFyVC05cE4?oc=5",
       "published": "2026-12-30T17:45:06+09:00",
       "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "f67023918830",
+      "title": "공유보다 빨랐다..'결혼' 박병은, ♥예비 신부는 김고은 닮은꼴? 이상형 발언 '화제'[Oh!쎈 이슈]",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPTVA2czdVTTVGM1dBYkVWYzZXR2JTRmRZMGVCelFnTTJfRGdhZ1AxaHF3NzRWLXczeWxNRWJyWW82TDVaNGJTcEE0U2RUSUZiNGw1NjlGd1ZsZ2tncWJ2bEY2M3QydkJvTDRxSTQtZ2RXTERqZlo5cnRiOV9zNUFiYTN1dFRrWnFzT1BrYmE2dw?oc=5",
+      "published": "2026-12-30T17:32:00+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -250,24 +268,6 @@
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WeFA3d2U2NDFDbWFzdi12X2lGMklpOE43SFhQTEFfNjJRU3hIdUt1V2hPSDB1ZDhYbEl6VU0zSVpMNmlzblZiRTNreXlVWHIyeThYS0RsLUo0U0pZTXI5UWJpU3pTc2M?oc=5",
       "published": "2026-12-30T14:48:00+09:00",
-      "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "05dccdc75bee",
-      "title": "아이유, 신곡 가사 어떻길래...KBS \"욕설·비속어 방송 부적격\" 판정",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94LUJsQXd2cUxfRUE0Vmg0TzdfZEdqV3RvTGJBajkzejJ6SzB2WWk5UkY5TFBhSnhWZTBWM0RUZUlzc1RrSEhsLUJfLVM4WkU1TDhNbDlOUlRxMTBNOWlmUTZaWDdHVG5uekV1NlpUOHVBTk3SAXhBVV95cUxPM2tvQUdsS1RLY3R3dlhSTTlzS0xSaEpDX25iNFk5NVZCTFJBaGU3QzZkSzFlX04tR2FrRXlYb1Z5UkFsY0d6V3paZkJ0bTBSUmFoNGI3aTNxY21MUFE1T08xaExwOGpoZ1kxdGMwWUd6VERHcXFEMF8?oc=5",
-      "published": "2026-12-30T14:27:01+09:00",
-      "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "9ba47ac3c6c4",
-      "title": "휴머노이드 로봇 걸그룹 CES 무대서 데뷔한다…세계 최초라는데",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE45b0FtZlNobkR4dnh3Vkp0WGhNTnZLUVR5dVhXWjVFYVNBRU1MRjExVllEUDZPZnRpM3NaN0oyYk9RRWUxb2ptc2ZVRVJ6OEJpemc?oc=5",
-      "published": "2026-12-30T14:25:06+09:00",
       "thumb_type": "music",
       "comments": []
     }
