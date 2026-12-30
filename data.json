@@ -1,6 +1,33 @@
 {
-  "updated_at": "2026-12-30T13:37:46.130622+09:00",
+  "updated_at": "2026-12-30T14:36:03.101387+09:00",
   "issues": [
+    {
+      "id": "dc9e4443b978",
+      "title": "’현대家 며느리’ 노현정, 20년 만에 방송 복귀…유튜버 변신 예고",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1NV09lcFlrdENDTUw4ZU5USDRsOGdZMG1yRERlOG9IQWxvbzYyR1lNN1VHank1WFRnYUw2RXUtblVqS241OWdiT1Z4RVFqbGRaTFppSFlmY3lFNmpIc2ZqdFU2YXFYSG8?oc=5",
+      "published": "2026-12-30T14:19:00+09:00",
+      "thumb_type": "variety",
+      "comments": []
+    },
+    {
+      "id": "261cc12165e9",
+      "title": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9ULTVhVzBHMmhvb2pQSWFVb2xjQTd0ZEpQcUZ6QUNQLU5WVnV4TGI0UDE0RlI1N19kYkRjZjFzS0F6S1pubDhXcmk2T0FKUkhtcmVEcDNsRjEzNFpBdDlhLXB6VzBiQmVyUDVCRmZlQVQzU0NLRkHSAXZBVV95cUxNdURHRlJiOUNMaVo3WURJU1ZscUk0Zm1nSDFjLVlpN0J5MHFyLVlELU5LSjdQSGdGQng1NXlVRmFITy01N0t2QXNCQklqdWFIU051V3FVbENDNm1fcl9pRGoyLTBmNzBJbklWUFRDNnlaVGhsdWxB?oc=5",
+      "published": "2026-12-30T13:59:47+09:00",
+      "thumb_type": "music",
+      "comments": []
+    },
+    {
+      "id": "25dff0c3873a",
+      "title": "핑클 컴백 앞둔 이효리...\"체력적으로 힘들어서 마음 흔들려\"",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TR1RYSlQtUlhVWXVtN2hERlpCdUlBTEtEMFlSc1pDamRDOXM2ZmZ2a1FZTTBqSkx0aTVtNkpZWkJWUThPZTU0SUFlMHVmSW1YTkxuSXZ0aHI3dk9GV1B4bkNtZFVtUnJJeTZaQjZURzVMZVXSAXhBVV95cUxPM1lzOS13YTZoUW5UV1paaTloRFlrekJMMWM4bC1zMFJrbDYxQkdCbHc3VW5QOVFzSmZ0N0tubWtyTHVVYlpobS1NTWZIMDJGTENTRGxOV2RyWEVmNEhoeGx2SGJjSHZrV3A0NDc0NU0wZklicUlaV1U?oc=5",
+      "published": "2026-12-30T13:57:01+09:00",
+      "thumb_type": "music",
+      "comments": []
+    },
     {
       "id": "52f9c8b3c559",
       "title": "김민경, 운동뚱→뼈말라 된 근황…미니스커트에 롱부츠 소화",
@@ -56,15 +83,6 @@
       "comments": []
     },
     {
-      "id": "261cc12165e9",
-      "title": "음악 권리자 단체들, 쿠팡플레이에 사용료 정산 촉구",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1lLUtpdkNENXhFQ1U5SWFqR2MzOFRodkU3Si02MV9qdkJOdDByZmFWaHcxU3JlTWE1dmRLb1E0OFBUbXRTMno3ZngxaHUybXVEa2ZNYnlrb0pLOFHSAWBBVV95cUxOSHQyejhxOUdpWHBkV1BzY25hV1RLUkRvUlZZRG1naHdQM01KRmhTUnYtR1RoNF9jVW8wTzByWVdCZkxvdUswOVNfME9tSzNfYk9SdGZzV3pCeXpILVAxanU?oc=5",
-      "published": "2026-12-30T11:18:52+09:00",
-      "thumb_type": "music",
-      "comments": []
-    },
-    {
       "id": "a0d85d3aac7a",
       "title": "조윤희, 딸 로아에 입단속…\"밖에서 '이동건' 부르지 마\"",
       "source": "머니투데이",
@@ -80,15 +98,6 @@
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9Uc1NXN3llNjY0WXlQcFE4c3pxeTNCWVIwbGx0YVVEQ0hSR2hrRjc3SDc5M25BeWhRaW14ZEtOUzZ5SmVOOGJ4RHZBMHI5WWxYLVItczhjR1FLM19BZG9RTzYtSExIeXB1S1pzQjNFLWJlUXh3QVHSAWZBVV95cUxNTU90alVKYkV3OG1ULXdySS1aa3pFOU03a3N2NjhRdjIzRzhGN0ZHR3YwaUZnRHJsc0VHSEpGdzVaYzBvR1NNQVlteGVjV0gyRkNGR3Y5ZHotVnBXYWM5Vno4Z3I1YVE?oc=5",
       "published": "2026-12-30T11:03:00+09:00",
       "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "25dff0c3873a",
-      "title": "핑클 컴백 앞둔 이효리...\"체력적으로 힘들어서 마음 흔들려\"",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TR1RYSlQtUlhVWXVtN2hERlpCdUlBTEtEMFlSc1pDamRDOXM2ZmZ2a1FZTTBqSkx0aTVtNkpZWkJWUThPZTU0SUFlMHVmSW1YTkxuSXZ0aHI3dk9GV1B4bkNtZFVtUnJJeTZaQjZURzVMZVXSAXhBVV95cUxPM1lzOS13YTZoUW5UV1paaTloRFlrekJMMWM4bC1zMFJrbDYxQkdCbHc3VW5QOVFzSmZ0N0tubWtyTHVVYlpobS1NTWZIMDJGTENTRGxOV2RyWEVmNEhoeGx2SGJjSHZrV3A0NDc0NU0wZklicUlaV1U?oc=5",
-      "published": "2026-12-30T10:56:22+09:00",
-      "thumb_type": "music",
       "comments": []
     },
     {
@@ -191,6 +200,15 @@
       "comments": []
     },
     {
+      "id": "5fb392f7bfaf",
+      "title": "정경호, 바지 내린 채 치료받다 전여빈과 마주쳤다 (혹하는 로맨스)",
+      "source": "스포츠동아",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92RkF6TjJpWDdia3lhb1R6TG1fYjcyU3FxNlp6eHZra1lRUWZNQTFWWHVLQ2gzdG9KR3J4MHVqQVZWd0VhSmFHT0d0NzU4SEpsY2ltajNYWGFhVHg4N0kySWVDUXNUSlZMM0lvM2xn?oc=5",
+      "published": "2026-12-30T09:18:25+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "0fd0685cf119",
       "title": "김경화 딸 수시 6관왕, 영어 면접 준비 어떻게 했나",
       "source": "재경일보",
@@ -250,24 +268,6 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFB0bzdwZ0tUclctMEt3SVRtVlNncklPZTg5bTVoMXhvQ04xWExjMGJiRmFIUXV6ZFBUNld1ZGtRZU94cEp1c0swam50bDk2YUxfMzBKRDJTamdUSkxOZ1NsRTRremZlRXZjSWRyYlZBRVhmNXPSAXhBVV95cUxPTlg4OHBmVEpBYzVEWXNjZFZQaFUzX05yQzhxMXl5SWVXS3FWYzRNQ2JSSmktcS00QjZfcTN5djN0R3FydGNKVnUwdWRyU045a3pOUFFVeXhPSTBTM255cWcwcmhDc1NIR3dfeGNETEpPV2ZCRzc5Qkc?oc=5",
       "published": "2026-12-30T08:50:17+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "3ee6149fcdea",
-      "title": "“미혼 앤 비혼“ 외치다 “거제 야호!“…2026년 인터넷 달군 ’밈’",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4xcWNUZTFNQlZsVHU0T2xNRnhFVC1MUndLTmpkQ3ZYdzdzRDBQVlhJMWdiOGtyMWtjQUZXenFmTEloOS00WkRCeDlvZFVtT2dZa3hwOWVUaUc0RmlyRzk3U2FWOU9JUDA?oc=5",
-      "published": "2026-12-30T08:48:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "8a127d56a536",
-      "title": "`서울대 출신` 서경석, 중2 딸 공부에 손 뗐다…\"그냥 알아서 하게 둬\"",
-      "source": "마이데일리",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DNXlGWjJlb2kzOENYQ29WdVhPVjNSNWg3R1ZHVlhtT0ZpUWx2Q1VSbDg4T25pbVhMMDJqbE9wNldOdkl4SnduM01pVF9kZllwQWNFQ2UwT1JrVWVzODM4OGl3aHlrUQ?oc=5",
-      "published": "2026-12-30T08:26:07+09:00",
       "thumb_type": "hot",
       "comments": []
     }
