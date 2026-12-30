@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-30T17:46:08.300274+09:00",
+  "updated_at": "2026-12-30T18:42:49.565260+09:00",
   "issues": [
+    {
+      "id": "3e23febb97d2",
+      "title": "[2026 EDITION ARTICLES] 2026년 이 꼽은 특집기사",
+      "source": "씨네21",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBFQmNYSWdxWTF2c2FxSWZKY3pWWkxlek93Nkw4NV9KNUprMXJ3RmdjZVVMdmcwMmxYVk5NaUdVMlRsNk9LOG9ZYUdSSWxBTE0wNTZrel9R?oc=5",
+      "published": "2026-12-30T18:05:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "8509f3bde4d9",
+      "title": "강유정 \"소중한 영화가 관객과 만나도록…든든한 토대 만들 것\"(종합)",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5CR3N0anByZ1d6a3NqQWk5aEFuZEdqZWRuRVJhby1VcFI3ZjZwZ1hkak5EN2g4ODJFRkppelhOT0lwR013UzJQOGxSc3FOWnREX2ZtSXdfNDhlNkXSAWBBVV95cUxOdXd6cmVkaEV0SDgySEY2V0owaUJxOENGRDktRUhkR0RQX0Y3enhPWURQSmRCTFFERGhyUlkzN19vMVVOZ3VQNU5SR05sZDY1bExUVzJoVXlRMWFyVC05cE4?oc=5",
+      "published": "2026-12-30T17:45:06+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
     {
       "id": "a0d85d3aac7a",
       "title": "조윤희, 딸 로아에 입단속…\"밖에서 '이동건' 부르지 마\"",
@@ -79,6 +97,15 @@
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1WeFA3d2U2NDFDbWFzdi12X2lGMklpOE43SFhQTEFfNjJRU3hIdUt1V2hPSDB1ZDhYbEl6VU0zSVpMNmlzblZiRTNreXlVWHIyeThYS0RsLUo0U0pZTXI5UWJpU3pTc2M?oc=5",
       "published": "2026-12-30T14:48:00+09:00",
+      "thumb_type": "music",
+      "comments": []
+    },
+    {
+      "id": "05dccdc75bee",
+      "title": "아이유, 신곡 가사 어떻길래...KBS \"욕설·비속어 방송 부적격\" 판정",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE94LUJsQXd2cUxfRUE0Vmg0TzdfZEdqV3RvTGJBajkzejJ6SzB2WWk5UkY5TFBhSnhWZTBWM0RUZUlzc1RrSEhsLUJfLVM4WkU1TDhNbDlOUlRxMTBNOWlmUTZaWDdHVG5uekV1NlpUOHVBTk3SAXhBVV95cUxPM2tvQUdsS1RLY3R3dlhSTTlzS0xSaEpDX25iNFk5NVZCTFJBaGU3QzZkSzFlX04tR2FrRXlYb1Z5UkFsY0d6V3paZkJ0bTBSUmFoNGI3aTNxY21MUFE1T08xaExwOGpoZ1kxdGMwWUd6VERHcXFEMF8?oc=5",
+      "published": "2026-12-30T14:27:01+09:00",
       "thumb_type": "music",
       "comments": []
     },
@@ -164,6 +191,15 @@
       "comments": []
     },
     {
+      "id": "a4ff9a191c15",
+      "title": "‘모차르트!’·‘프랑켄슈타인’·‘몬테크리스토’ 다시 무대에…EMK 내년 라인업 공개",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA1eS1VMS1lT2NsdGQzamlNUlNLZUx2QTRZUGV1TWNIdWNHQWxfX1IxQ3JpbHlZWWNRV1lsRGJySktiemw3dFlrclh4REpLZ2Y2c2VKSC1INHR6N1k?oc=5",
+      "published": "2026-12-30T11:31:00+09:00",
+      "thumb_type": "music",
+      "comments": []
+    },
+    {
       "id": "39f9c594baa3",
       "title": "백현·첸·시우민, 내년 1월 엑소 떠난다…팀명 사용 불가",
       "source": "연합뉴스TV",
@@ -232,42 +268,6 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBWWGRwSXBleVpZaHFLaU5jY01FeXZybjVHa1g1UXJPdFBJbGlZczRhWXpWUlU0dkxPUkRXMTlpLVE1OHFTeEJIcklBemV0VDFUWGo4MExOMld1TEgtOHlLcXQ2TVd2dWhNcmhBcHhiNzgxNHfSAXhBVV95cUxNRXJLTm5XX3gtRURSazE5cEp5Y1NmdW10M3ZfM2JXVTR3YlhuSVdzUzM1TDRDTWpNTDRHX05NdmZXa2Z0UE5sTW1xeDZVSE85SEFvT2tFYk1vYjZpUHRXWDFBa0ZjeUJ1ZGlxMEJtS0dIY2pfVHdKcnY?oc=5",
       "published": "2026-12-30T10:50:09+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "6b4de870bad9",
-      "title": "\"리센느, 이러니 삼성이 좋아하지\"…갤럭시 들고 레드카펫 '찰칵'",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE45LTdKMWVIMFFoMm40YzRjckhRbjBSZ3pvZGR3dEdON2x4b1NXQXNGSy13OVZ2Z19GVm5yY3pHQlBENXM0d2pKV3laRWt0WVN6aFdrRWFSdXlVZw?oc=5",
-      "published": "2026-12-30T10:48:55+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "86db32e1f72a",
-      "title": "[특징주] 내년 신인 그룹 데뷔 러시…엔터株 성장 기대에 강세",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4zTHQzVEtZb2tiNHFOd2J5ak9VQXhvck04dGFQRzdoZnI2MjRGQVplaUI4RUxZNlhjSWJDaWprREZKVndfYUItMG5yRk9MajhiNElzazRqQTIwQnJ3?oc=5",
-      "published": "2026-12-30T10:41:00+09:00",
-      "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "8f254b19e25d",
-      "title": "'모차르트!'·'프랑켄슈타인' 돌아온다…EMK 내년 뮤지컬 라인업",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9sekxBdS1JN3l5d0hyUVNsZnRHcFJmeERLOXoteEp0ZFI1Tmd1dFBVM1hXdlYxWVZMbi1UakdsNEtKb0hrWW9lQzU2YWQ2bjdnQlFXWENZa25YUjTSAWBBVV95cUxOQkhicUFWV3NIOWR4ODBoSkxZbUs3RFZqeDYzTkMxTWpGWmlobHQ1VkdyWkVqaENyVHBrSjFlSnRieXo0Z1dlNzVCd2lYYTY4X0FvYmtEZnE2U0xQaVBIcWs?oc=5",
-      "published": "2026-12-30T10:32:53+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "b3d674d8929d",
-      "title": "첸·백현·시우민 엑소 탈퇴…SM \"더 이상 멤버 아니다\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13ZVZoSGRqejJlTEp5S0wxNmdJdkxKWElncmhJdktaY2ZOVHJ2d01tM0pNUVN6VHBfcWhHWHBNSGRCTlozN3RTTGxIN0NsRnBQUU1GTnBGV2lNMVnSAWBBVV95cUxQVmNsWWVlUE85MTBvaE1ueUwtcUIzZC1pVU5PREowVVh0YWRlcWNPcDJRZVNDVVJrbkJKR2QzaG9wdTU2V0dvamI3VlFGVkhjaEFaZXFjSzFJS0REWHFQZU4?oc=5",
-      "published": "2026-12-30T10:29:30+09:00",
       "thumb_type": "hot",
       "comments": []
     }
