@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-31T05:26:30.244254+09:00",
+  "updated_at": "2026-12-31T06:11:58.971226+09:00",
   "issues": [
+    {
+      "id": "59117a545365",
+      "title": "[핌in현장] 강유정 장관, 젊은 영화인 만나 \"문화예술은 실패가 기본값, 직접 의견달라\"",
+      "source": "뉴스핌",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8wS05sRGQ5aXJQLXpoTjhxTlBSRWNCbG5DOVlneVdSa1dSRFhpTHVyaDMwaTVib21BYWpOdjZldGtCaWNfOGVRRWMwVHk4bGVXWng1WWVZZm15dw?oc=5",
+      "published": "2026-12-31T05:54:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
     {
       "id": "a2fbbfea895e",
       "title": "'故최진실 딸' 최준희 \"행복하지 않은 곳, 머물기 싫어\"…무슨 일",
@@ -11,12 +20,30 @@
       "comments": []
     },
     {
+      "id": "a0c3a10d20b6",
+      "title": "\"장도연→양상국까지\" 성현주, 아들 잃은 후 복귀 결심하자 응원 터져('A급 장영란')",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2pLQXViRExDZ0pMa0JqVmlOYTJnRXM4RXZ6MDFIMHFaRFMwNjNycUFBUlVqTWRTS3RHQUQ0cVNTWEhGLXFpZWd4QzFrSjJmWVNRU2t6N1Y4WHRRZEs2RGE5NDJyODdjSmlOTmNib1gzNFRKdlNaaHBFYWxYbkVsb0RJVFZwWnpfUUMwZ1V1QQ?oc=5",
+      "published": "2026-12-31T05:03:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "45955447f74f",
       "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
       "source": "MBC 뉴스",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zTUNJWnZ6Y01LLTlhNWlTQkxsTWRtcFk0RVVLaWtfYWUxbzNLQTZkdUZaYWE3UTBCZC1WaG9qX1NlN25xcjk3amZ6Z2VRanRHNHVGT3VrbktZTVFUM1JYNkZHYlBjUzFJZS1DblRvcV8yY19uZ2fSAXZBVV95cUxNWXVuUnR0ckdWUmVsek9leVNwRDJnU3lNVlZ2T19MRVk4cXF4WVM2V3FhLUs4YXd3UVRYN3g2Qng1VlRuUWpmVjFJUnhpdU9jazA2RG9BbVprMDBTejV2VFEyeFEyVUlwMlBESENvX0xfMWgtSUFR?oc=5",
       "published": "2026-12-31T03:44:03+09:00",
       "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "eaea15b0a857",
+      "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HYVRwbm1DMkRnemtOMm5HMjV2NUUwREpraGpveGhhWlprVTgzcmd2VTg2aExsOVpsVnVyRzBSbFZBUmRjMndaQWNncTNvanV1NWY3Vk5QeEVsNDTSAWBBVV95cUxNcVFEM1pPOHJYMHFLMHo4aWZKWmFsQVlaN01QNXRNcnFLVWpsNEpmUl9waEV6NEhoOV9meXdpQ2dPdkFYTUNOcm5Zb29zZ2RacDBxZHBvenJGaHBjRnZwOHo?oc=5",
+      "published": "2026-12-31T01:16:03+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -241,33 +268,6 @@
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HZkJ0c0dHNXZkYWlyS1Jldk1Hd0pUZXAzOU1sMi1yemtTeE81XzMxTmNDblBfSVRnZVlraFhaQVNraUExUDQySFQ2YW1Dc2FSUVhMb3VjTTM3NG9kX0tpUzA3WjNhR1N0RGU5eHozWGJudw?oc=5",
       "published": "2026-12-30T15:34:00+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "695a217d2929",
-      "title": "공형진, 법인 건강보험료 18개월 체납에…소속사 \"분할 납부 중\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5sWFFIN2F0dVVmbmNLWmxicUxLdUt5cU9qWTd0Wi1NRVdXdmlIdVU1dHA0aklVM2JVM0xNMHF6emE1eTR5S2Nma29xM2hkS0kwR2o5MHczd3lQME3SAWBBVV95cUxPdjRZUlpDRDlSMy1qRy1nanE0TURWZHJBVU4yWTd4VU5DUmtLdkxfVjV4YmtEbjQxUVdLTFY5dmZaNW5BNDg3RkNUVlFUMFRlemFhR25TOUZzS3FIVlowX2w?oc=5",
-      "published": "2026-12-30T15:23:39+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "0853bf9412b1",
-      "title": "\"에일리, '경솔한 결혼'\" 주장한 현직 변호사...3가지 이유 들었다",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9ZUVBoSmhya1hNZ1ViY3I5OUhkUXFWOEItRkljeUk3Sko3bGxTYWZWZ0Y1LUhtTkVkV3BQLTNDcl91aGFXWFJtZHdwdm8tcnhBWVFFZW9ONDNTMnk1Xy1tWUxlUEdsaVljRi1YWGtlVGVmbknSAXhBVV95cUxOWm1TclVFZXFXMWJXdk9aVy10Nm9MS25VZkpZWGYzRHJkSzZBbmQ5bXpORmdSYTJfRF9DRGtLeWRnSlYySWM1aFRYZTFIdFo5SFBhWmNWeDFXSjUwY1lJZFRhX2J0bXhOUzZNM2M0d25yd1dKa1FORE4?oc=5",
-      "published": "2026-12-30T15:07:53+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "c154d88f8c8a",
-      "title": "영화배우 닮은 50대 청소부... 中 최대 커피체인 모델 됐다",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQeEw2SXBocTNSa2tZZTFxY2hqakplaE15Y1F4NEVMNTYyZndwTXFZNGZMMVpFMV9PU0d5eUdBa3FVNS0yMlhPX2VicnJBNDQ5enYyZDhZQlVuR1lRM2Y0aUIwQXN3b1lHc09vN3NwdXVoZ1pPUHB0VW9FUE1MdldZd1NXX0tpbGM?oc=5",
-      "published": "2026-12-30T15:06:26+09:00",
       "thumb_type": "drama",
       "comments": []
     }
