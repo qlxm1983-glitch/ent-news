@@ -1,6 +1,15 @@
 {
-  "updated_at": "2026-12-31T18:37:09.277443+09:00",
+  "updated_at": "2026-12-31T20:28:13.288236+09:00",
   "issues": [
+    {
+      "id": "a2fbbfea895e",
+      "title": "'故최진실 딸' 최준희 \"행복하지 않은 곳, 머물기 싫어\"…무슨 일",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fRFlLbHZtdkFzcjhQSG85XzNteTN5SnhwNUZTc2NRVzFkcWExeXB3QnZBLUJmZ3VfenF6SjZlNGg1OTNJazdTQThRTlNjbmxuT20zNkV5SWx0eVZmZHJHbzcxaVhNR1laS0tuVXJDaTVMLTjSAXhBVV95cUxQb0dsZDAzQjRpdkR6UWNLeXZONmk3dmRPVWRCYzQzazlBOExhU3U2QU9vNFdfUUxHMHdaWG02V0tSNm5OOVljVjVuSGJrLXI1ZHlrM2dITEMzNUM0alZESVV5cU5YVEdrMnkySzR0YW04cE5LNG1nejQ?oc=5",
+      "published": "2026-12-31T20:07:20+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
     {
       "id": "61a133b1ec31",
       "title": "[특집] 2026 BEST MOVIE - 한국영화·해외영화 베스트, 올해의 감독·배우·제작자·시나리오·촬영감독",
@@ -11,11 +20,29 @@
       "comments": []
     },
     {
+      "id": "fee232d85fc3",
+      "title": "[특집] 2026 한국영화 베스트 감독부터 신인배우까지",
+      "source": "씨네21",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83eE03RWFvZlc2RlFLc0tHQUdNdW45XzBjRmExQVlabW1QX2FxYmdIU0w0VGV1T0szSDFxQk9id2xMOTQwTTFCRnRXMTFSb21OeE1wMnN3?oc=5",
+      "published": "2026-12-31T18:05:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
       "id": "34625212b93d",
       "title": "하이브, 백상·골든디스크 주관사 ’HLL중앙’ 인수 유력",
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QbTdleG9HVldzd09jTUI5bE9KaU52dmNXcEc0cEEtNFRlRS05LWhzanZEUGg4OEpmOWhZMFZ1N1NjS1ZaN0NhWW1zV2JuMnVfcVVEQUQ2eXRTNldfMGtfU3RtNzhQZkE?oc=5",
       "published": "2026-12-31T17:17:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "640e7761be88",
+      "title": "치매 모친 앞 눈물 쏟던 박철민, 30일 모친상…향년 91세",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YV0hOSy14Um1oU09VYkloS19IS2RsZGNTQllacUlUTmZjbzFnWE94N1JuS25oM011OWZmY3BMVFJmcnllQVRtQmhfOWZLRUZ0T2FKb0pIV3BJTnFMeVYzRVFOdWVQb3ZtSVA5VExfdDd2dms?oc=5",
+      "published": "2026-12-31T17:13:03+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -65,6 +92,24 @@
       "comments": []
     },
     {
+      "id": "71a7a9de38d7",
+      "title": "故 구하라 금고 훔친 남성 7년째 행방 묘연…일반 절도 공소시효 임박",
+      "source": "파이낸셜뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9KRl9iVF9weHZHT2QwSXM2clN0ZUZXdVpRVzZqNjk3WWtpSk5wZllULTc5MEx1eEEtZkFiSEpBMnVyUDdoOW1SMy16VzZWMHZqZ3p6UXF4WkZUQQ?oc=5",
+      "published": "2026-12-31T15:26:31+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "10e28e28f3de",
+      "title": "아이유, 연말 맞아 6개 단체에 모두 3억 원 기부",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5nclRqS01pcjFueXRMbHN5QW9PTFh1SlBXcC0tSEwzRFJNTzZOSzR1MTBWMmx3T25SWHphbk40TFYxNFhiRVRPSzNYX01hLWR2VWlqUHJfSXFDMVFjbmVZd3R2Xy12SWdqYkkzcnVGNA?oc=5",
+      "published": "2026-12-31T15:22:00+09:00",
+      "thumb_type": "good",
+      "comments": []
+    },
+    {
       "id": "8dd9eb3eaeca",
       "title": "13년 전 노래로...베스티, 월간 시청자 2억 돌파",
       "source": "YTN",
@@ -83,11 +128,29 @@
       "comments": []
     },
     {
+      "id": "1afb463cecc3",
+      "title": "'연기 돌입' 민지 \"2027년에도 최선 다할 것\"…뉴진스 4인 손편지 새해 인사",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aQXlhakF2RW9mLXJjdmFsX3JCaG9Vb095aTdzNlZPTmFfdUFPb1lmdlpPYnBsQkp1Z3FwVGtkY1hGbnViTmtoSkVYa0NPNGtNUmN5Z2NUbTgwSHFSbi1WVFFGVmE?oc=5",
+      "published": "2026-12-31T13:56:19+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
       "id": "c3ccddbcd699",
       "title": "윤경호·김혜윤 ‘고딩형사’ 호평 터졌다..웃음·액션·케미 잘 맞은 3박자",
       "source": "Chosunbiz",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUlpzM1cyTThNSmFsaTN6azBsYTFWM2UtWG9UVVRISWdzNnJSTU9iUlJGYlF4enBVa3EtQ1VlSGY0OWhESDFYWTNaaWNDcVBHY0NRaWRPbEdWWlZ2ZzhCWWFneFpNV2xLYUN4ZWJOQVBUcW5XUlhjY19JVHBjTlhmdDFZS2h6enJB0gGcAUFVX3lxTE9rNXFETEJObURmRWVFMlZxSDE4ckp2amhJWHRzbFU2aUJrRkpPWUFLVnZxMDhOdmlmZWZWMk81eU9yNDNMZlRJdzBJWnB4elFDcmVDaG9XTTBUeXRJUTU2SVJ5ZzhySUJ5aEpLS1RnR080bmtCQW9QSWhIbWp2MTlqWW91Q29MU0F1VDZKZ0pWVmxWa1l5b2pqdFJqVA?oc=5",
       "published": "2026-12-31T12:25:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "f2638a434bf7",
+      "title": "[단독] '어벤져스: 둠스데이', 1월 2일부터 국내 일반관서도 쿠키 2개 상영",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wRzhtRTBrcjVkYTFrX2std2tmODdmN1owQU04NFFFOW9oUDdSdDdBZUhBc1g4bEV5Z2h5SXdxT3VMNUdkdlZkRDlhTmJTRjgyZktyNTJhbw?oc=5",
+      "published": "2026-12-31T12:20:59+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -128,6 +191,33 @@
       "comments": []
     },
     {
+      "id": "3b28b8e22547",
+      "title": "'6살 연상♥' 이요원, 전 프로골퍼 남편 공개..\"벌써 50대, 갱년기로 체력 저하\"",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGFSbEF0V0RkSlRxdWF2M0hvck8tY0RBc1dIV0JhSEFGNDFLWm5MX01kaHFnNndaS0tWWGFkY0pDUzY1WWdWb2p3Tm5CRHpfVDI4REljU3ZTaU9nZjhfWThwWnhMd3NTLWwtOFZ6cFE4MEVWQ0JtYU5IZjY4SVg0YndfdTd1VDFsWDJOMHd3TQ?oc=5",
+      "published": "2026-12-31T11:23:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "021733601a71",
+      "title": "\"꼭 사랑해야 하나\" 이진욱, 본능적으로 끌린 ‘실조찬’",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHTWItdmZRMk1RQVJud25lUkY0THZ0dGtFcEdLMGxKbm9YQkFFSDdXRDhmTUhwWkh6aUxLZ0hnZlJNTXpVeW5JRGZiQmF0aWpLblV4Yw?oc=5",
+      "published": "2026-12-31T11:22:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "79841b91a82a",
+      "title": "[단독] ‘백상예술대상 주관’ HLL중앙, 하이브 품으로…우협 선정",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IT2g0NllZY2YxMDI1RFBMazdNdUlqVklEVUt2T3lISlZ4Y3V0Qy1SVjY0UGkwZXdhSVFrdFdTOVlaR0p2Nm1sS3M2blN1QzV0SkE?oc=5",
+      "published": "2026-12-31T11:21:15+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "5c03b38978ee",
       "title": "[티조챗] 집도 회사도 넘긴 '현대가' 노현정 선택은…20년만 유튜버 복귀",
       "source": "TV조선뉴스",
@@ -146,15 +236,6 @@
       "comments": []
     },
     {
-      "id": "a2fbbfea895e",
-      "title": "'故최진실 딸' 최준희 \"행복하지 않은 곳, 머물기 싫어\"…무슨 일",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fRFlLbHZtdkFzcjhQSG85XzNteTN5SnhwNUZTc2NRVzFkcWExeXB3QnZBLUJmZ3VfenF6SjZlNGg1OTNJazdTQThRTlNjbmxuT20zNkV5SWx0eVZmZHJHbzcxaVhNR1laS0tuVXJDaTVMLTjSAXhBVV95cUxQb0dsZDAzQjRpdkR6UWNLeXZONmk3dmRPVWRCYzQzazlBOExhU3U2QU9vNFdfUUxHMHdaWG02V0tSNm5OOVljVjVuSGJrLXI1ZHlrM2dITEMzNUM0alZESVV5cU5YVEdrMnkySzR0YW04cE5LNG1nejQ?oc=5",
-      "published": "2026-12-31T11:07:25+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
       "id": "62348be8a494",
       "title": "'거제 야호' 리센느부터 BTS·에이티즈·코르티스까지...2026 가요계 [자막뉴스]",
       "source": "YTN",
@@ -168,7 +249,7 @@
       "title": "공포의 카리스마 연개소문 장혁, 당나라 겨누던 칼날을 신라로 돌리다(‘문무’)",
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeWQ1a09Yb09YbUtBYVJnNlpEQjItZGhVdXZSVGhQcDQ4VHpjMHg1QVh3UWdyTnJ4dzJkaDFoUWpDMGVFSkpTSk05WGtNTWM5ald6STIzSmcxWjk2Zk93aGQyMklucEQxZmxncVJ2ZEd2WGpWYXhpSjlCaU1rdDBsZm92NlpKUzhYbTl2SkNPTQ?oc=5",
-      "published": "2026-12-31T11:04:00+09:00",
+      "published": "2026-12-31T11:05:00+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -187,87 +268,6 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3YzhJNlVpR196S1B0MHd6SWg1a3hIS3hESFNuNXg2cjdOMnJybnNBcjdfY0NqTUlYU2NKNGFDbV9jQTZnZnVTaW5RQlpGUUNTdHJJWVNSc2ZGRTFZMGRtbGJtZUppWVo2RHVCTUxHVEtGUEHSAXhBVV95cUxNS1ZHdHJ0Q3dQb0tQN2x5Qm9fbHRkNVBrUmd1c21iWWctZWNsVkNtYzRwZWlGS2JXbjNSX3FXcm1KcVJ3UkRqLXBOSy1NVExJNWZJM1lFXzMwUFl5WS1RbFk4alR4STUwTWRLQloyaElmNXdpWC1VeUs?oc=5",
       "published": "2026-12-31T10:52:51+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "c75a08f4b9bb",
-      "title": "재결합설 돌던 양홍원, 클럽서 술병 들고 \"다 버텨\"…의미심장한 SNS",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LN0dJY2hrQnl0TE5YR0trYXkwa2JEMzN6a19vZFlvbElwZmk1c3RHdXRPMTVfT0l3d1lWYmg1RXpGSjZkMHdoUHd2YUN6XzJ5YklKenBqY1ZieTIwNW00Z0ZGR0NRdFhBcDFhVHpLb3R0dTjSAXhBVV95cUxNNlBCZDFqOW9Zd2x4emVSRnpFb2NubTJzT21Obm5Ga2ZqNlRzai1raUV5VV9ya0labmZqaTNaVXBGLTBsTk56cVhZV1NqWXBvV2dFVmpvRkdmMWNpbXNWd2ZkSkZKbGJ4RXdHTkdVYk9YYmpIYy1qdDc?oc=5",
-      "published": "2026-12-31T10:13:10+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "cc9c7e475f0f",
-      "title": "“언젠가 감사히 사라지겠다” 유재석, 9번째 SBS 연예대상…대상 트로피만 ‘22개’",
-      "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1makdHeWJHNmh1WlRmeHdBQXlkTGV2MTlwTTJYWDA0aFcwaWFFN1VBRVp0bUc4U0dMWFlGdzV0dk9WTENrVHFGdWZ4WVpkNjI4QURSQXVSSm0xd9IBX0FVX3lxTE81V0lXQkdZZjc1S3U5azI0ekFwY3YyVlhmbG9vaXpyQmxvRzZUZGFGTkdybGxVX0xlWmxrdDBVMzlQY2hKaXd5aUlDaGNMUHFuWEc5dnRwaWdiRGJ2RkFr?oc=5",
-      "published": "2026-12-31T10:07:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "1f6cbdea2e87",
-      "title": "17살에 아빠 된 ‘고딩엄빠’…5000원짜리 햄버거 팔아 건물 24채 주인으로",
-      "source": "주간조선",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1MTXpEbWZUZmRQNHZQV2ppb2JpTFlZNjVWS2tlV1VLOURQMlhYQjhzQ01mOVNQY2tVUnhYeFhwYVBvWktxVUowRlQwYTBKbzV4UUxiNWVRbGxXSk9NejhqbTlpRjNqY3Y0SUhz?oc=5",
-      "published": "2026-12-31T09:49:28+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "789c5c3f39f6",
-      "title": "'신세계 손녀' 애니, 명품 지갑 열어보니…\"현금 2000원밖에 없어\"",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFAydFdKN0VHbENmTzFMSmpJbXlCcENDaUMyY3AyNHI0MEU4UVFqRHpfVERqZHhFMTdEMHlZYll6YUU5cXVmMWpHT2ozYi1xRGhZUHVKalgzS09tUnVmOV82eWQtRkNzMTFTSmRDR3NjWXBWMzjSAXhBVV95cUxQUU1MRks0dDhQOWdpdVV4ejBaclpnbGxkQVdJU1lSNkV0QW16Mko5UmFXckxrS1gwd2pSWDluUFNmZUR6Sk93RnpKTXNBTFRmYjU2Q3RyZkdnM2FOaGxFR19xR2JKd3h3UV9HTHFWN2JtSF9ncVh6YS0?oc=5",
-      "published": "2026-12-31T09:21:55+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "e65d451e37a6",
-      "title": "미국 팝스타가 소주병 돌려 회오리를…500만뷰 터진 ‘K소주’",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9UOWdfVWE2ejJubVJ0cUlJTnpQVGZkSmRITmpQSUMtX1dDSFlMSDVXWGlzbVdObU1WcnlkdmJCN1h4NDdhRndoQ0JVbk1xaUtuR2h6WUVB?oc=5",
-      "published": "2026-12-31T08:58:23+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "f6107904fa6a",
-      "title": "윤경호, 10대 시절 사진 공개…이 정도면 실화 고증 (고딩형사)",
-      "source": "스포츠동아",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ERUxleEExSjdlRkgtSkpTUGJuQkd6RmN3VldJczJXWjhtODd0eDE0dmJCZkhaYm83M19iRm0xSXJ1eUhjRHNuc0lkZ3hLSW9vNFJiSFY2R2VQc2x2MG9IVUZYSk9WazhTQTkteXdB?oc=5",
-      "published": "2026-12-31T08:45:41+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "aec1f5c4c8bf",
-      "title": "\"씻고 알몸으로 나왔는데 숨어있던 남자\"…5성급 풀빌라 직원이었다",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA3dTR6QjIzcTJoVEZwM3ZYd01nZlBGQm5Nell0SFZRb0hsbTdrVFVZd3dLNHJubDdaN3VybXNlNUVYeUctV0tneWoyb041WS15WE5iNlMzaUVxWjhmSFNvUU9uUGdtNGQyaFZN0gFwQVVfeXFMT2hDbzVJa0dMV1diVm9FYVpvUDV0VEh2bFU3RkpzSW1MQVhTODhtVEVZS1dHR0txNW9NaUVseHA5TENiMmRtTm80My0wbWlKNGVjcVhmYzlwOHJlbnZvME5rUTlrR3RnMWUtUy1nZ2xzSw?oc=5",
-      "published": "2026-12-31T08:44:01+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "d9d3ddc4dd3c",
-      "title": "‘고딩형사’ 실화였나…윤경호, 실제 10대 시절 사진 깜짝 인증",
-      "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1CSWlvVGhpVzYxZ3I4ZEtaX29oMVYtVF9DLXAwQjBweWhuZHdjNDRnUFBMMjcwS0lQM2lBazdIbkt3NTNiZmpMdF9lWXFkT1hoX2szaA?oc=5",
-      "published": "2026-12-31T08:42:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "d14c65b40954",
-      "title": "음원 차트 돌풍 ‘천강’ 김설현 “아직도 민희에서 벗어나지 못해” 종영 소감",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9LQ096Nm9nbkdsdURrd2E0SzMwS0tPRno4aGZ5WEU0WHhXVDI4Um5YRmtRbUdNVmZpa25od0ZoX18yWU5iVTZOU0Q2YnhqOFVjTW84aUpqSGE?oc=5",
-      "published": "2026-12-31T08:39:19+09:00",
       "thumb_type": "hot",
       "comments": []
     }
