@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-31T23:59:29.552403+09:00",
+  "updated_at": "2027-01-01T00:45:43.385313+09:00",
   "issues": [
+    {
+      "id": "1f9ea2a16772",
+      "title": "[오늘의 운세] 2027년 01월 01일 띠별 운세",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFAtWUFmVzNMQ2VLX1pISlV0WWtMLVR4d3BabFBnV20tbm96dE84SXhfYmFFaUpKZ3BISjBQY1YzbFZMVHpoUkpZNlN5YnB5Y3JKRFVrNGtMRmNpT0YxT0E?oc=5",
+      "published": "2027-01-01T00:01:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "c3d3b8663f18",
+      "title": "KBS 연기대상에 남궁민·장혁…\"연기 특별하고 절실해\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9xdVdmRkVxQXhvRGtGZVF4bUpzRzVVZ0RfNzE5bHZQd1lHOU9QNmY5b3lWa09pVVhZQ19MSDZUWkhFeERnQVlpUUMzeDJlSWhhWnVnTFJzd2NmWTDSAWBBVV95cUxNMnNPVWlTWXZYWXNPdDc1dlZ6M20yYmQzOFlJenpkWjBnOU1HT1U4Nmx1T0tOVVNjUXMxZmJLVktkdWRxcHdGQldiWExJblMtTXVyUF9kUmE1dFdnU1lWYVc?oc=5",
+      "published": "2026-12-31T23:56:38+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
     {
       "id": "0b5e76b303f8",
       "title": "결혼 이틀 앞두고 \"없던 일로\"…MC몽, 파혼설에 내놓은 해명",
@@ -16,6 +34,15 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnZNN282d2RjeUdIUjNJeURHRnRyVEdiNjd4aXZDNFdFSWRnazR1dktwWTVwcDZCWTdMd19qVVpjd3ViaWs3ZVRZS3NKNzRlN3hRVU01c21YMFI5RkU4cHJNN0Z4ZW53SFhQMGVXZGwyQjhFeUFNMGo2bTI0MlBYZ1RGbE5SZk1oNkVpNUNaWQ?oc=5",
       "published": "2026-12-31T21:12:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "9f0cf6d5e0ea",
+      "title": "[KBS연기대상] 안희연, 레드카펫 꽈당⋯하석진과 머쓱한 미소",
+      "source": "조이뉴스24",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE5CT043X2l1MER3NG1na0huTEhvZGhSdzlGRzl2cjctYWIyN0ZkUjNyWlhXcjI3aVAzVFJYcEdLSkxHX0ZrY2RhenE2dHJzZkk?oc=5",
+      "published": "2026-12-31T21:01:11+09:00",
       "thumb_type": "drama",
       "comments": []
     },
@@ -88,6 +115,15 @@
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5QbTdleG9HVldzd09jTUI5bE9KaU52dmNXcEc0cEEtNFRlRS05LWhzanZEUGg4OEpmOWhZMFZ1N1NjS1ZaN0NhWW1zV2JuMnVfcVVEQUQ2eXRTNldfMGtfU3RtNzhQZkE?oc=5",
       "published": "2026-12-31T17:17:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "363ba0772737",
+      "title": "\"치매母, 아들인줄 몰라\" 오열하던 박철민..30일 모친상[공식]",
+      "source": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE80TUN2OUVhdERlbFhUWkdrVkN5THUzaXhKcnpVVWEyS2JWdldrQXN2QUU3Qzh4TEZ1dVo2NzZ6Q0tjazBFX2xkY2VMV01ucWVJNlZCOEM0YkFNbU5veEpaX2F3?oc=5",
+      "published": "2026-12-31T17:14:00+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -233,42 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5BSFZFUnNXZWRSRWhLSTNwc0JLRXNsMURTbzgwbHZiSERja3pEQjd5NmF5MUd2Ui1vZEZpQ19vVERSenNYT0d0MEhtS3hyVHFmbGVtTG5pUG9DQTDSAWBBVV95cUxPMGJuT2JfQ0tCSTB6YlpNNzFkQ01hNlVJaFRFOHhlWGRGV3hrXzdxdXJDTkdJWmF1MkxKWDhhNXlDWHRsc1ZTSzc3THVidXotSHZTR2lnazFnQ1ZNZDJYbDE?oc=5",
       "published": "2026-12-31T14:28:06+09:00",
       "thumb_type": "good",
-      "comments": []
-    },
-    {
-      "id": "1afb463cecc3",
-      "title": "'연기 돌입' 민지 \"2027년에도 최선 다할 것\"…뉴진스 4인 손편지 새해 인사",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aQXlhakF2RW9mLXJjdmFsX3JCaG9Vb095aTdzNlZPTmFfdUFPb1lmdlpPYnBsQkp1Z3FwVGtkY1hGbnViTmtoSkVYa0NPNGtNUmN5Z2NUbTgwSHFSbi1WVFFGVmE?oc=5",
-      "published": "2026-12-31T13:56:19+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "426a747f8671",
-      "title": "BTS, 올해 월드투어 483만 명 동원‥77회 공연 전석 매진",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGMXVjeFNmZmd0NVJVUVBKSFVVNXV2X0dPTndqemhxM0NOWUNoZkRFYXptZjd2bUV6aFVKcXdxejBqVnV4ZUtJWWdSZFlEck9kWVhPcEQyMk9WajQ1V0QtejV2SE9LaVcyVGlVVGd4cDF1anltOGfSAXZBVV95cUxPdVVhOGliUkpGYXBrV1ZCdkttclVOVno1UkRDUkFIMFo3dnpLNldFT25VTlNTT2R1bkxwTlBoa2g5a256ZER5NDFla0tJNGluRmxqRWJFdDdhVGpWd3RUbFRFTmplY2ZMMlpMelpMdlJRcGRsZUpB?oc=5",
-      "published": "2026-12-31T13:55:08+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "c3ccddbcd699",
-      "title": "윤경호·김혜윤 ‘고딩형사’ 호평 터졌다..웃음·액션·케미 잘 맞은 3박자",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOUlpzM1cyTThNSmFsaTN6azBsYTFWM2UtWG9UVVRISWdzNnJSTU9iUlJGYlF4enBVa3EtQ1VlSGY0OWhESDFYWTNaaWNDcVBHY0NRaWRPbEdWWlZ2ZzhCWWFneFpNV2xLYUN4ZWJOQVBUcW5XUlhjY19JVHBjTlhmdDFZS2h6enJB0gGcAUFVX3lxTE9rNXFETEJObURmRWVFMlZxSDE4ckp2amhJWHRzbFU2aUJrRkpPWUFLVnZxMDhOdmlmZWZWMk81eU9yNDNMZlRJdzBJWnB4elFDcmVDaG9XTTBUeXRJUTU2SVJ5ZzhySUJ5aEpLS1RnR080bmtCQW9QSWhIbWp2MTlqWW91Q29MU0F1VDZKZ0pWVmxWa1l5b2pqdFJqVA?oc=5",
-      "published": "2026-12-31T12:25:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "3adfbd86291f",
-      "title": "걸그룹 뺨치는 애둘맘 미모..소희 \"행복하고 사랑해\" 수줍은 D라인[스타이슈]",
-      "source": "스타뉴스",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43UFJCQXhDR1JUS01EX2hDWmI0OVB2U21HWUpsdzZtUmVwRzZlZ1JnTWszZFkycFNRUHA1LUxXRUc2QnpTUktOei04UkdCczkta004LWJ5Z3RrNUJQZGtFa2dvRWctaWQxSXVBQUY3bml2WVk?oc=5",
-      "published": "2026-12-31T12:22:11+09:00",
-      "thumb_type": "hot",
       "comments": []
     }
   ]
