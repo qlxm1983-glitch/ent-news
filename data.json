@@ -1,6 +1,24 @@
 {
-  "updated_at": "2026-12-31T23:06:29.433076+09:00",
+  "updated_at": "2026-12-31T23:59:29.552403+09:00",
   "issues": [
+    {
+      "id": "0b5e76b303f8",
+      "title": "결혼 이틀 앞두고 \"없던 일로\"…MC몽, 파혼설에 내놓은 해명",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1TaWNLYXhCV2VzOTBVMTNwYUc5RGxUYWZsV2M5ZVJmTENCdEF2QktjbzdFRERJQjR1cktJX2FwLTF5VTgzT1ZFSmIyR21MYndTMUJ6N3ROVGx2bUNwazR3WFc2NlJBYng0dzFpVXlDbExOSmfSAXhBVV95cUxPa1cxOWY1VmZzQXN6czViMExhSm1haXgyeTNxN1ZueWpiYUJTcGMzT1dwVDBJVllHbWdiTkZBeDduN1YtMm1LWjhmUm5SSVRQbnBLQlNka3lFU0E3NzRNSlFVWmRTVFpKSFU4MkJnUHNUY2hTVXBiOGo?oc=5",
+      "published": "2026-12-31T23:35:15+09:00",
+      "thumb_type": "variety",
+      "comments": []
+    },
+    {
+      "id": "e18b60d355b0",
+      "title": "‘결혼 연기’ 하니, 레드카펫서 제대로 ‘꽈당’..하석진 냉큼 달려와 부축 [Oh!쎈 이슈]",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOYnZNN282d2RjeUdIUjNJeURHRnRyVEdiNjd4aXZDNFdFSWRnazR1dktwWTVwcDZCWTdMd19qVVpjd3ViaWs3ZVRZS3NKNzRlN3hRVU01c21YMFI5RkU4cHJNN0Z4ZW53SFhQMGVXZGwyQjhFeUFNMGo2bTI0MlBYZ1RGbE5SZk1oNkVpNUNaWQ?oc=5",
+      "published": "2026-12-31T21:12:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
     {
       "id": "a2fbbfea895e",
       "title": "'故최진실 딸' 최준희 \"행복하지 않은 곳, 머물기 싫어\"…무슨 일",
@@ -128,6 +146,15 @@
       "comments": []
     },
     {
+      "id": "12a0e713527a",
+      "title": "배우 박철민 모친상… 과거 치매 앓는 어머니 언급 재조명",
+      "source": "한국일보",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE92R0R3Q2ZkQWlsUzIyRG5SbC1iRXBuUDBXV2pxMFg3ZTJyMzY4YWo4TmJ3OHR1Q1RkRUVacjZ2b3luOWsyaC13TmxQZTZEc1EwSXpaTTBfV3JBeHJTV3NKN0xDSXVab09CV0I1VzNR?oc=5",
+      "published": "2026-12-31T16:47:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
       "id": "0436cdcbfc09",
       "title": "몰라보게 달라진 김흥국…남궁옥분 “자기 자리 잃어 안타까워” 싸늘한 여론",
       "source": "매일경제",
@@ -241,33 +268,6 @@
       "source": "스타뉴스",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43UFJCQXhDR1JUS01EX2hDWmI0OVB2U21HWUpsdzZtUmVwRzZlZ1JnTWszZFkycFNRUHA1LUxXRUc2QnpTUktOei04UkdCczkta004LWJ5Z3RrNUJQZGtFa2dvRWctaWQxSXVBQUY3bml2WVk?oc=5",
       "published": "2026-12-31T12:22:11+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "f2638a434bf7",
-      "title": "[단독] '어벤져스: 둠스데이', 1월 2일부터 국내 일반관서도 쿠키 2개 상영",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE0wRzhtRTBrcjVkYTFrX2std2tmODdmN1owQU04NFFFOW9oUDdSdDdBZUhBc1g4bEV5Z2h5SXdxT3VMNUdkdlZkRDlhTmJTRjgyZktyNTJhbw?oc=5",
-      "published": "2026-12-31T12:20:59+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "80855359564e",
-      "title": "이미경 CJ부회장, 2년 연속 버라이어티 '엔터산업 영향력 있는 경영진'",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OQnlWTTBMcVdfNEQwSEs2QVhIQWlub05hallKY2xSeTJjWDdQbXdyMTM5WHpoTHF0X3lUeUctclZGTGxHd3JNZjVvXzkwOFkwQ2c2RERSaEVjM2vSAWBBVV95cUxPVUtkQXhfZVpNSkJHQlNYSkpRTFdwREwzSjk0RDlvZmNVUEdHTU5uMm9oTkZSZzZaVk1rTjY0bktXX0kwVEJMa2FwUDFXWWhOeXFDRFpFWmo0R3ZhU2FQaUQ?oc=5",
-      "published": "2026-12-31T12:18:30+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "38ac52f748e1",
-      "title": "‘국민 첫사랑’ 수지의 변신…“‘이별의 아이콘’ 돼도 좋을 것 같아요”",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HZkJ0c0dHNXZkYWlyS1Jldk1Hd0pUZXAzOU1sMi1yemtTeE81XzMxTmNDblBfSVRnZVlraFhaQVNraUExUDQySFQ2YW1Dc2FSUVhMb3VjTTM3NG9kX0tpUzA3WjNhR1N0RGU5eHozWGJudw?oc=5",
-      "published": "2026-12-31T12:10:00+09:00",
       "thumb_type": "hot",
       "comments": []
     }
