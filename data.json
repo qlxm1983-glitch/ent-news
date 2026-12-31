@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T20:28:13.288236+09:00",
+  "updated_at": "2026-12-31T21:10:28.535249+09:00",
   "issues": [
     {
       "id": "a2fbbfea895e",
@@ -7,6 +7,15 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5fRFlLbHZtdkFzcjhQSG85XzNteTN5SnhwNUZTc2NRVzFkcWExeXB3QnZBLUJmZ3VfenF6SjZlNGg1OTNJazdTQThRTlNjbmxuT20zNkV5SWx0eVZmZHJHbzcxaVhNR1laS0tuVXJDaTVMLTjSAXhBVV95cUxQb0dsZDAzQjRpdkR6UWNLeXZONmk3dmRPVWRCYzQzazlBOExhU3U2QU9vNFdfUUxHMHdaWG02V0tSNm5OOVljVjVuSGJrLXI1ZHlrM2dITEMzNUM0alZESVV5cU5YVEdrMnkySzR0YW04cE5LNG1nejQ?oc=5",
       "published": "2026-12-31T20:07:20+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "fedacf6470a5",
+      "title": "'한국인의 밥상' 평범한 일상 지켜온 숨은 영웅들의 하루",
+      "source": "국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE95SHFCQ3lFMTdUV1Q4OWNJUWtCdW9rSmdvY2oxOUR0enZDT0FhR0NfbU1LRFBtc2NacUt0d1ZtUVpxajhoY3VBVjZPNE0xRVE0YnF4YnJQald0ZEJoRG10Mng0aFVFN1lQcTVXd1F3?oc=5",
+      "published": "2026-12-31T19:15:00+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -24,6 +33,15 @@
       "title": "[특집] 2026 한국영화 베스트 감독부터 신인배우까지",
       "source": "씨네21",
       "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE83eE03RWFvZlc2RlFLc0tHQUdNdW45XzBjRmExQVlabW1QX2FxYmdIU0w0VGV1T0szSDFxQk9id2xMOTQwTTFCRnRXMTFSb21OeE1wMnN3?oc=5",
+      "published": "2026-12-31T18:05:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "587bc420cdbf",
+      "title": "[특집] 2026 한국 시리즈 베스트 감독부터 신인배우까지",
+      "source": "씨네21",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE80Znp1cG50dEFMOUZUV1RmbkxrR284MWFsbmFlUlRXU1ZmZk9yVHZiYzhYV2dvSHNvY0FOVWJwdlp1RU44SU9Zdi15cHhyQmc2TnNKS0JB?oc=5",
       "published": "2026-12-31T18:05:00+09:00",
       "thumb_type": "drama",
       "comments": []
@@ -110,6 +128,15 @@
       "comments": []
     },
     {
+      "id": "ab782770e890",
+      "title": "‘뷔주얼’ 뷔, 생일 기념 사진 공개→세계 미남 6위",
+      "source": "톱스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTFA4UFBtdVpjbnhMazBza3lyMGxKa1BoQnNJaDNZOXRlZHk4VEpvNVBzaVFkN2lOd2RhT2JBV21NZVV1aDlwS19jQlFTT0VEUU1VMFZvdzREVU9PSnFuZzdia0hHTzJxMkJ6V1BBT0k3ZmdNQQ?oc=5",
+      "published": "2026-12-31T15:05:22+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "8dd9eb3eaeca",
       "title": "13년 전 노래로...베스티, 월간 시청자 2억 돌파",
       "source": "YTN",
@@ -134,6 +161,15 @@
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1aQXlhakF2RW9mLXJjdmFsX3JCaG9Vb095aTdzNlZPTmFfdUFPb1lmdlpPYnBsQkp1Z3FwVGtkY1hGbnViTmtoSkVYa0NPNGtNUmN5Z2NUbTgwSHFSbi1WVFFGVmE?oc=5",
       "published": "2026-12-31T13:56:19+09:00",
       "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "426a747f8671",
+      "title": "BTS, 올해 월드투어 483만 명 동원‥77회 공연 전석 매진",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBGMXVjeFNmZmd0NVJVUVBKSFVVNXV2X0dPTndqemhxM0NOWUNoZkRFYXptZjd2bUV6aFVKcXdxejBqVnV4ZUtJWWdSZFlEck9kWVhPcEQyMk9WajQ1V0QtejV2SE9LaVcyVGlVVGd4cDF1anltOGfSAXZBVV95cUxPdVVhOGliUkpGYXBrV1ZCdkttclVOVno1UkRDUkFIMFo3dnpLNldFT25VTlNTT2R1bkxwTlBoa2g5a256ZER5NDFla0tJNGluRmxqRWJFdDdhVGpWd3RUbFRFTmplY2ZMMlpMelpMdlJRcGRsZUpB?oc=5",
+      "published": "2026-12-31T13:55:08+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -232,42 +268,6 @@
       "source": "TV조선뉴스",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0d2RlNlNDclpoNmN6aEY2bUg1Vlc5V19QN1RvX2h2aWNIYnZ6b3lTUFFkcU5WMlFybGt5dHpPdWFFLU9hRnJfNV9VbXd1VVNjZ1NEUkplSU1EOTlkOW5mbl9UREtwMVdaSTV0cWEwbVpBeEU4bE1GU01Sb3JlTGc?oc=5",
       "published": "2026-12-31T11:16:06+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "62348be8a494",
-      "title": "'거제 야호' 리센느부터 BTS·에이티즈·코르티스까지...2026 가요계 [자막뉴스]",
-      "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9lcURTY1dXMTNRTWlzcHpRSFpBT1JTRzE3QXFya0hCWGtHcmVZSXFUa0ZlR25EU1N6X3NURVUyeWpoZDA1dDgzY3VRamNJYS1veVZjU3JVM3JWME1ORUE?oc=5",
-      "published": "2026-12-31T11:07:00+09:00",
-      "thumb_type": "music",
-      "comments": []
-    },
-    {
-      "id": "b5b35a046bf4",
-      "title": "공포의 카리스마 연개소문 장혁, 당나라 겨누던 칼날을 신라로 돌리다(‘문무’)",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOeWQ1a09Yb09YbUtBYVJnNlpEQjItZGhVdXZSVGhQcDQ4VHpjMHg1QVh3UWdyTnJ4dzJkaDFoUWpDMGVFSkpTSk05WGtNTWM5ald6STIzSmcxWjk2Zk93aGQyMklucEQxZmxncVJ2ZEd2WGpWYXhpSjlCaU1rdDBsZm92NlpKUzhYbTl2SkNPTQ?oc=5",
-      "published": "2026-12-31T11:05:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "8fa9ac731554",
-      "title": "BTS, 올해 483만 관객 동원...세계 공연시장 정상에",
-      "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kemNtbHBNTFZrbmU3MWFOVWtZYUhxT3V5MXVzQjJpUkFlRkJTYS1WcFNNcTB6cVJ0enN4U1ZLRTZaLTFzcEMzQzBMSVVKWnc3U3NqX1RuNjVTR3hsdXc?oc=5",
-      "published": "2026-12-31T11:03:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "15ef68bce34a",
-      "title": "이상민, 끝내 '울컥'…이혜영 '40억 빚 변제 공방' 후 첫 공식석상",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3YzhJNlVpR196S1B0MHd6SWg1a3hIS3hESFNuNXg2cjdOMnJybnNBcjdfY0NqTUlYU2NKNGFDbV9jQTZnZnVTaW5RQlpGUUNTdHJJWVNSc2ZGRTFZMGRtbGJtZUppWVo2RHVCTUxHVEtGUEHSAXhBVV95cUxNS1ZHdHJ0Q3dQb0tQN2x5Qm9fbHRkNVBrUmd1c21iWWctZWNsVkNtYzRwZWlGS2JXbjNSX3FXcm1KcVJ3UkRqLXBOSy1NVExJNWZJM1lFXzMwUFl5WS1RbFk4alR4STUwTWRLQloyaElmNXdpWC1VeUs?oc=5",
-      "published": "2026-12-31T10:52:51+09:00",
       "thumb_type": "hot",
       "comments": []
     }
