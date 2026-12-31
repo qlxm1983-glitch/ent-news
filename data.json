@@ -1,6 +1,15 @@
 {
-  "updated_at": "2027-01-01T06:45:31.617151+09:00",
+  "updated_at": "2027-01-01T07:29:03.039552+09:00",
   "issues": [
+    {
+      "id": "80b5343f3990",
+      "title": "25년 만에 드라마로 돌아온 해리포터, HBO에 '마법' 부렸다",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuSlRRNmF6WU9TUUVacmFTT3BwTC1QY21wREl2OUhTNHktX05ZRGJpZzlLcEJVcnJ6WmZYU0RCcWRBMER1SG8tUHk0UnhpMnRVZnhmdGlXVHhuS0tqV2VVZlQzWURVMjI30gFuQVVfeXFMUHNSc3BmUkZZZEt3R1J5dTZfRll6Qmk5QXo1bzI4Rmh5elZ1ZXlrRXhXTjdQRWRrSU1MeXREdzNmdmNZREd4TTRySWtLbXdncVVrWTFMNjIzZ29zLTVRdlMtbGlRbEV4Y3lkN2tLRnc?oc=5",
+      "published": "2027-01-01T06:30:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
     {
       "id": "a9f82aa0b58a",
       "title": "[씨네톡] 깡소주 대신 아침 식사…'실연당한 사람들을 위한 일곱 시 조찬모임'",
@@ -11,11 +20,38 @@
       "comments": []
     },
     {
+      "id": "9649ad85c105",
+      "title": "李대통령이 외친 \"6 7 6 7\"… 죽은 줄 알았던 밈이 부활했다",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2pZRTNaV1J1dEQweXo2bVZtd3lCUkxqeVVxcTZ3WFoxcGYxUGdZb005andQX21qYjYxNjZNZHgzVUNBeUJlWXVLcFJRRWtRN0FQdWcwTWpqOGhPLWZqN0hxQXZVTzFDYjFPT3dHbnM0S0Y0NEVZbndrbHQxamFqc0tkVlQ?oc=5",
+      "published": "2027-01-01T05:11:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "c75a08f4b9bb",
       "title": "재결합설 돌던 양홍원, 클럽서 술병 들고 \"다 버텨\"…의미심장한 SNS",
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LN0dJY2hrQnl0TE5YR0trYXkwa2JEMzN6a19vZFlvbElwZmk1c3RHdXRPMTVfT0l3d1lWYmg1RXpGSjZkMHdoUHd2YUN6XzJ5YklKenBqY1ZieTIwNW00Z0ZGR0NRdFhBcDFhVHpLb3R0dTjSAXhBVV95cUxNNlBCZDFqOW9Zd2x4emVSRnpFb2NubTJzT21Obm5Ga2ZqNlRzai1raUV5VV9ya0labmZqaTNaVXBGLTBsTk56cVhZV1NqWXBvV2dFVmpvRkdmMWNpbXNWd2ZkSkZKbGJ4RXdHTkdVYk9YYmpIYy1qdDc?oc=5",
       "published": "2027-01-01T03:32:57+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "fe7f79ddae77",
+      "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42UW5haVJNNXRmdUxWOEg1TkdJUmZ2OEZ0WDhqTFlSS0dtZktGWnplSUR6bmtxQU9idzh2Y2owOEUxNXNkRFlUOWlGVnVlbjRCUk9UVUlQRmNObjTSAWBBVV95cUxORzFSWUVUSmNhR2VhM2VmRDNlZGo1ZzJFR09JenZ0WDIwSHhlZ21mN19tdVFlQjFKbGhubEpxUzB5dGJ6UzlLMHFkSi1JdkZVcmJoTjQ5TnVvSzAzM0tBWVQ?oc=5",
+      "published": "2027-01-01T02:05:11+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "37e6bd928bf4",
+      "title": "한국인의 밥상 송년 특집, 평범한 일상에 차린 밥상",
+      "source": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBlWlpQRjNTZEdJY3doQzhqTEpjTDlZSEVqaUM5eXA2eUhvdjFRWXd0eHllSEhidGlqeTVVOVQ0bmRhelZDY3Q5ZThRZw?oc=5",
+      "published": "2027-01-01T00:53:00+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -232,42 +268,6 @@
       "source": "JTBC",
       "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Q3FZVnNibWNHby1YRGdHV2pJWW1jWXdTRTY4SVRfVE9JU2wxdW9tejZTdmNEVGtwRDBvN0tzY3FMQkRUMkFNRzhzZGI5N19UM1BrcQ?oc=5",
       "published": "2026-12-31T17:09:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "91c04ddaab14",
-      "title": "방탄소년단, 월드투어 수익 1조 넘겼다…숫자 이상의 의미[종합]",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRTlEQXhLU2NiWHpzTkM5VFFfdU1HQWxSRHZuOEd3ekpJQURyVjNya29sTnA4U19Oclc5aWdEd0JVMVdoZlR4TUpTdnItd2pNdGFVek9LZk5tUTZpWUJTZnc2YmRLTWtvV3g3bE9Zd08tbjFOYmVQRFF6a3Byek83MUVsdTZHRWtZT0tweWEwbU45NTVU?oc=5",
-      "published": "2026-12-31T17:09:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "0bb852164c11",
-      "title": "\"새해 카톡 뭐라고 보내지?\"…부모님부터 직장 상사·친구까지 대상별 인사말",
-      "source": "국제뉴스",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Cc24wVjJDbVgyeEdhQTA2bVRXTmdCQXc3VlJuWHRxRThEM1lVWmMtSXFvRHVtd09yb24wR0ZpLXBPdXI2NUpjZEQxOGtnRlNyWGo3YTljRzlzZnR1ZDdUVEVZYlplT3l0OEVDTllB?oc=5",
-      "published": "2026-12-31T17:05:19+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "dc08c06d5976",
-      "title": "[2026 연말 결산④] 안방극장 판도 변화...로맨스는 옅어지고, 장르는 짙어졌다",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBQeE14NHlubmZnUmlPTmtsN3Z2VG1zVGM5dG5IQmdKdjVWRnExc0haczZPRjBidTduT3pTRzRzdDkzLWhxNGtMY0FJZkZrRDlDaC1WU0xyNEJqNG9S?oc=5",
-      "published": "2026-12-31T17:00:00+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "403864d49831",
-      "title": "'백상 주관' HLL중앙, 하이브가 품는다",
-      "source": "매일경제 마켓",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uM3c1eTc3NG9qZV90WnZxdW9NR2VPVmcyZktCV2hLTnVIQ2I5YTF0c180SzNBcGpCR2lQbjRIZ3hVSnZJSnI5R2lGRFNjenBfVFE?oc=5",
-      "published": "2026-12-31T16:54:25+09:00",
       "thumb_type": "hot",
       "comments": []
     }
