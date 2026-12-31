@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T22:03:42.802826+09:00",
+  "updated_at": "2026-12-31T23:06:29.433076+09:00",
   "issues": [
     {
       "id": "a2fbbfea895e",
@@ -77,8 +77,26 @@
       "id": "640e7761be88",
       "title": "치매 모친 앞 눈물 쏟던 박철민, 30일 모친상…향년 91세",
       "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YV0hOSy14Um1oU09VYkloS19IS2RsZGNTQllacUlUTmZjbzFnWE94N1JuS25oM011OWZmY3BMVFJmcnllQVRtQmhfOWZLRUZ0T2FKb0pIV3BJTnFMeVYzRVFOdWVQb3ZtSVA5VExfdDd2dms?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YV0hOSy14Um1oU09VYkloS19IS2RsZGNTQllacUlUTmZjbzFnWE94N1JuS25oM011OWZmY3BMVFJmcnllQVRtQmhfOWZLRUZ0T2FKb0pIV3BJTnFMeVYzRVFOdWVQb3ZtSVA5VExfdDd2dmvSAXhBVV95cUxOdHBacVVGOERNcDB0X0E0RHdwdUNsaTlySTRiUlVrN2dmYmFnYk9Gc3dyM19Fdzd6Y2phdmE2dmgtTGllTF9jZ2poZURxSGxMQ1djbTFZN0JfQ3JZMC1zbThiZXN3Q2dmcEpjVWNhbGJBUUVGYl9aU1k?oc=5",
       "published": "2026-12-31T17:13:03+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "13f76de5ea43",
+      "title": "‘실조찬’ 수지 \"국민 첫사랑 수식어, 바뀐다고 해도 자연스러운 일\"",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Q3FZVnNibWNHby1YRGdHV2pJWW1jWXdTRTY4SVRfVE9JU2wxdW9tejZTdmNEVGtwRDBvN0tzY3FMQkRUMkFNRzhzZGI5N19UM1BrcQ?oc=5",
+      "published": "2026-12-31T17:09:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "0bb852164c11",
+      "title": "\"새해 카톡 뭐라고 보내지?\"…부모님부터 직장 상사·친구까지 대상별 인사말",
+      "source": "국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1Cc24wVjJDbVgyeEdhQTA2bVRXTmdCQXc3VlJuWHRxRThEM1lVWmMtSXFvRHVtd09yb24wR0ZpLXBPdXI2NUpjZEQxOGtnRlNyWGo3YTljRzlzZnR1ZDdUVEVZYlplT3l0OEVDTllB?oc=5",
+      "published": "2026-12-31T17:05:19+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -250,24 +268,6 @@
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5HZkJ0c0dHNXZkYWlyS1Jldk1Hd0pUZXAzOU1sMi1yemtTeE81XzMxTmNDblBfSVRnZVlraFhaQVNraUExUDQySFQ2YW1Dc2FSUVhMb3VjTTM3NG9kX0tpUzA3WjNhR1N0RGU5eHozWGJudw?oc=5",
       "published": "2026-12-31T12:10:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "e9693e36a438",
-      "title": "2026 서울디자인페스티벌 리뷰 ③ 하이라이트 전시",
-      "source": "디자인플러스",
-      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1zX3dIUzlYZ2k5bTBFZDltaDQ4cmxlcWZXdHdpX25iVU1sQ25abWpYYnNZMVo2WXBRMW85ZzNHdnEyd2RqZ0xPY0hzSWg?oc=5",
-      "published": "2026-12-31T12:00:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "37d1c3faa9b4",
-      "title": "BTS, 올해 월드투어 483만명 동원…77회 공연 전석 매진(종합)",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkSEY5SGpKUkFwQVIyYXVsUXZCVHhyLVhaR3dMVFdTckJEdDU0TzNVb1BLVDFIcFN3RFg5ZEc0bFpZUFFlWFFkSnl1VzlmWUZwUjlpLUo3aGd0VVnSAWBBVV95cUxQTTV5THR1Rl8wWlNTRXZKYVktWTVKZ0hyUUZIQzNmZUVrc2lqUS0tTGdkd2ZYTGxpdFFiaUNaYTd0WnBraW44VldPQjlzVDBfaURhQXlENTB4d2xfNnJBQmQ?oc=5",
-      "published": "2026-12-31T11:54:20+09:00",
       "thumb_type": "hot",
       "comments": []
     }
