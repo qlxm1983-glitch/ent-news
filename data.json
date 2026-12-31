@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T13:37:36.528782+09:00",
+  "updated_at": "2026-12-31T14:35:13.818816+09:00",
   "issues": [
     {
       "id": "38ac52f748e1",
@@ -43,6 +43,24 @@
       "source": "YTN",
       "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5kemNtbHBNTFZrbmU3MWFOVWtZYUhxT3V5MXVzQjJpUkFlRkJTYS1WcFNNcTB6cVJ0enN4U1ZLRTZaLTFzcEMzQzBMSVVKWnc3U3NqX1RuNjVTR3hsdXc?oc=5",
       "published": "2026-12-31T11:03:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "15ef68bce34a",
+      "title": "이상민, 끝내 '울컥'…이혜영 '40억 빚 변제 공방' 후 첫 공식석상",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA3YzhJNlVpR196S1B0MHd6SWg1a3hIS3hESFNuNXg2cjdOMnJybnNBcjdfY0NqTUlYU2NKNGFDbV9jQTZnZnVTaW5RQlpGUUNTdHJJWVNSc2ZGRTFZMGRtbGJtZUppWVo2RHVCTUxHVEtGUEHSAXhBVV95cUxNS1ZHdHJ0Q3dQb0tQN2x5Qm9fbHRkNVBrUmd1c21iWWctZWNsVkNtYzRwZWlGS2JXbjNSX3FXcm1KcVJ3UkRqLXBOSy1NVExJNWZJM1lFXzMwUFl5WS1RbFk4alR4STUwTWRLQloyaElmNXdpWC1VeUs?oc=5",
+      "published": "2026-12-31T10:52:51+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "c75a08f4b9bb",
+      "title": "재결합설 돌던 양홍원, 클럽서 술병 들고 \"다 버텨\"…의미심장한 SNS",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LN0dJY2hrQnl0TE5YR0trYXkwa2JEMzN6a19vZFlvbElwZmk1c3RHdXRPMTVfT0l3d1lWYmg1RXpGSjZkMHdoUHd2YUN6XzJ5YklKenBqY1ZieTIwNW00Z0ZGR0NRdFhBcDFhVHpLb3R0dTjSAXhBVV95cUxNNlBCZDFqOW9Zd2x4emVSRnpFb2NubTJzT21Obm5Ga2ZqNlRzai1raUV5VV9ya0labmZqaTNaVXBGLTBsTk56cVhZV1NqWXBvV2dFVmpvRkdmMWNpbXNWd2ZkSkZKbGJ4RXdHTkdVYk9YYmpIYy1qdDc?oc=5",
+      "published": "2026-12-31T10:13:10+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -119,6 +137,15 @@
       "comments": []
     },
     {
+      "id": "652fd18d5fb3",
+      "title": "아이유, 6년 만에 지상파 음악방송…정규 6집 내고 월드투어",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE95U2Q0czJHNUx5THYtQkpxR2RUcnJsY3o4YUpUNUQtQXQtWGh2YlBDZU93VTFxSzE1VlVNd3M4OEtrcGp6dlZsX1lWSzhSb3Y2N0cyVW9NcDIzcnpOLVNIbTV2bGplWkk?oc=5",
+      "published": "2026-12-31T08:23:00+09:00",
+      "thumb_type": "music",
+      "comments": []
+    },
+    {
       "id": "27ff8d0fa270",
       "title": "아이유·변우석 불참 속 올해의 드라마상…\"제작 과정 미진, 죄송\"",
       "source": "머니투데이",
@@ -137,6 +164,15 @@
       "comments": []
     },
     {
+      "id": "89946eec7181",
+      "title": "前 매니저 \"임창정, 길 잘못 들어도 한번도 화 안 내…밥도 사줘\" 미담 공개",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1nZUdHVUUxdXZXMWIxZUo5dlVKdmpBRVNVaV9kT1lFMkc1VEdWaHZqWUtzbjBNUThMWTZRTzBsNDhhZ1puUXdCb3Uxa180c0Z5NzQzSUJUOW4yLXNHYmpPMHZGMnQ?oc=5",
+      "published": "2026-12-31T07:46:08+09:00",
+      "thumb_type": "good",
+      "comments": []
+    },
+    {
       "id": "13e628863e34",
       "title": "1박 60만원 풀빌라 나무 뒤 숨은 직원…'알몸 수영' 20대 커플 훔쳐봤다",
       "source": "뉴스1",
@@ -151,6 +187,15 @@
       "source": "스포츠서울",
       "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE05aUs3ZG90RGNBQUZ1VGJ3RWJfdDFJNzh4bkRGWVI5cUIwdTFwdURVNnJRMmJqLXZvVGMxSzNWb1VULU1nVTZKbmZzN2FxSkw2Z3p4UmpfWjM?oc=5",
       "published": "2026-12-31T07:45:06+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "aeb153b379fc",
+      "title": "‘프로포폴 자숙’ 가인, 7년 공백 “이러다 죽겠구나…母 호프집서 주 6일 근무”",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5Sd2N2NWdwTzVqY0JSUGw1dWJiWkRPSnhkbGdVVURHTkdrQ3R1TlVoaU51MWYtQTJ1YjZJN0RBM212MWt5YUtiZ3ZFQnFZSjNVOVFTVw?oc=5",
+      "published": "2026-12-31T07:43:40+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -224,51 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPS2pLQXViRExDZ0pMa0JqVmlOYTJnRXM4RXZ6MDFIMHFaRFMwNjNycUFBUlVqTWRTS3RHQUQ0cVNTWEhGLXFpZWd4QzFrSjJmWVNRU2t6N1Y4WHRRZEs2RGE5NDJyODdjSmlOTmNib1gzNFRKdlNaaHBFYWxYbkVsb0RJVFZwWnpfUUMwZ1V1QQ?oc=5",
       "published": "2026-12-31T05:03:00+09:00",
       "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "db84f717892f",
-      "title": "한서희 \"필로폰 투약 가장 후회…엄마는 알고 있었다더라\" 울컥",
-      "source": "뉴스1",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA0X1FPTGVEZGtNeFY5UDJKSDZSQ3MzNF9zOXhscEhTaElRU2xrZzhVYjJtMElTdjduRjhLc0RkeHI1S21ZcUdzTUxGb0dkV1VSRHQ3OUZ1anJiSVJKOHg2b1R3?oc=5",
-      "published": "2026-12-31T04:00:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "45955447f74f",
-      "title": "'가능한 사랑' 전도연, 카프리영화제 최우수 여배우상 수상",
-      "source": "MBC 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE0zTUNJWnZ6Y01LLTlhNWlTQkxsTWRtcFk0RVVLaWtfYWUxbzNLQTZkdUZaYWE3UTBCZC1WaG9qX1NlN25xcjk3amZ6Z2VRanRHNHVGT3VrbktZTVFUM1JYNkZHYlBjUzFJZS1DblRvcV8yY19uZ2fSAXZBVV95cUxNWXVuUnR0ckdWUmVsek9leVNwRDJnU3lNVlZ2T19MRVk4cXF4WVM2V3FhLUs4YXd3UVRYN3g2Qng1VlRuUWpmVjFJUnhpdU9jazA2RG9BbVprMDBTejV2VFEyeFEyVUlwMlBESENvX0xfMWgtSUFR?oc=5",
-      "published": "2026-12-31T03:44:03+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "eaea15b0a857",
-      "title": "유재석, 9번째 SBS 연예대상…\"허락하는 순간까지 최선 다할 것\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1HYVRwbm1DMkRnemtOMm5HMjV2NUUwREpraGpveGhhWlprVTgzcmd2VTg2aExsOVpsVnVyRzBSbFZBUmRjMndaQWNncTNvanV1NWY3Vk5QeEVsNDTSAWBBVV95cUxNcVFEM1pPOHJYMHFLMHo4aWZKWmFsQVlaN01QNXRNcnFLVWpsNEpmUl9waEV6NEhoOV9meXdpQ2dPdkFYTUNOcm5Zb29zZ2RacDBxZHBvenJGaHBjRnZwOHo?oc=5",
-      "published": "2026-12-31T01:16:03+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "8413e5adf42c",
-      "title": "\"언젠가 조용히 사라지겠다\" 유재석, 의미심장 대상 소감 [2026 SBS 연예대상]",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOOG02VlNOOEd4NU5MZERKemF5MHJHMmJ1cGN6OW9YVGd5LTBod09hdEpfMkt6bzh4TFBncHl1Wl9uZnhaWmdRalpjN1d5NHRUNHB5V1hQTjVSb2hXVXJzemRPSTRsOTFqc0pHOFlHaVVEVC1wSVR0V001bWFSWHMxb0xiekFJdmVzWGwzRzV1UQ?oc=5",
-      "published": "2026-12-31T01:12:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "3e4cd2d1caf6",
-      "title": "스카이댄스, 신규 해리포터 시리즈 기록적 성공에도 하락",
-      "source": "마켓인",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBkNUNTVzlUVkVyZnNfbTR3Y0U5U1ZaSnhGWEJ3Q2NKdlhhRmRKbXpFVVBTa0xFNEN2cmVhR1RCOGJlVHVoaGdGelhSUFlQb1JXc2U5emRiNThVRFBLcmdsOFBhLWhIN1M3bExrdFl4RmtnTjQ?oc=5",
-      "published": "2026-12-31T01:09:12+09:00",
-      "thumb_type": "drama",
       "comments": []
     }
   ]
