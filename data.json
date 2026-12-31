@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T07:29:03.039552+09:00",
+  "updated_at": "2027-01-01T08:07:57.432387+09:00",
   "issues": [
     {
       "id": "80b5343f3990",
@@ -209,6 +209,15 @@
       "comments": []
     },
     {
+      "id": "65fbd72492d2",
+      "title": "카메라 밖에서도 끈끈한 ‘신병 더 무비’",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9udnZLZWVpcFNhTHpWUHA0SXdkU2ZFOU4zdzJRamdTY3ZKVkhGX0IzdXJCWnRhdS1qZV85c2RzbDl6N2RUYjZmN0h5Q01iLTEtZl9ncQ?oc=5",
+      "published": "2026-12-31T17:48:06+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "4d94f0f26780",
       "title": "아이유, 연말 맞아 3억원 기부…올해도 9억원 이상 나눴다",
       "source": "JTBC",
@@ -259,15 +268,6 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YV0hOSy14Um1oU09VYkloS19IS2RsZGNTQllacUlUTmZjbzFnWE94N1JuS25oM011OWZmY3BMVFJmcnllQVRtQmhfOWZLRUZ0T2FKb0pIV3BJTnFMeVYzRVFOdWVQb3ZtSVA5VExfdDd2dmvSAXhBVV95cUxOdHBacVVGOERNcDB0X0E0RHdwdUNsaTlySTRiUlVrN2dmYmFnYk9Gc3dyM19Fdzd6Y2phdmE2dmgtTGllTF9jZ2poZURxSGxMQ1djbTFZN0JfQ3JZMC1zbThiZXN3Q2dmcEpjVWNhbGJBUUVGYl9aU1k?oc=5",
       "published": "2026-12-31T17:13:03+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "13f76de5ea43",
-      "title": "‘실조찬’ 수지 \"국민 첫사랑 수식어, 바뀐다고 해도 자연스러운 일\"",
-      "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Q3FZVnNibWNHby1YRGdHV2pJWW1jWXdTRTY4SVRfVE9JU2wxdW9tejZTdmNEVGtwRDBvN0tzY3FMQkRUMkFNRzhzZGI5N19UM1BrcQ?oc=5",
-      "published": "2026-12-31T17:09:00+09:00",
       "thumb_type": "hot",
       "comments": []
     }
