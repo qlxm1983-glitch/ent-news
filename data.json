@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T21:10:28.535249+09:00",
+  "updated_at": "2026-12-31T22:03:42.802826+09:00",
   "issues": [
     {
       "id": "a2fbbfea895e",
@@ -47,6 +47,24 @@
       "comments": []
     },
     {
+      "id": "4d94f0f26780",
+      "title": "아이유, 연말 맞아 3억원 기부…올해도 9억원 이상 나눴다",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9CRDlnb25MU3lkQkVkOW5WSUN2SVZVMGprcmh4U2RBbU1RdjlwUW80NFN2OEl1c01KeHZPWEFxalN1MkxJZm1NQklSMkZCVVp2eHNJWA?oc=5",
+      "published": "2026-12-31T17:48:02+09:00",
+      "thumb_type": "good",
+      "comments": []
+    },
+    {
+      "id": "db2ae12864bd",
+      "title": "故 구하라 금고 도난, 제보도 많다더니…공소시효마저 끝나가나",
+      "source": "스포츠서울",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBkWDllUEE2REg0TlhTX0RFNEtoSTAtb0hPZHU1UFRTRU5zREFZNVZrY0ZiMHU2NnJBYXNjQjc4SlNRZDM3ZFlJYmw1SEdPS04wY2p3RjVpMUE?oc=5",
+      "published": "2026-12-31T17:30:12+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "34625212b93d",
       "title": "하이브, 백상·골든디스크 주관사 ’HLL중앙’ 인수 유력",
       "source": "연합뉴스TV",
@@ -74,11 +92,29 @@
       "comments": []
     },
     {
+      "id": "403864d49831",
+      "title": "'백상 주관' HLL중앙, 하이브가 품는다",
+      "source": "매일경제 마켓",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1uM3c1eTc3NG9qZV90WnZxdW9NR2VPVmcyZktCV2hLTnVIQ2I5YTF0c180SzNBcGpCR2lQbjRIZ3hVSnZJSnI5R2lGRFNjenBfVFE?oc=5",
+      "published": "2026-12-31T16:54:25+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "6ae4bcfb0dd6",
       "title": "이미경·이재상 '엔터산업 영향력 있는 경영자'",
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9fRENDNFhjMUhsM2RGakgxdXlZNUhIUHNWMUg0b1dSaWF1NVRXREtJcTNhSzN0N3ZoQzI4LVRsc3pYc2sxNVoyZmZYRmFVdThRX05XRVg1dl9LQQ?oc=5",
       "published": "2026-12-31T16:51:40+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "0436cdcbfc09",
+      "title": "몰라보게 달라진 김흥국…남궁옥분 “자기 자리 잃어 안타까워” 싸늘한 여론",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9XMlFWRS0wZVA2WE5TTkdNVFhpT1VSSUp0RnBXZmZ1VmNKbFZMYVBaanRJNVdLTllGdVNZSndMbnJiTkg4VW1kLWNpWkl3OW5GekRfRw?oc=5",
+      "published": "2026-12-31T16:02:07+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -182,6 +218,15 @@
       "comments": []
     },
     {
+      "id": "3adfbd86291f",
+      "title": "걸그룹 뺨치는 애둘맘 미모..소희 \"행복하고 사랑해\" 수줍은 D라인[스타이슈]",
+      "source": "스타뉴스",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE43UFJCQXhDR1JUS01EX2hDWmI0OVB2U21HWUpsdzZtUmVwRzZlZ1JnTWszZFkycFNRUHA1LUxXRUc2QnpTUktOei04UkdCczkta004LWJ5Z3RrNUJQZGtFa2dvRWctaWQxSXVBQUY3bml2WVk?oc=5",
+      "published": "2026-12-31T12:22:11+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "f2638a434bf7",
       "title": "[단독] '어벤져스: 둠스데이', 1월 2일부터 국내 일반관서도 쿠키 2개 상영",
       "source": "뉴스1",
@@ -223,51 +268,6 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkSEY5SGpKUkFwQVIyYXVsUXZCVHhyLVhaR3dMVFdTckJEdDU0TzNVb1BLVDFIcFN3RFg5ZEc0bFpZUFFlWFFkSnl1VzlmWUZwUjlpLUo3aGd0VVnSAWBBVV95cUxQTTV5THR1Rl8wWlNTRXZKYVktWTVKZ0hyUUZIQzNmZUVrc2lqUS0tTGdkd2ZYTGxpdFFiaUNaYTd0WnBraW44VldPQjlzVDBfaURhQXlENTB4d2xfNnJBQmQ?oc=5",
       "published": "2026-12-31T11:54:20+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "3b28b8e22547",
-      "title": "'6살 연상♥' 이요원, 전 프로골퍼 남편 공개..\"벌써 50대, 갱년기로 체력 저하\"",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUGFSbEF0V0RkSlRxdWF2M0hvck8tY0RBc1dIV0JhSEFGNDFLWm5MX01kaHFnNndaS0tWWGFkY0pDUzY1WWdWb2p3Tm5CRHpfVDI4REljU3ZTaU9nZjhfWThwWnhMd3NTLWwtOFZ6cFE4MEVWQ0JtYU5IZjY4SVg0YndfdTd1VDFsWDJOMHd3TQ?oc=5",
-      "published": "2026-12-31T11:23:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "021733601a71",
-      "title": "\"꼭 사랑해야 하나\" 이진욱, 본능적으로 끌린 ‘실조찬’",
-      "source": "JTBC",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBHTWItdmZRMk1RQVJud25lUkY0THZ0dGtFcEdLMGxKbm9YQkFFSDdXRDhmTUhwWkh6aUxLZ0hnZlJNTXpVeW5JRGZiQmF0aWpLblV4Yw?oc=5",
-      "published": "2026-12-31T11:22:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "79841b91a82a",
-      "title": "[단독] ‘백상예술대상 주관’ HLL중앙, 하이브 품으로…우협 선정",
-      "source": "매일경제",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9IT2g0NllZY2YxMDI1RFBMazdNdUlqVklEVUt2T3lISlZ4Y3V0Qy1SVjY0UGkwZXdhSVFrdFdTOVlaR0p2Nm1sS3M2blN1QzV0SkE?oc=5",
-      "published": "2026-12-31T11:21:15+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "5c03b38978ee",
-      "title": "[티조챗] 집도 회사도 넘긴 '현대가' 노현정 선택은…20년만 유튜버 복귀",
-      "source": "TV조선뉴스",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0d2RlNlNDclpoNmN6aEY2bUg1Vlc5V19QN1RvX2h2aWNIYnZ6b3lTUFFkcU5WMlFybGt5dHpPdWFFLU9hRnJfNV9VbXd1VVNjZ1NEUkplSU1EOTlkOW5mbl9UREtwMVdaSTV0cWEwbVpBeEU4bE1GU01Sb3JlTGc?oc=5",
-      "published": "2026-12-31T11:16:06+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "ca5e7bf74752",
-      "title": "[티조챗] '재벌 며느리' 왜 유튜버 됐나…집에 회사까지 넘어간 '현대 노현정' 행보 '화제'",
-      "source": "TV조선뉴스",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB0d2RlNlNDclpoNmN6aEY2bUg1Vlc5V19QN1RvX2h2aWNIYnZ6b3lTUFFkcU5WMlFybGt5dHpPdWFFLU9hRnJfNV9VbXd1VVNjZ1NEUkplSU1EOTlkOW5mbl9UREtwMVdaSTV0cWEwbVpBeEU4bE1GU01Sb3JlTGc?oc=5",
-      "published": "2026-12-31T11:16:06+09:00",
       "thumb_type": "hot",
       "comments": []
     }
