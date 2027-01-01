@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T22:01:58.458566+09:00",
+  "updated_at": "2027-01-01T23:02:06.784214+09:00",
   "issues": [
     {
       "id": "93ec75320b2f",
@@ -7,6 +7,24 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YV0hOSy14Um1oU09VYkloS19IS2RsZGNTQllacUlUTmZjbzFnWE94N1JuS25oM011OWZmY3BMVFJmcnllQVRtQmhfOWZLRUZ0T2FKb0pIV3BJTnFMeVYzRVFOdWVQb3ZtSVA5VExfdDd2dmvSAXhBVV95cUxOdHBacVVGOERNcDB0X0E0RHdwdUNsaTlySTRiUlVrN2dmYmFnYk9Gc3dyM19Fdzd6Y2phdmE2dmgtTGllTF9jZ2poZURxSGxMQ1djbTFZN0JfQ3JZMC1zbThiZXN3Q2dmcEpjVWNhbGJBUUVGYl9aU1k?oc=5",
       "published": "2027-01-01T21:27:45+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "3b5c8ac758b2",
+      "title": "엄마가 미쳤어요, 조미미 암 투병 가족에 공개",
+      "source": "재경일보",
+      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFBnMXo4Vmp4NDBocndRcEdMaTdfZWRXa2VNbk84c0Rxa04tU01iejFscl9JYUU4NXZUMUJDVjhDbEZleDh0eVY4ZVZvUQ?oc=5",
+      "published": "2027-01-01T20:24:19+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "02458064f3cf",
+      "title": "사미자, 8년째 암 투병 중인 아들 떠올리며 애끓는 마음 \"아프다는 말 듣기 싫어\" [MHN:픽]",
+      "source": "MHN스포츠",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9MOWRIczY5bTUxekY5SjBxY3VqNU9oOTFtRXhKYm1PRFFfU0RaMG5melgwb0puT056RDlEQWxrWTlOeDI0UlJqZGQ3Snl3cU9QRWt2enNTbFBITFJNNEJZQ3pfVQ?oc=5",
+      "published": "2027-01-01T19:14:08+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -146,6 +164,15 @@
       "comments": []
     },
     {
+      "id": "bcd52e5cea20",
+      "title": "'어벤져스: 둠스데이' 개봉 17일째 500만 관객 돌파‥작년 개봉작 5번째",
+      "source": "MBC 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE45ZXJWR1VqUHdwVGRXTkFSektBT0xUNVVVczlUSEFJOG9fYnZTV09rWVMyNUJfOHNzT2JGdld6TnRyUmo1ajlSOG1qMHZrZ1dYMzhtNXM4SnltUk43VFczbGdRdVhVbm9pdG1SSmljU3prNTlXT1HSAXZBVV95cUxQbGUxOWpZRzBfeGFwb1B4RS01dGxSU2lmb2l4NUJEM1k2Z2ZDdGp5Vy1VOEN1MUg4aDczekVLaGFLcXc5dV9KX3dxa1JfTmk1MnpUTlhpTkRFWTdNcjhubVpqbDgydThsaUZhdVhsSTc2N3BHRlhB?oc=5",
+      "published": "2027-01-01T13:20:38+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
       "id": "8a38a812785a",
       "title": "있지 류진, 접촉사고로 무대인사 불참…\"크게 다치진 않아\"",
       "source": "연합뉴스",
@@ -241,33 +268,6 @@
       "source": "조선일보",
       "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdjlnX2lvTlNhVi1KMGJqSUpzR3dkS1JtbnR2UzlmcXJpZXo3aFA4a3BZXzlBLXNTVmZ1REhWWmE3cllBNFM2Y19KNFZvVHNJZWtjY3hmZy1oYTBWVTB2Q01PNm1iMmdSa1BjR05vOC1FS1Q0TW9uaW9TZTFVRGJpUHBhU3RFX19ra3pqYTdDdw?oc=5",
       "published": "2027-01-01T11:32:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "a700e8d034da",
-      "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tZXR4b21GdXRxYjlOeDlXb1RYcEMzaGZBdUtmYk1fRGxzbGNCbEg2WHN3U2RISTJySEZRT3dPTV84dFNvNjRhby1pYmJSWWF5YWVNUm5WNzYwQk3SAWBBVV95cUxOVWNsSW1XbDBaRXhyV2R0akE2bDhfZ2JKQm5JcFNoTHdmSnR4VVA1YURiS1JtUmx3ejA5Q2VXdkMzVkJ1UEhuUnVYdERCeWR4TlkxVTlOYjNlbS1DRTBQUzQ?oc=5",
-      "published": "2027-01-01T11:28:13+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "170627492d69",
-      "title": "‘어벤져스: 둠스데이’ 500만 명 돌파…예매율은 ‘듄3’가 앞서",
-      "source": "경향신문",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9IY3lqeDdQVHQxYzBSWW5oVmctak9EQzd6UUpXZnZsV2tPYk4yU25BV3JhVHZYMjdLVUM4SFVJZE00eFJxVDMta1pUNmFRZUYtSmV5RmQ5MnlFQdIBX0FVX3lxTFB1LU16RWtYcGh2LUx1QXQ5emVFYXlONVlJdHdTc2w3U0hiN3Z2Sy16NFFpbE51YmZ6cWYwSDBxMklUdFVRRS1QUlA4MmNQeGdJYnVYRWtSc096ZzJxUHZB?oc=5",
-      "published": "2027-01-01T11:16:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "b22b5646a846",
-      "title": "300년 전부터 인기였던 '미라 구경'…예술의전당에 다시 돌아왔다",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5Z1BDWUM3Z0Znek9lN1hnWnhZanZRSGlFR2M4QjctQmNpdGNVaG9wYVRhZ3Y2NlFqSS1Mc1FuLWJROVgxMXFWVXBSU082ZFE0VXozS3Q0QzNoQQ?oc=5",
-      "published": "2027-01-01T10:53:40+09:00",
       "thumb_type": "hot",
       "comments": []
     }
