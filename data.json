@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:35:17.994108+09:00",
+  "updated_at": "2027-01-01T13:40:46.930073+09:00",
   "issues": [
     {
       "id": "93ec75320b2f",
@@ -7,6 +7,24 @@
       "source": "머니투데이",
       "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5YV0hOSy14Um1oU09VYkloS19IS2RsZGNTQllacUlUTmZjbzFnWE94N1JuS25oM011OWZmY3BMVFJmcnllQVRtQmhfOWZLRUZ0T2FKb0pIV3BJTnFMeVYzRVFOdWVQb3ZtSVA5VExfdDd2dmvSAXhBVV95cUxOdHBacVVGOERNcDB0X0E0RHdwdUNsaTlySTRiUlVrN2dmYmFnYk9Gc3dyM19Fdzd6Y2phdmE2dmgtTGllTF9jZ2poZURxSGxMQ1djbTFZN0JfQ3JZMC1zbThiZXN3Q2dmcEpjVWNhbGJBUUVGYl9aU1k?oc=5",
       "published": "2027-01-01T12:25:47+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "b2ff5253d559",
+      "title": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파",
+      "source": "KBS 뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GYkpJdVkwQmZMUnN0Z0VLUHNYOVVNeVZlSnNiaTJJV0laTFlQNFpUOWpGMm5XZzFCZF96VGJIRkh4bV9sWi1kTlBqd3RNbkV6T2E5M0RMWUI4cFk?oc=5",
+      "published": "2027-01-01T12:06:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "0ec8ac9a8d08",
+      "title": "천천히 강렬하게, 부끄럼 없이 보여준 딴따라의 원류",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX25NM1dkMFZoQ3J2Q2dvU3lXdkZ6UGRNMm5nWXVBM1Zfc2tNVVVVYlNKQWJiTUZBdkhJWFVYWS1hVlgtSkh6U3FiTy1QNkR0bk16MC03MkVUek9HS1B0dGo5M3BrUQ?oc=5",
+      "published": "2027-01-01T11:51:00+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -92,21 +110,30 @@
       "comments": []
     },
     {
-      "id": "0ec8ac9a8d08",
-      "title": "천천히 강렬하게, 부끄럼 없이 보여준 딴따라의 원류",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX25NM1dkMFZoQ3J2Q2dvU3lXdkZ6UGRNMm5nWXVBM1Zfc2tNVVVVYlNKQWJiTUZBdkhJWFVYWS1hVlgtSkh6U3FiTy1QNkR0bk16MC03MkVUek9HS1B0dGo5M3BrUQ?oc=5",
-      "published": "2027-01-01T09:36:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
       "id": "87e13cccf572",
       "title": "'어벤져스: 둠스데이' 500만명 돌파…작년 개봉작 5번째",
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XMGc1NDh1TUc4b3RadXpwZlB4SUZhUVBWV3hhUTNrTmhlYzNxek0zU0pSeXM5VEVOU1BCRS1yRHVWcEw4aFlJZ0dDeHN1Ni0yODlzU19pTUNtZnfSAWBBVV95cUxNcldFaGQ1cDBkUjJCZEczTDZVWHVOaVl3QmNNOG5uRjN1UzRWRWN2YkZYbml6cTJOaVVwLV9sV3dSd3REWXZtclZ3VDNYSFpua05EeXpKQW9zeGlsU19wWVk?oc=5",
       "published": "2027-01-01T09:12:14+09:00",
       "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "920060ee8d4a",
+      "title": "하니, '결혼 연기' 양재웅 언급 없었다..하석진에 \"오빠 앞이 가장 편했다\" [핫피플]",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXVsTzBaWjlfeU1Pb2JDcG9zVEltUFNXZXhTSkdLdmN3RzFjSDY3SzZIM0dyUVQ5VXRqSjllSEpjMERuVkgyc1Y1eXlud2E3SVpDYW9EWnRjcDE1RkhneE1USWgxLU9TazJYQlFGemRTejh6SjFteWZvaDFvSUFKS2hjLVRFMXdYODJ3cU9OZlBWb0k?oc=5",
+      "published": "2027-01-01T09:12:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "c3490864b28f",
+      "title": "김종국, 연예대상서 아내 언급…\"날 삼식이로 만들어줘\"",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFA0QnloQTJZOHVOMGpwTjF5R2JyN3VsV3E2VnlfT2FUX3dhV3dpeVdLcU1WSWVWSmxnY2ZVNktEVERCb3lXNFNza3EwX3RUZ3VXUF84MGVKbGJyZVl4ak40UDY2SFZKRWNfMW1fTWFma2QtMGvSAXhBVV95cUxPTkxTcHRvTjhIbm1vakRqZFlray0xVXN6emVuQy1MVWhzRVVKVXMzbEVHQTZxUXYzM0RSSnhRQ2w1UTJxWkRkUDdBYWdYSEFLZ2tHY0c0dDMzeloxRGpyY1dESE5fRFFNZ0lGSF9qTGQxY2l2bHVoRFU?oc=5",
+      "published": "2027-01-01T08:49:28+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -173,6 +200,24 @@
       "comments": []
     },
     {
+      "id": "51cb67f4bcd7",
+      "title": "홍진경, 주식 -97% 고백 후 근황…\"전 재산 날린거 아냐\"",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FS3ZXakFiUC1XWHd2RWtlN2Q4emZmR0RyU2lOSndmU0x3S2J5OVVTM2UwSEdHWnpBX1JBUVh1WUh5MjFGMmpCRnNuNVlXVWduNktzWU8yVlhBVTRzTnJ2S2JsUEVnazgwUlRxei1kTlFTT1XSAXhBVV95cUxPUmlXU0cyQ1RYUjF4WU4zYW1SS3hGY1Y5akhCazdCb3ZkT0NKa005Y3ZuWFRHTnRzZTFxcmpyOS1fOUpKLWVzVGZRVDF2WTJOZlVQRG8wMlh6dnlDOS1XUk5HRExhcVdXMEVLSDdQbVNSZEY0SEJsWlg?oc=5",
+      "published": "2027-01-01T07:36:28+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "9634917b4f25",
+      "title": "‘미스터트롯4’ 시청률 10.8%, 연말 시상식 넘어… 권태하 ‘비현역 진(眞)’ 이변",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOOTIyWW5nR2F4Y1lLLWgyb25CSDFsa0Vhb1E1V1hhaGZYWlhsSmdKVUJOSEE2c1BKMWx2UmVoWXhwNzZuNnRra2JLeG93RHczUGFvVHdrel80Z2MtSGhUaldCODZ5TEdVQnU1U0V5S1QyLTZJQ1I2OXhBU0sxTmMweTlEVTEyVnVJWlZvYk9ackV0NU9j?oc=5",
+      "published": "2027-01-01T07:23:00+09:00",
+      "thumb_type": "music",
+      "comments": []
+    },
+    {
       "id": "ea1b84de8ccc",
       "title": "[개봉영화] 수지-이진욱의 이별 이야기, ‘실조찬’…스크린으로 찾아 온 ‘신병’",
       "source": "KBS 뉴스",
@@ -224,51 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2pZRTNaV1J1dEQweXo2bVZtd3lCUkxqeVVxcTZ3WFoxcGYxUGdZb005andQX21qYjYxNjZNZHgzVUNBeUJlWXVLcFJRRWtRN0FQdWcwTWpqOGhPLWZqN0hxQXZVTzFDYjFPT3dHbnM0S0Y0NEVZbndrbHQxamFqc0tkVlQ?oc=5",
       "published": "2027-01-01T05:11:00+09:00",
       "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "c75a08f4b9bb",
-      "title": "재결합설 돌던 양홍원, 클럽서 술병 들고 \"다 버텨\"…의미심장한 SNS",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5LN0dJY2hrQnl0TE5YR0trYXkwa2JEMzN6a19vZFlvbElwZmk1c3RHdXRPMTVfT0l3d1lWYmg1RXpGSjZkMHdoUHd2YUN6XzJ5YklKenBqY1ZieTIwNW00Z0ZGR0NRdFhBcDFhVHpLb3R0dTjSAXhBVV95cUxNNlBCZDFqOW9Zd2x4emVSRnpFb2NubTJzT21Obm5Ga2ZqNlRzai1raUV5VV9ya0labmZqaTNaVXBGLTBsTk56cVhZV1NqWXBvV2dFVmpvRkdmMWNpbXNWd2ZkSkZKbGJ4RXdHTkdVYk9YYmpIYy1qdDc?oc=5",
-      "published": "2027-01-01T03:32:57+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "0751463ae031",
-      "title": "2027년 새해 복 많이 받으세요",
-      "source": "Vietnam.vn",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5ieXRhOFFoeUIzQnpPNkdQalhZVFdBeFJmMllsNk40eDY4UWdhdUFGb0J0OGZYOTJYb05zeGEtMGJTZWtWQmJkZzZ6d3MyWDNreWF6LUllNFJZeG41?oc=5",
-      "published": "2027-01-01T02:53:59+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "fe7f79ddae77",
-      "title": "소지섭, '김부장'으로 첫 SBS 연기대상…\"배우 인생의 정점\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE42UW5haVJNNXRmdUxWOEg1TkdJUmZ2OEZ0WDhqTFlSS0dtZktGWnplSUR6bmtxQU9idzh2Y2owOEUxNXNkRFlUOWlGVnVlbjRCUk9UVUlQRmNObjTSAWBBVV95cUxORzFSWUVUSmNhR2VhM2VmRDNlZGo1ZzJFR09JenZ0WDIwSHhlZ21mN19tdVFlQjFKbGhubEpxUzB5dGJ6UzlLMHFkSi1JdkZVcmJoTjQ5TnVvSzAzM0tBWVQ?oc=5",
-      "published": "2027-01-01T02:05:11+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "cbd2b0dbd7cf",
-      "title": "‘SBS 연기대상’ 최우수상 장나라 “故 김현이 잊지 않을 것”",
-      "source": "iMBC 연예",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1yZEUtTmV0eE5Yamg1bzRPZ1BKdVA0WkJOS2VMUF9VWFdQMFZRck1JVjdRV0UwOFo0TUhSMWJLMDR6X1VwR2xMdUJlaUJZdUJzRllCUFRmQTQ3MWZnTkRyYQ?oc=5",
-      "published": "2027-01-01T01:27:00+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "01c4f50ec7d5",
-      "title": "'김부장' 소지섭 대상…\"마지막일 것 같아 받고 싶었다\" [SBS 연기대상]",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE8tNk5JUjBxNWwtd01namM4ZzdCYjNlNnNTc29MUlVCR0dFWE9lR1pHMENUMFoxdVo3OTViZTdBQVBLZ1NtLWRhdzlVR3pyU05CWTNhZXJqWlVWUQ?oc=5",
-      "published": "2027-01-01T01:26:09+09:00",
-      "thumb_type": "drama",
       "comments": []
     }
   ]
