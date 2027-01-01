@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T08:16:33.198249+09:00",
+  "updated_at": "2027-01-02T08:58:12.413408+09:00",
   "issues": [
     {
       "id": "b4cab8b0422d",
@@ -7,6 +7,15 @@
       "source": "한겨레",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX25NM1dkMFZoQ3J2Q2dvU3lXdkZ6UGRNMm5nWXVBM1Zfc2tNVVVVYlNKQWJiTUZBdkhJWFVYWS1hVlgtSkh6U3FiTy1QNkR0bk16MC03MkVUek9HS1B0dGo5M3BrUQ?oc=5",
       "published": "2027-01-02T07:47:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "4f0ade243e5a",
+      "title": "주상욱, ♥차예련 빠진 수상 소감…4년 전엔 \"마누라 사랑한다\"",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QRjJ2cWhYcVhILVBaRm43LUVaZ28wTlFycmZIa1ZDMlkwWGtPci1TUG1CVGotSDhTMjZrYmkxM083OGpyUDdSRDl2Z1lfMnZDVU9FMTlxaU5uX0VCb3paZ3k2d3Z6V2x5X0Vuak1ueDk5VjDSAXhBVV95cUxON0Z6eEpqeUxJbnpkYmx3ZUdXSTJCdldPbHlBcjRqYktWMmRvcFdiNDFiRTVhTnBScWp6OEQ2cjJaSnBpTjQxc0VMdEp6bGxUSEJPOGxwOW1YRjNYQkJoclJoOUpCc3RNYWF6RUJxczM4X3NrTnN6cG4?oc=5",
+      "published": "2027-01-02T07:16:45+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -25,15 +34,6 @@
       "source": "뉴스핌",
       "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZSjhmQVIxcWRQbTlkSXhkcjZxTlpkblJvOTVUVDRTQ2JFUzJxck5CNXRocndNRHZTVU52NFdIakFwRTBmVzBDYnZQSGd6akE4WHUzdmEtaXBGdk9C?oc=5",
       "published": "2027-01-02T07:00:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "4f0ade243e5a",
-      "title": "주상욱, ♥차예련 빠진 수상 소감…4년 전엔 \"마누라 사랑한다\"",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QRjJ2cWhYcVhILVBaRm43LUVaZ28wTlFycmZIa1ZDMlkwWGtPci1TUG1CVGotSDhTMjZrYmkxM083OGpyUDdSRDl2Z1lfMnZDVU9FMTlxaU5uX0VCb3paZ3k2d3Z6V2x5X0Vuak1ueDk5VjDSAXhBVV95cUxON0Z6eEpqeUxJbnpkYmx3ZUdXSTJCdldPbHlBcjRqYktWMmRvcFdiNDFiRTVhTnBScWp6OEQ2cjJaSnBpTjQxc0VMdEp6bGxUSEJPOGxwOW1YRjNYQkJoclJoOUpCc3RNYWF6RUJxczM4X3NrTnN6cG4?oc=5",
-      "published": "2027-01-02T04:16:10+09:00",
       "thumb_type": "hot",
       "comments": []
     },
