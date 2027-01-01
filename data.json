@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T18:36:45.074962+09:00",
+  "updated_at": "2027-01-01T20:26:40.173903+09:00",
   "issues": [
     {
       "id": "93ec75320b2f",
@@ -17,6 +17,24 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9heGNtdXFSVWF1T1RnTkczWVY3VTRFRVp0aHlHQ0o4aTRFMTRDY1pCcE92WVBlSnE0d1NjRVVVT0FXUjBpck9nMUJpWDhZa1lkN2dINUlLY3BuSVcyMGlXTHd2aHNJa05uOUxjUDFwVG5SQQ?oc=5",
       "published": "2027-01-01T17:36:00+09:00",
       "thumb_type": "good",
+      "comments": []
+    },
+    {
+      "id": "e27274de4db1",
+      "title": "남궁민, 지상파 3사 연기대상 석권…고두심 이후 26년 만에 해냈다",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5CT0lhY01HOWtkb1h6ZHpNSThnM1IzZVdfQmp3cDk4aUFoRDNHcHRGc29mY0dwZFg5THpjaEdveThIYVNZNV9KNHFCcDRRYlBfNkY5bU5RMDdIZmhEZW5rdkliU0lTUmpuRk9IbFRvVngwZw?oc=5",
+      "published": "2027-01-01T17:03:00+09:00",
+      "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "9c2dd164ce61",
+      "title": "’어벤져스: 둠스데이’ 새해 첫날 관객 500만 돌파",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE16TXl3SjBDWjgwQlV0dE9MSERpRzItNTlnMDVqcDNSa1FWRVFTbWQwWGVvNWFIc1NaZ1dwMDB3QnhucHh3c0dVdkxlOExOaEczVjF5amFnVlV3eEZ6ckFoOW9FbWdTMjA?oc=5",
+      "published": "2027-01-01T16:41:00+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -83,6 +101,15 @@
       "comments": []
     },
     {
+      "id": "877e6be67af8",
+      "title": "'결혼 D-1' MC몽, 파혼설에 입 열었다…\"놀라지 마시라\"",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBEeXk3c2FES2FzWndxRnhnN3Ftc1plWUZ1U0lKY2NrM2N6RVkwT2R2bWhyMEpYeG5HekNSeW5KUTlTR05DNmNTaUZZNC1XbUYxbk9zcDh6MGVDdw?oc=5",
+      "published": "2027-01-01T14:31:36+09:00",
+      "thumb_type": "variety",
+      "comments": []
+    },
+    {
       "id": "5af95414189f",
       "title": "1월 1일 생일에 ‘팬클럽’ 이름으로 1억원 ‘겨울 나눔’···에스파 윈터, 삼성서울병원에 1억원 기부",
       "source": "경향신문",
@@ -115,6 +142,15 @@
       "source": "마이데일리",
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9Mc0tjeVhKLWVLT1U2MnBxLUFPWnEyU1FtV2JCUENjTkNGM011YzJxOU96c2JLLUxoTnViVGFqajlsY2FrS09tRUs1UEpJRnZ5bjU3aHdWZlpMZkdNNlpQR2ZNVHNiQQ?oc=5",
       "published": "2027-01-01T12:47:52+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "f6b1117512a3",
+      "title": "이경실, 과거 사진 공개…\"돈 들인 건데\" 성형수술 깜짝 고백",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE11TlplcVkydy1FU1VCeVUwY0hnblEyOWxXa2FjZkYxRm5NLWZ1UlZxcTRnSFNwaGdKcUluZE1hbExmRl9uOVo1ZzJlN01yUzdxcktoeTU3OHI3bzBOREFENWxweGVtbXNnd1VfckpGb3N1Wk3SAXhBVV95cUxQMXVCM2FpVXRTQWlCZm9KcWY1VmJubGlCNEF5ZVJrQXg4bTFGaVI0TWRJMi1WZUw2ckx0WEUyOU05TFRFaDVUSnRuUDlOZFMzcEI2WjVZSHd5OHNpV29yTjZ4eXJWRkl5NVota0FVRGxQeklLNzdPLUs?oc=5",
+      "published": "2027-01-01T12:43:51+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -218,56 +254,20 @@
       "comments": []
     },
     {
+      "id": "255d1cd90fd1",
+      "title": "\"잠깐 잠들었다\" 진기주, 시상 도중 꾸벅꾸벅…\"방송 사고인 줄\" 술렁",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFA1elV5SVVBZG01SzFuSGJQMEV0d2VWbVR1eUJsemFjWXotcHFCWTZoT1lvSnlseWhwcHotM3BaY3NoMXdwTmRvQ3IyRE90YjhGSVpreXNObjNHd1g3UVpVOA?oc=5",
+      "published": "2027-01-01T10:46:06+09:00",
+      "thumb_type": "variety",
+      "comments": []
+    },
+    {
       "id": "c26c8f6809be",
       "title": "‘김부장’ 소지섭, 첫 SBS 대상···“마지막 기회일 거란 생각에, 오늘만큼은 받고 싶었다”",
       "source": "경향신문",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1aZlRnOF9aNnFfaWVBTWVlME9sS1VITUhRM3RpbHUwUE9IT08wVDcwRDg2Z2F4V2trRjBlcVI2ekxnZGNfLVktNWdMczROVXBES0NkTDNENjRaQdIBX0FVX3lxTE9tUWFSR0laOW5rWWcydklSbkdBOVRtT1BsU2lJQVFwOTRzZE5MUlZkdnhwRUVzdm9xOWVVazNTa2Rzb01xS3M0YmJtTnBubUo4aWVsNDZZb1BEUVoyU0Jz?oc=5",
       "published": "2027-01-01T10:39:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "1b0fa6c19629",
-      "title": "BTS \"새해 함께하고 싶은 순간 많아…더 많은 추억 만들자\"",
-      "source": "연합뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBYVmN0YjZFa2s4VWZPTFVNVU13S2lVeUZFRUxlTWxVdmxFd0xweXFMRTNOR3JBdnpxcGFGOTdpZ292ZHVkQVAwVHpMV3dWOWp6RFdMQ1d5QnRXUjjSAWBBVV95cUxNS0EwSFd4MENNMUpubl9pOHozbU5LaG9ETVZxMnRyMlFHWEFwczk0YWI2eWZneDFjcmNkYm5OMG5KbXdnWmVrbS1qaGVQY3pyNlZDd2t5YlpwYkdUQ1JXQmE?oc=5",
-      "published": "2027-01-01T10:18:58+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "99059d59622f",
-      "title": "‘유부남’ 김종국 큰일 났다…”기념일 몇 월이었지?” ♥아내 들으면 철렁",
-      "source": "MHN스포츠",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFB5WGxuNUxEVWVUSC0wcDJIODdCdWU0dF9FZVhnN2t4VGZfaFg4cGtERDVRMkI0VUlfN24wNlk2WjdPbWdUZ3RCNldwcnQ0eXRrWm9MbVRaa1AyUUgtZno2enNXYw?oc=5",
-      "published": "2027-01-01T09:58:28+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "94349d36c0cb",
-      "title": "’KBS 연기대상’ 남궁민, 지상파 3사 석권…장혁은 16년 만",
-      "source": "연합뉴스TV",
-      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1KbmFBclktekRodV9Sb0o3dDdsSzVLV2VkdUN4R3BfT25sdzd2c0xsUWFocWtyUjR5TXNudmpOMFh4RnB2Z2w0NXRCZVYybmFxRHQxM3NVcDVQdDI2MzJ2SU1RMFJ6c0U?oc=5",
-      "published": "2027-01-01T09:51:00+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "79f024eaa0c8",
-      "title": "‘어벤져스: 둠스데이’ 관객 500만 명 돌파…2026년 개봉작 5번째",
-      "source": "KBS 뉴스",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1UUXZnTE5lR1drcUxscGk0RFBScTE4V3phVXBORWs2cEYwdU5oR0NQa241MTJoSnVRWmNDV05hOTA0MWI0Q2tORDJJUmctSUpDZG80UktYMnFTLUhxR0Rya0pZNDdoUQ?oc=5",
-      "published": "2027-01-01T09:47:00+09:00",
-      "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "4f0ade243e5a",
-      "title": "주상욱, ♥차예련 빠진 수상 소감…4년 전엔 \"마누라 사랑한다\"",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QRjJ2cWhYcVhILVBaRm43LUVaZ28wTlFycmZIa1ZDMlkwWGtPci1TUG1CVGotSDhTMjZrYmkxM083OGpyUDdSRDl2Z1lfMnZDVU9FMTlxaU5uX0VCb3paZ3k2d3Z6V2x5X0Vuak1ueDk5VjDSAXhBVV95cUxON0Z6eEpqeUxJbnpkYmx3ZUdXSTJCdldPbHlBcjRqYktWMmRvcFdiNDFiRTVhTnBScWp6OEQ2cjJaSnBpTjQxc0VMdEp6bGxUSEJPOGxwOW1YRjNYQkJoclJoOUpCc3RNYWF6RUJxczM4X3NrTnN6cG4?oc=5",
-      "published": "2027-01-01T09:37:24+09:00",
       "thumb_type": "hot",
       "comments": []
     }
