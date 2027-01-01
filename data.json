@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T13:40:46.930073+09:00",
+  "updated_at": "2027-01-01T14:39:22.809161+09:00",
   "issues": [
     {
       "id": "93ec75320b2f",
@@ -47,6 +47,15 @@
       "comments": []
     },
     {
+      "id": "a700e8d034da",
+      "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE4tZXR4b21GdXRxYjlOeDlXb1RYcEMzaGZBdUtmYk1fRGxzbGNCbEg2WHN3U2RISTJySEZRT3dPTV84dFNvNjRhby1pYmJSWWF5YWVNUm5WNzYwQk3SAWBBVV95cUxOVWNsSW1XbDBaRXhyV2R0akE2bDhfZ2JKQm5JcFNoTHdmSnR4VVA1YURiS1JtUmx3ejA5Q2VXdkMzVkJ1UEhuUnVYdERCeWR4TlkxVTlOYjNlbS1DRTBQUzQ?oc=5",
+      "published": "2027-01-01T11:28:13+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "170627492d69",
       "title": "‘어벤져스: 둠스데이’ 500만 명 돌파…예매율은 ‘듄3’가 앞서",
       "source": "경향신문",
@@ -61,6 +70,15 @@
       "source": "한국경제",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFA5Z1BDWUM3Z0Znek9lN1hnWnhZanZRSGlFR2M4QjctQmNpdGNVaG9wYVRhZ3Y2NlFqSS1Mc1FuLWJROVgxMXFWVXBSU082ZFE0VXozS3Q0QzNoQQ?oc=5",
       "published": "2027-01-01T10:53:40+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "48687b39b6b6",
+      "title": "’새해 인사’ BTS “함께하고 싶은 순간 많아…더 많은 추억 만들자“",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5WdnpsOHY5YzZPZXRCdU4wbG9zNkhtZVlCUFYxdXdKRkxGaEhlazJNSENvR3QwRnhrVUZxdmJqdGZKT2ZVX2prR3VyNVNCcEJVcEFTTVhYRVNQTUJ6WGF2eGtVcm1jSHc?oc=5",
+      "published": "2027-01-01T10:47:00+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -238,8 +256,8 @@
     {
       "id": "0f45379cf0ee",
       "title": "'양재웅 파혼 NO' 안희연, 우수상 받더니 온몸 떨며 소감 \"기다려줘서 감사\"",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOSDk4VDZGemFuWjVLOEhxdFYzbjhFMHJaaVhOeENQampCV0ktYzlaWDdDWU0wc0l3UVJjRDlYNUwzZThNRXhYemZRTk5wOWluRnFRNkFhT2dyWWlibGNpbHd1MmVkdUcyaU9GOVFVRFBFWW1KQ2ZVY3l3aUZDWGYwWjFGV25pUFBMVFVtVFpHQVppQzjSAacBQVVfeXFMT2FNWEh3blR0Mi1ub3lGYzRyVEI2blRSbTNCMUtfTGpYRVhYenZLSzAtTkdrSXdwbzVrbGUxelFIc3NsR0dxaEQ3UjBYNVNYT0dZd1pkbnV6cEJ6YW5FTE1zQkcxbjJWWkMwVlBOTTU1Ym1DTnJFRkFGOXVfM0dRQ0dxeG9TNGxoM1FQWjd3M0Zrc0M4emtOZUdRdWR0Z2dLQ2xXYmRHOFE?oc=5",
+      "source": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9TX09hYWxDWWRLTTNkQ2loVVZQRU9wdGphNnh3Z1ByQmpIcGJaVm9TcG15SlJ4aVowQ2RGWFR5S2gyc1ZqeW9sN2xWR1lhSU9CTVRVeTlRcHBrLS1QLURMdmJB?oc=5",
       "published": "2027-01-01T07:09:00+09:00",
       "thumb_type": "hot",
       "comments": []
@@ -251,24 +269,6 @@
       "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBuSlRRNmF6WU9TUUVacmFTT3BwTC1QY21wREl2OUhTNHktX05ZRGJpZzlLcEJVcnJ6WmZYU0RCcWRBMER1SG8tUHk0UnhpMnRVZnhmdGlXVHhuS0tqV2VVZlQzWURVMjI30gFuQVVfeXFMUHNSc3BmUkZZZEt3R1J5dTZfRll6Qmk5QXo1bzI4Rmh5elZ1ZXlrRXhXTjdQRWRrSU1MeXREdzNmdmNZREd4TTRySWtLbXdncVVrWTFMNjIzZ29zLTVRdlMtbGlRbEV4Y3lkN2tLRnc?oc=5",
       "published": "2027-01-01T06:30:00+09:00",
       "thumb_type": "drama",
-      "comments": []
-    },
-    {
-      "id": "a9f82aa0b58a",
-      "title": "[씨네톡] 깡소주 대신 아침 식사…'실연당한 사람들을 위한 일곱 시 조찬모임'",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE05STY5YVQ4bEZubDJHTGlVc2duZXBFZlcxcUpXVXQ2b0VNdGt3OXBNb2N5di1nQ21KdjZ5Y1ZXZ1hDREZVWUdXXzV6OXNrQUVmNnVrTmxQWjRTNm9R?oc=5",
-      "published": "2027-01-01T05:57:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "9649ad85c105",
-      "title": "李대통령이 외친 \"6 7 6 7\"… 죽은 줄 알았던 밈이 부활했다",
-      "source": "조선일보",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPT2pZRTNaV1J1dEQweXo2bVZtd3lCUkxqeVVxcTZ3WFoxcGYxUGdZb005andQX21qYjYxNjZNZHgzVUNBeUJlWXVLcFJRRWtRN0FQdWcwTWpqOGhPLWZqN0hxQXZVTzFDYjFPT3dHbnM0S0Y0NEVZbndrbHQxamFqc0tkVlQ?oc=5",
-      "published": "2027-01-01T05:11:00+09:00",
-      "thumb_type": "hot",
       "comments": []
     }
   ]
