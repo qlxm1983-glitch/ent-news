@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T00:42:43.771551+09:00",
+  "updated_at": "2027-01-02T01:29:33.108694+09:00",
   "issues": [
     {
       "id": "e8a88bfed1e5",
@@ -34,6 +34,15 @@
       "source": "미주중앙일보",
       "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5BQ3c5RVUzVTUzMkFLWU41NkZDQmJFcWd0bkxycVpZRU5HLVUtaGNBZ1RHNHZIbWJyRnJsd3dGZTBwZlZKMWowVzlRdVdIWVhtdjZtU2ZINXpHWDFvUF9rX25n?oc=5",
       "published": "2027-01-01T20:17:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "dd430ba57a41",
+      "title": "'엄마가 미쳤어요' 70회, 전진희(강경헌)의 뻔뻔한 누명 씌우기",
+      "source": "국제뉴스",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE96dHFsU21YYzJaMGFKdm5SSFFPdUpqaDRUSFk2SDFLQUlza2tFaUlXNlY1REZJRUxxWXVPektGOFVISS12OGJ2aTl5NjI0Uy1ZNXdHNkIxaUlmaGprVi1OYTJyMVV6bEtUaWpYS1lR?oc=5",
+      "published": "2027-01-01T19:15:00+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -259,15 +268,6 @@
       "source": "KBS 뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5GYkpJdVkwQmZMUnN0Z0VLUHNYOVVNeVZlSnNiaTJJV0laTFlQNFpUOWpGMm5XZzFCZF96VGJIRkh4bV9sWi1kTlBqd3RNbkV6T2E5M0RMWUI4cFk?oc=5",
       "published": "2027-01-01T12:06:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "1bfcad7455ae",
-      "title": "이관희♥유시은, 부부된다..결혼식 예행→'3천만원' 커플템 끼더니 \"올해 결혼\"[핫피플]",
-      "source": "미주중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9CMUx3eHpxam9oajdBY1d3b1VJaUgzZXhneUxSMVpCQlh1SkVjN0RYZkNIQmRyVlROMnV3Y3BSQVdPUkVaVGtTRmljTEpaZDY1aHJkQ1dSakl1Q2JxSzdNUm13?oc=5",
-      "published": "2027-01-01T11:58:00+09:00",
       "thumb_type": "hot",
       "comments": []
     }
