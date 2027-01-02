@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T17:25:40.770922+09:00",
+  "updated_at": "2027-01-02T18:10:25.941637+09:00",
   "issues": [
     {
       "id": "b4cab8b0422d",
@@ -11,21 +11,30 @@
       "comments": []
     },
     {
-      "id": "b504e7ed187b",
-      "title": "노현정 전 아나운서 20년 만에 방송 복귀…KBS ‘옥탑방의 문제아들’ 출연",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1taDlRcXRUOVpUMklqX2dQQ01IOXB3b2pLd1dFMXVPSWZNaC1DNlNlTzM3TDlfRVBQSU45WFFVYXQ0OTBZbDZjcy1MTFdlUENYMUZncnpCQXBwRjJDSXBmNDNBZnpIZFE0alR6Z0hORlgxdw?oc=5",
-      "published": "2027-01-02T16:29:00+09:00",
-      "thumb_type": "variety",
+      "id": "28a68201a975",
+      "title": "지예은 결혼식 뒷이야기…송지효 \"그날따라 양세찬 잘생겨 보여\"",
+      "source": "뉴스1",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE4yVmRnT3l5Mm04SXk3Ti1RbmNTLUl1dFprbDlaWXdoN09jMEZKeFZfc29nQ2Y4akNuYWRBNWtPWEdsWWxKNmluTEJsSVY4cm1wOHFIVDBUT3M2SEJucFJWeA?oc=5",
+      "published": "2027-01-02T14:58:06+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
       "id": "ef9aaa8dd21f",
       "title": "'4살차' 박보영♥공명 같은 날, 日에선 11살차 부부 탄생..톱배우·아이돌 결혼 [Oh! 재팬]",
-      "source": "Chosunbiz",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPM1l5ZUl1VHQwZDlpUU5scjRveEE0azQ2Y1ZoSFRhQmNPejd1dEgtWUhsbXZHbVlFTzRiRGpxU25fUmU0b1pUMHpJZF9MMnBZQkNqN1Z6M1FYX0dPcTlSY2hQeUFYbEF2N1RBaTRVbGdsOWJwdGpKeFBUSWFnSjUwdzNEUU9TbEJQOGstd3E4bXpmT0k?oc=5",
+      "source": "미주중앙일보",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBfaXowWFJsMzhpWUZaYTRUTVl1S0FQMmlBdWxhZGxlWl9DMVhzajkzSnZCempKczNIbld1X2dsSDY1eDg5WVZFNk5oNUdFZHc1VXdpS2VNNml6UTVmNlBtbGJR?oc=5",
       "published": "2027-01-02T14:50:00+09:00",
       "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "d4b9783c6c41",
+      "title": "이엘, 고등학교 검정고시로 졸업 \"남들이 가지 않는 길을 가봐도 괜찮더라\" (나혼산)",
+      "source": "Chosunbiz",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLVNBcmpXaUNueDBHUnc1VXlUWnBITnRkUE92RTVJY0M2TEV3VXBDWnV4X1lHdHpzOHNhcVYteENXeGVmRzFKVUhlakk1ZzdLZGh1dW9jSG1jbjg3dUcxWnU0MndKcGNPN1Jfbl9HV0VaQUZNODhHMDNDVHBGUV9FSVdNUFTSAZgBQVVfeXFMT2xXdFZkQko2MDA0VFMwUkFHVkhJOXNpWGtUVGVXZzNZbHBkSnlWU3JOVTZJY204MnlOSkhubVotS24xY3R1M2hMblVtRTBxanJmcXJFOU1aYzNZZmNMZG9OLXNkQ2M1Vm03MG1WZFM3OWxCV1lMTWFjXzctb0JYQVE3SG05cnpTbGJrX0RzaGJMclNZUGxLczQ?oc=5",
+      "published": "2027-01-02T14:42:00+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -53,6 +62,15 @@
       "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE03NE82VnlGVEs4Vks1c3RNYllLUzM3aC1uclBQbmM0dkl6V3V3R2JhSDdPSHlYajBUMVRScUFzcFpJYTBNM3pmb2RZV0gtdGhLNFh1U2phQjVkXzB1Q05IejNuT1kyeG1FaDZDQ0tyNA?oc=5",
       "published": "2027-01-02T14:04:42+09:00",
       "thumb_type": "drama",
+      "comments": []
+    },
+    {
+      "id": "b504e7ed187b",
+      "title": "노현정 전 아나운서 20년 만에 방송 복귀…KBS ‘옥탑방의 문제아들’ 출연",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1taDlRcXRUOVpUMklqX2dQQ01IOXB3b2pLd1dFMXVPSWZNaC1DNlNlTzM3TDlfRVBQSU45WFFVYXQ0OTBZbDZjcy1MTFdlUENYMUZncnpCQXBwRjJDSXBmNDNBZnpIZFE0alR6Z0hORlgxdw?oc=5",
+      "published": "2027-01-02T13:41:00+09:00",
+      "thumb_type": "variety",
       "comments": []
     },
     {
@@ -202,8 +220,8 @@
     {
       "id": "4b75fb084f51",
       "title": "'문무' 굳은 이현욱, 웃는 정웅인..권력 판도 재편 속 김강우 '따끔' 가르침",
-      "source": "미주중앙일보",
-      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9tclh6cXJFOUQ2XzNWQU9YUkxNYndWc21iU1lTNzFhaGlMUk5mTmVpVVUtVF9Cb0tFLS1JQVZ6T1o2Vk5FeEdYVDJzVWlGZ0pJMGg0SU1hUXJMNkpCNEdmZEl3?oc=5",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQejYzYkRUTjJjVC10ZGJ1aUtxdTc0MU9RcVhkdWh0WGFfUXNIVFk1NHRQM25FUDZhUkpGREZFZW9jeHNhWTFpRWY5aGQzWU42SGlOb29Jc2JoWTlOOU04YTVTQVB3ckdRaTFLeFVoUXVfRDBoQU94UzNzQ1F4T1VqNTRVWGhHcmNvVjNpSEphMA?oc=5",
       "published": "2027-01-02T09:18:00+09:00",
       "thumb_type": "hot",
       "comments": []
@@ -250,24 +268,6 @@
       "source": "매일경제",
       "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8tRlcxbHU5V2g5dHZYY2xOSU5ac0NCcExtaWE4VFJuckJfajZMNngzTS1GOTl3NzVfMFBnZFJyWVJ3UDlQamdXZ3JUNzBac19JaEE?oc=5",
       "published": "2027-01-02T09:01:52+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "06899c2a96aa",
-      "title": "\"결혼 없던 일로\" MC몽, 파혼설에 '해킹' 해명…오늘 결혼식",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5HSFZvbm5MRloyT3RFdHR4a245TWF4Nll6b2wydjN4b1QwZnR2Y25mTVYwaF93c3NBSnhxN0ZBcXlvWlExVVMySzlydGxmMVN3ekRZdFhzWnhOcWZ6SW1ORnk1UnI4bmNQSVRMQUhmRF9vckHSAXhBVV95cUxOR0lzLVY4UmxNWU9ieWZHdEV2blR1WFFVVUFpVGg2eC1qM0F3OG80TUZVUkRQZ1M1dUJuZDV4aVhnaGx6dUdnNzVaUWFmUkpsZnA4TnpaeFZIejhfdVNRZVpxbkV0Uzl1OEk1cDNIUG9oTktlbUM1VjM?oc=5",
-      "published": "2027-01-02T08:44:05+09:00",
-      "thumb_type": "variety",
-      "comments": []
-    },
-    {
-      "id": "10f3269209bf",
-      "title": "'문무' 이현욱, 김강우 훈계와 마주하다...결연한 의지",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE13M3VieE1ZS1FFMzBZRmlDejBxT2tsOVVWRlB0cVQtYnJudzgtOU1lcjZ0R3ZDVXFtdk5xd1lmYTlZRk4tT1pFTlc3amQzTXRTbWR3alZrcjNoR2ZPSDBUdF9YZ2VMZ2tXLVp2eGdyMTRZa03SAXhBVV95cUxNcEtPTk5SaGZlYTF0aEo3bDE4OXZ0dlYxN1pxc2xscmhyLTR0NHJTT1FwMWVEbEtHTjFFR0o1X3YyUUd1UmtnNWM0WUFuekZYRFNtZ0J4THhoaDZFMlQ3N1YyTUhqTVJyX1Bpb1Y1U2NZWEw3Q056MHQ?oc=5",
-      "published": "2027-01-02T08:43:55+09:00",
       "thumb_type": "hot",
       "comments": []
     }
