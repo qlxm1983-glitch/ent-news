@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-02T14:54:46.267084+09:00",
+  "updated_at": "2027-01-02T15:37:34.561020+09:00",
   "issues": [
     {
       "id": "b504e7ed187b",
@@ -8,6 +8,15 @@
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1taDlRcXRUOVpUMklqX2dQQ01IOXB3b2pLd1dFMXVPSWZNaC1DNlNlTzM3TDlfRVBQSU45WFFVYXQ0OTBZbDZjcy1MTFdlUENYMUZncnpCQXBwRjJDSXBmNDNBZnpIZFE0alR6Z0hORlgxdw?oc=5",
       "published": "2027-01-02T13:41:00+09:00",
       "thumb_type": "variety",
+      "comments": []
+    },
+    {
+      "id": "5c65477f035c",
+      "title": "박보영·공명 연상연하 커플 탄생…\"조심스럽게 알아가는 단계\"",
+      "source": "연합뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB5Y3o2RFJPWVFxVS1yZXI4MGI1WFVIdG54S2RCYVlLNC1tTUIzTEhUTUpKbjFOQTF3el9sUmhRM3dydm43UDlCLTZiUExNXzY3dU5FVzZIUnU3dWfSAWBBVV95cUxNNllfQ2pBUVlIVXpUeFRELXlITWdPTjZvUTM1LVppWGtGclNEVE5kMk04MWYxZ0dTNE5hb1JaS2drMF80NDlHQkxORmx6UG5WT1pqWmloaVJZRHF2Qk51TWY?oc=5",
+      "published": "2027-01-02T13:26:40+09:00",
+      "thumb_type": "hot",
       "comments": []
     },
     {
@@ -44,6 +53,15 @@
       "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX25NM1dkMFZoQ3J2Q2dvU3lXdkZ6UGRNMm5nWXVBM1Zfc2tNVVVVYlNKQWJiTUZBdkhJWFVYWS1hVlgtSkh6U3FiTy1QNkR0bk16MC03MkVUek9HS1B0dGo5M3BrUQ?oc=5",
       "published": "2027-01-02T12:39:00+09:00",
       "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "138624982fa8",
+      "title": "현봉식 ‘거리에서’, 임영웅 목소리였다…새해부터 터진 ‘더 시즌즈’",
+      "source": "JTBC",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFB1WFpuNElTT0JYOUgtanRnQnUyQVFMSXlWbkMzQU9hclhuam5FaXRQdGFVZzRiTkpHNl95aGo3REw3OTd4dzNmUDlRQzhxYzlrZ29aVA?oc=5",
+      "published": "2027-01-02T11:49:00+09:00",
+      "thumb_type": "variety",
       "comments": []
     },
     {
@@ -200,6 +218,15 @@
       "comments": []
     },
     {
+      "id": "6733007ed3cb",
+      "title": "[속보] 트럼프 “현대전 유례 찾기 힘든 규모로 이란 타격”",
+      "source": "매일경제",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE15YmdHSExtXzJlbTdHc1dxakhBMzRuR1g3Y2lqUmlXZncxdXRUd2JYdHZNUjhEMTZZNVNNWXFrbE5YajczUnNUbTUzS0hrTXNTTXc?oc=5",
+      "published": "2027-01-02T08:22:51+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
       "id": "f4275eeb58b0",
       "title": "[공식] '현대家 며느리' 노현정, 20년만 전격 방송 복귀..'옥문아' 단독 출연",
       "source": "Chosunbiz",
@@ -241,33 +268,6 @@
       "source": "bnt뉴스",
       "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTWXpkaWxYbzR2amsySDJtTEhiVW5QbzhZZHFNbUJpZGRVdnhpcEw0NEk0Uk55LVU5R3ByNmh1QW1rYWtuXzJDUFBUS1RyUDJ5bDZVRGk5ZG1VbVpkbVZOMlNmUXc?oc=5",
       "published": "2027-01-02T07:22:56+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "219249a350d6",
-      "title": "'10세 연하' 최정훈♥ 한지민, 감탄한 결혼식 \"우와 로맨틱해\"",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MSGtTdkFrcWxFLUdMWko1OHlMZFhSUmpzV1dsT0J6bGVjRElZSjRoUXVxLWdpLVdXOUs4M1lTZ1hPSzlZbmMyRkhuNlk1ekpLRFEtWEJOakVpWUFEUWItemRTVVRvTlhHLVlGSW1sdEtud3fSAXhBVV95cUxOMHNqS2NVbjAzQUkxbjJCSEZRLWZDVXZqX0E2MDE2LUtMOHdBZHprYXVPamtXWVJQRWdEaFBLb19GQzd4WG5RQjRkNTZMR1Z6eGV6LU1jNEhYMW1Sa2RXcE9CbjlHUHJ2eEJLc3hTd2JFTnlMLWc2S0c?oc=5",
-      "published": "2027-01-02T07:19:26+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "51cb67f4bcd7",
-      "title": "홍진경, 주식 -97% 고백 후 근황…\"전 재산 날린거 아냐\"",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9FS3ZXakFiUC1XWHd2RWtlN2Q4emZmR0RyU2lOSndmU0x3S2J5OVVTM2UwSEdHWnpBX1JBUVh1WUh5MjFGMmpCRnNuNVlXVWduNktzWU8yVlhBVTRzTnJ2S2JsUEVnazgwUlRxei1kTlFTT1XSAXhBVV95cUxPUmlXU0cyQ1RYUjF4WU4zYW1SS3hGY1Y5akhCazdCb3ZkT0NKa005Y3ZuWFRHTnRzZTFxcmpyOS1fOUpKLWVzVGZRVDF2WTJOZlVQRG8wMlh6dnlDOS1XUk5HRExhcVdXMEVLSDdQbVNSZEY0SEJsWlg?oc=5",
-      "published": "2027-01-02T07:00:54+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "ae77137d319c",
-      "title": "[AI박스오피스] '어벤져스: 둠스데이' '듄3' 흥행 지속…새해에도 특수관 열풍",
-      "source": "뉴스핌",
-      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9ZSjhmQVIxcWRQbTlkSXhkcjZxTlpkblJvOTVUVDRTQ2JFUzJxck5CNXRocndNRHZTVU52NFdIakFwRTBmVzBDYnZQSGd6akE4WHUzdmEtaXBGdk9C?oc=5",
-      "published": "2027-01-02T07:00:00+09:00",
       "thumb_type": "hot",
       "comments": []
     }
