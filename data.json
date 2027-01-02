@@ -1,6 +1,42 @@
 {
-  "updated_at": "2027-01-02T12:23:59.350907+09:00",
+  "updated_at": "2027-01-02T14:13:30.211233+09:00",
   "issues": [
+    {
+      "id": "cc01a7e3944c",
+      "title": "노현정, 20여 년만에 방송 복귀...예능 [옥탑방의 문제아들] 출연",
+      "source": "YTN",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1QUXhpQ2o3TFRBTEwzaVpMS3lVMkZQT19jeVJnSG94ZTM3bk9ueWF1bkFBb3ZrSk5QUDRDUG95Nkt5aldsUkFKWjNzQk5RbWpNdVhLY1NSV0VicHRDaHc?oc=5",
+      "published": "2027-01-02T13:23:00+09:00",
+      "thumb_type": "variety",
+      "comments": []
+    },
+    {
+      "id": "d49868f5b58e",
+      "title": "\"이걸 요즘 누가 사?\" 했는데…아이돌 팬들 우르르 [김예랑의 K컬처인사이드]",
+      "source": "한국경제",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9nZkRkb0d2dXFwSHFOUDFZMjlkUXZ0Nms5aUxnN0pjcXZGbV9IU1Y4U2c5TFBuaUNYYko2VXdiVmVwekdoZFpzOXgzbHlEX2pEc1lBeDJ0cGlQUQ?oc=5",
+      "published": "2027-01-02T13:00:01+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "3cdd0f2301d2",
+      "title": "’JYP 설립 30주년’ 박진영 “K팝 세계에 알려지는 꿈 현실화 행복“",
+      "source": "연합뉴스TV",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5sUzljQUlqcERmblB2RDdJTlVzMnhqZDhrQXdxVTVWS2dtbXdtc0lWb2Y2MlBpNm1UaHFTazZQRGZ6c0VwUjZUUGpyZ2FRTzRBeThVUl9yd2VBMThCMFZHelBDaVNDeW8?oc=5",
+      "published": "2027-01-02T12:48:00+09:00",
+      "thumb_type": "music",
+      "comments": []
+    },
+    {
+      "id": "b4cab8b0422d",
+      "title": "천천히 강렬하게…딴따라의 원류, 부끄럼 없이 보여줘",
+      "source": "한겨레",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX25NM1dkMFZoQ3J2Q2dvU3lXdkZ6UGRNMm5nWXVBM1Zfc2tNVVVVYlNKQWJiTUZBdkhJWFVYWS1hVlgtSkh6U3FiTy1QNkR0bk16MC03MkVUek9HS1B0dGo5M3BrUQ?oc=5",
+      "published": "2027-01-02T12:39:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
     {
       "id": "ef90ff4e278a",
       "title": "노현정, 약 20년 만 방송 복귀…KBS '옥탑방의 문제아들' 출연",
@@ -34,6 +70,15 @@
       "source": "연합뉴스TV",
       "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9jR0hVUnNHeHNaVXNRTnkyd3VlLWpyYnZwZmFPVVdJaDU3S3dDaWlITEdwRTR2OFA4QlpWN01QdkMwRnVXRnBORmNsYXpYd19tMHNyQmpzM19rTFpRcDZ0TE8zQS0yRDQ?oc=5",
       "published": "2027-01-02T10:57:00+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "4f0ade243e5a",
+      "title": "주상욱, ♥차예련 빠진 수상 소감…4년 전엔 \"마누라 사랑한다\"",
+      "source": "머니투데이",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QRjJ2cWhYcVhILVBaRm43LUVaZ28wTlFycmZIa1ZDMlkwWGtPci1TUG1CVGotSDhTMjZrYmkxM083OGpyUDdSRDl2Z1lfMnZDVU9FMTlxaU5uX0VCb3paZ3k2d3Z6V2x5X0Vuak1ueDk5VjDSAXhBVV95cUxON0Z6eEpqeUxJbnpkYmx3ZUdXSTJCdldPbHlBcjRqYktWMmRvcFdiNDFiRTVhTnBScWp6OEQ2cjJaSnBpTjQxc0VMdEp6bGxUSEJPOGxwOW1YRjNYQkJoclJoOUpCc3RNYWF6RUJxczM4X3NrTnN6cG4?oc=5",
+      "published": "2027-01-02T10:16:52+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -79,15 +124,6 @@
       "source": "연합뉴스",
       "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45OTV3V3dkeDRKN0pUVmM5OGFiTlVDSEk4QllwMUNHZTRvbmtWaXpBNzh4bTY0Z1FwZHMxcE9UWnJ6bG0xcTQ1MDNMUFZObnc4ZGNjeEFKMTlJVHfSAWBBVV95cUxONklzcnJVamp4dHdjVHFmMjRjdFQyZE44MFlMUmFrR09ZOU1aSDlVWU1WUEFJbEt5THZsbng0RllVMWtxMkJOV1lSeGNlWmRPSkVfNUtoLWR0TjU2STlXRng?oc=5",
       "published": "2027-01-02T09:16:35+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "b4cab8b0422d",
-      "title": "천천히 강렬하게…딴따라의 원류, 부끄럼 없이 보여줘",
-      "source": "한겨레",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5MX25NM1dkMFZoQ3J2Q2dvU3lXdkZ6UGRNMm5nWXVBM1Zfc2tNVVVVYlNKQWJiTUZBdkhJWFVYWS1hVlgtSkh6U3FiTy1QNkR0bk16MC03MkVUek9HS1B0dGo5M3BrUQ?oc=5",
-      "published": "2027-01-02T09:16:00+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -182,11 +218,20 @@
       "comments": []
     },
     {
-      "id": "4f0ade243e5a",
-      "title": "주상욱, ♥차예련 빠진 수상 소감…4년 전엔 \"마누라 사랑한다\"",
+      "id": "238795c2722c",
+      "title": "굿파트너2, 시청률 19.3% 돌파",
+      "source": "bnt뉴스",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBTWXpkaWxYbzR2amsySDJtTEhiVW5QbzhZZHFNbUJpZGRVdnhpcEw0NEk0Uk55LVU5R3ByNmh1QW1rYWtuXzJDUFBUS1RyUDJ5bDZVRGk5ZG1VbVpkbVZOMlNmUXc?oc=5",
+      "published": "2027-01-02T07:22:56+09:00",
+      "thumb_type": "hot",
+      "comments": []
+    },
+    {
+      "id": "219249a350d6",
+      "title": "'10세 연하' 최정훈♥ 한지민, 감탄한 결혼식 \"우와 로맨틱해\"",
       "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1QRjJ2cWhYcVhILVBaRm43LUVaZ28wTlFycmZIa1ZDMlkwWGtPci1TUG1CVGotSDhTMjZrYmkxM083OGpyUDdSRDl2Z1lfMnZDVU9FMTlxaU5uX0VCb3paZ3k2d3Z6V2x5X0Vuak1ueDk5VjDSAXhBVV95cUxON0Z6eEpqeUxJbnpkYmx3ZUdXSTJCdldPbHlBcjRqYktWMmRvcFdiNDFiRTVhTnBScWp6OEQ2cjJaSnBpTjQxc0VMdEp6bGxUSEJPOGxwOW1YRjNYQkJoclJoOUpCc3RNYWF6RUJxczM4X3NrTnN6cG4?oc=5",
-      "published": "2027-01-02T07:16:45+09:00",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MSGtTdkFrcWxFLUdMWko1OHlMZFhSUmpzV1dsT0J6bGVjRElZSjRoUXVxLWdpLVdXOUs4M1lTZ1hPSzlZbmMyRkhuNlk1ekpLRFEtWEJOakVpWUFEUWItemRTVVRvTlhHLVlGSW1sdEtud3fSAXhBVV95cUxOMHNqS2NVbjAzQUkxbjJCSEZRLWZDVXZqX0E2MDE2LUtMOHdBZHprYXVPamtXWVJQRWdEaFBLb19GQzd4WG5RQjRkNTZMR1Z6eGV6LU1jNEhYMW1Sa2RXcE9CbjlHUHJ2eEJLc3hTd2JFTnlMLWc2S0c?oc=5",
+      "published": "2027-01-02T07:19:26+09:00",
       "thumb_type": "hot",
       "comments": []
     },
@@ -223,51 +268,6 @@
       "source": "동아일보",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1IZ0JtM2p2MS1pM0d4Ujh6dWZ5X25CT1RpbHh2NnhZcXJoM3NHVTFhTTA0WDAzbGJRMnpIZkFPejJibncwMkRmY1FaekZPSERQOVhYaVZfWGRGclBCUlQtNG50YUxZVUQ4a1M5bjIzdDdJUkdX0gFmQVVfeXFMTkhqWndRYVZCSm5MeFJoZWEwcEtCQVQtaXFoVktfMFU5R1ZiN25OVDNJbUdUZDIxWlR5aDY3VlBERzJOZ2dpbVVsazFRUHVTcHZ6VU1FWkFjSGI4MnltbWVUZWZJOXp3?oc=5",
       "published": "2027-01-02T01:40:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "e8a88bfed1e5",
-      "title": "[오늘의 운세] 2027년 01월 02일 별자리 운세",
-      "source": "YTN",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5PWUFJUlF3RjhuS0NteEJDanEzeTJ2c09OUlhFblJvZnRXTkYwLXFvd0luZVBDNjNhbF9kTkNkazFTOWFWU3FkdnJaZjdIeXlSUG8ycHFIUkxQUENhZXc?oc=5",
-      "published": "2027-01-02T00:02:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "83a8f38c97b9",
-      "title": "'대상+올해 예능상' 김연경과 원더독스, '제8구단' 창단 꿈으로 이어질까",
-      "source": "머니투데이",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5jOWZzbXlUZGRLczBFN3RqMUt3M0h3YU1CVGRmenp1blZPeXc0Wnc5Wjh0ODl3UmlHREJwTEZPMWppOEpub0k4cTMzT0xBSk1mcFIxN3JTbWF2Z0V5M1RFRU1tQmFxbDR3X3fSAW9BVV95cUxOUFBnV1FzZUlrVng2OUFGd1B1U3RRaC16dEIwLXBvMDlJVF9lRlZFLWp5dFVCaE13Q3B6ckxPZUxtVzZGcWJucElaN1JCUmsxQ1hhOEYxZ1RKVFlFUmkzbE5ubkNvbjhrWVlsM1VIUXc?oc=5",
-      "published": "2027-01-02T00:01:00+09:00",
-      "thumb_type": "variety",
-      "comments": []
-    },
-    {
-      "id": "c9e15e5ad7cc",
-      "title": "[오늘의 운세] 2027년 1월 2일 오행별 행운의 컬러",
-      "source": "한국경제",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5zdmFLQlZ3VEFxdVVNRXBGZHg5OXBPellDS0QtWDQ0YWdHNkZYWVdvRjNKZ1BHNEt1NmZMYkdXZm5VUWhUNmtXdkdmdlVyMWVtRl9VSndPZUplZw?oc=5",
-      "published": "2027-01-02T00:00:10+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "189bb38e1d69",
-      "title": "[백운산 오늘의 운세] 2027년 1월 2일",
-      "source": "한국일보",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE91ZUE0TVluVDVGOGQwTmt5Z1ZzWC1RelVqOE1POV9PRFdTYlRrblRxZExxUmlfdTJXclh0NzNXVmlLS1g3VUltdkRkaktuQjJlTGNuNXozZkc0ZjdhWUk3bk5USzVBV0RxbV9fZjFn0gFzQVVfeXFMTkxHUlIxTGtBR0tnaG1MYkZTVzk1TzJRWTdxc2xvN2xvR2M5SENlempDRmRnU3NSMHpXVGc2N1RFemJ3LVNYRHhmbmNZWWVQUU40cGFNSFV6dG9PR3VpT0V3WVNHdHcwZUo4UWtLZzhNazJNRQ?oc=5",
-      "published": "2027-01-02T00:00:00+09:00",
-      "thumb_type": "hot",
-      "comments": []
-    },
-    {
-      "id": "9da3fbe98682",
-      "title": "고아라 손잡은 사진 공개…상대 신원은 설명 안 해",
-      "source": "재경일보",
-      "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9CcTlOQWJSUTdxNmNVclE0Tk1acENOQTlSRGs2b3prQmlUNFd0cW9oN25MWmZGY01EQWxrcURsRzVHN2REQVFuSGtFTQ?oc=5",
-      "published": "2027-01-01T23:04:36+09:00",
       "thumb_type": "hot",
       "comments": []
     }
